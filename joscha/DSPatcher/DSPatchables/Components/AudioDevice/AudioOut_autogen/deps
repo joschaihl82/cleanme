@@ -1,0 +1,4 @@
+AudioOut_autogen/timestamp: \
+	/home/joscha/DSPatcher/DSPatchables/Components/AudioDevice/AudioOut.cpp \
+	/home/joscha/DSPatcher/DSPatchables/Components/AudioDevice/CMakeLists.txt \
+	/usr/bin/cmake

@@ -1,0 +1,7 @@
+AudioDevice_autogen/timestamp: \
+	/home/joscha/DSPatcher/DSPatchables/Components/AudioDevice/AudioDevice.cpp \
+	/home/joscha/DSPatcher/DSPatchables/Components/AudioDevice/AudioDevice.h \
+	/home/joscha/DSPatcher/DSPatchables/Components/AudioDevice/CMakeLists.txt \
+	/home/joscha/DSPatcher/DSPatchables/Components/AudioDevice/RtAudio/RtAudio.cpp \
+	/home/joscha/DSPatcher/DSPatchables/Components/AudioDevice/RtAudio/RtAudio.h \
+	/usr/bin/cmake

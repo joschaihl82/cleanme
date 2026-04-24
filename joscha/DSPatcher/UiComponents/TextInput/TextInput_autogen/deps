@@ -1,0 +1,5 @@
+TextInput_autogen/timestamp: \
+	/home/joscha/DSPatcher/UiComponents/TextInput/CMakeLists.txt \
+	/home/joscha/DSPatcher/UiComponents/TextInput/TextInput.cpp \
+	/home/joscha/DSPatcher/UiComponents/TextInput/TextInput.h \
+	/usr/bin/cmake

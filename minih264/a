@@ -1,0 +1,31 @@
+[0000562d5190cca0] main libvlc: Running vlc with the default interface. Use 'cvlc' to use vlc without interface.
+[00007f233c001180] mp4 demux error: missing avcC
+[h264 @ 0x7f233cce8480] pps_id 3199971767 out of range
+[h264 @ 0x7f233cce8480] decode_slice_header error
+[h264 @ 0x7f233cce8480] no frame!
+[h264 @ 0x7f233cdb1680] no frame!
+[h264 @ 0x7f233ce7acc0] no frame!
+[h264 @ 0x7f233cf445c0] no frame!
+[h264 @ 0x7f233d00df80] non-existing PPS 31 referenced
+[h264 @ 0x7f233d00df80] decode_slice_header error
+[h264 @ 0x7f233d00df80] no frame!
+[h264 @ 0x7f233d0d7940] SEI type 221 size 222 truncated at 42
+[h264 @ 0x7f233d0d7940] no frame!
+[h264 @ 0x7f233cce8480] illegal POC type 19
+[h264 @ 0x7f233cce8480] illegal POC type 19
+[h264 @ 0x7f233cce8480] illegal POC type 19
+[h264 @ 0x7f233cce8480] no frame!
+[h264 @ 0x7f233cdb1680] sps_id 4 out of range
+[h264 @ 0x7f233cdb1680] no frame!
+[h264 @ 0x7f233ce7acc0] no frame!
+[h264 @ 0x7f233d00df80] no frame!
+[h264 @ 0x7f233d0d7940] no frame!
+[h264 @ 0x7f233cce8480] no frame!
+[h264 @ 0x7f233cdb1680] no frame!
+[h264 @ 0x7f233ce7acc0] no frame!
+[h264 @ 0x7f233cf445c0] no frame!
+[h264 @ 0x7f233d00df80] no frame!
+[h264 @ 0x7f233d0d7940] no frame!
+[h264 @ 0x7f233cce8480] no frame!
+[h264 @ 0x7f233cdb1680] no frame!
+[00007f233cc19e50] main decoder error: buffer deadlock prevented

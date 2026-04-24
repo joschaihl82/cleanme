@@ -1,0 +1,6 @@
+-I/home/josh/RcloneBrowser/src
+-I/home/josh/RcloneBrowser/src
+-DRCLONE_BROWSER_VERSION="1.8.0"
+-o
+/home/josh/RcloneBrowser/src/moc_list_of_job_options.cpp
+/home/josh/RcloneBrowser/src/list_of_job_options.h

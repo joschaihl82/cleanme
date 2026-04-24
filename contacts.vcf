@@ -1,0 +1,240 @@
+BEGIN:VCARD
+VERSION:3.0
+TEL;TYPE=CELL:+1 307-999-0108
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Alumni Service FHB
+N:;Alumni Service FHB;;;
+TEL;TYPE=CELL:03381 355251
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Andreas Bechdolf
+N:Bechdolf;Andreas;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:AOK
+N:;AOK;;;
+TEL;TYPE=CELL:+49 89 22844050
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Aufladung
+N:;Aufladung;;;
+item1.TEL:321
+item1.X-ABLabel:
+CATEGORIES:Importiert am 07.02.24,myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:BND
+N:;BND;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Christian Atzing
+N:Atzing;Christian;;;
+NICKNAME:Sackrüssel
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Christian Weinrich
+N:Weinrich;Christian;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Christiane Weinrich
+N:Weinrich;Christiane;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:CIA
+N:;CIA;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Claudia Ihl
+N:Ihl;Claudia;;;
+EMAIL;TYPE=INTERNET:claudia@grundfarm.de
+TEL;TYPE=CELL:+49 170 8666870
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Dana Scully
+N:Scully;Dana;;;
+EMAIL;TYPE=INTERNET;TYPE=WORK:scully@fbi.gov
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Dinah Ihl
+N:Ihl;Dinah;;;
+NICKNAME:dini
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Eigene Nummer ansehen
+N:ansehen;Eigene;Nummer;;
+item1.TEL:*132#
+item1.X-ABLabel:
+CATEGORIES:Importiert am 07.02.24,myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Fox Mulder
+N:Mulder;Fox;;;
+EMAIL;TYPE=INTERNET;TYPE=WORK:mulder@fbi.gov
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Guthaben sehen
+N:sehen;Guthaben;;;
+item1.TEL:*131#
+item1.X-ABLabel:
+CATEGORIES:Importiert am 07.02.24,myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Janina Tóth
+N:Tóth;Janina;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Jeg Kender
+N:Kender;Jeg;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Josh (Daddy) Ricky
+N:Ricky;Josh (Daddy);;;
+item1.EMAIL;TYPE=INTERNET:josh.ricky@fbi.gov
+item1.X-ABLabel:
+item2.ORG:FBI
+item2.X-ABLabel:
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Josh Ricky (Grandpa)
+N:Ricky (Grandpa);Josh;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Josh Ricky (Junior)
+N:Ricky (Junior);Josh;;;
+item1.EMAIL;TYPE=INTERNET:josh.ricky.lapd.cia@gmail.com
+item1.X-ABLabel:
+item2.EMAIL;TYPE=INTERNET:josh.ricky.junior@gmail.com
+item2.X-ABLabel:
+TEL;TYPE=CELL:01521 9699017
+BDAY:19820416
+PHOTO:https://lh3.googleusercontent.com/contacts/ANfB_t6mnfIpyTZAgMWz7-P0QA
+ XC_ebmdZQp3Gev_kslmGtvOJDlGnzm
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Josi (Mum) Ricky
+N:Ricky;Josi (Mum);;;
+item1.EMAIL;TYPE=INTERNET:josi.ricky@fbi.gov
+item1.X-ABLabel:
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Josi Ricky (Grandma)
+N:Ricky (Grandma);Josi;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Juli Ihl
+N:Ihl;Juli;;;
+EMAIL;TYPE=INTERNET:j.a.ihl@gmx.de
+TEL;TYPE=CELL:+49 175 3396098
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Karl Ihl
+N:Ihl;Karl;;;
+NICKNAME:Charley
+NOTE:TEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,
+ \nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\n
+ TEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTE
+ ST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST
+ \,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,
+ \nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\n
+ TEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTE
+ ST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST
+ \,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,
+ \nTEST\,\nTEST\,\nTEST\,\nTEST\,\nTEST\,\nVIELE ZEILEN
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Karl-Heinz Breitzmann
+N:Breitzmann;Karl-Heinz;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Karolina Leopold
+N:Leopold;Karolina;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Luigi Althöfer
+N:Althöfer;Luigi;;;
+NICKNAME:luegalt
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:MAD
+N:;MAD;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Peter Bischoff
+N:Bischoff;Peter;;;
+NICKNAME:Bischoffer
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+item1.EMAIL;TYPE=INTERNET:scharnweber@prowo-berlin.de
+item1.X-ABLabel:
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Stefan Weinmann
+N:Weinmann;Stefan;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Tarmuna Gargelidze
+N:Gargelidze;Tarmuna;;;
+CATEGORIES:myContacts
+END:VCARD

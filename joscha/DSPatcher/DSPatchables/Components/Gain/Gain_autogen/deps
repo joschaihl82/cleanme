@@ -1,0 +1,5 @@
+Gain_autogen/timestamp: \
+	/home/joscha/DSPatcher/DSPatchables/Components/Gain/CMakeLists.txt \
+	/home/joscha/DSPatcher/DSPatchables/Components/Gain/Gain.cpp \
+	/home/joscha/DSPatcher/DSPatchables/Components/Gain/Gain.h \
+	/usr/bin/cmake

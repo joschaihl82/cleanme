@@ -1,0 +1,10 @@
+module base
+typeinfo kite.qmltypes
+prefer :/base/
+PageControlButton 1.0 frontend/PageControlButton.qml
+BookmarkButton 1.0 frontend/BookmarkButton.qml
+BookmarkAddButton 1.0 frontend/BookmarkAddButton.qml
+SearchBar 1.0 frontend/SearchBar.qml
+PageContent 1.0 frontend/PageContent.qml
+Tab 1.0 frontend/Tab.qml
+

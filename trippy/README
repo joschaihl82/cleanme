@@ -1,0 +1,9 @@
+Licenced under the GPLv3, Copyright Jesper Thomschutz, jesper@jespersaur.com
+
+To use:
+qmake && make && ./trippy
+
+Requires:
+*Marble
+*exiv2
+*Tweaking .pro file to reflect library/include directories for your installation of dependencies.

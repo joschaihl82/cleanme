@@ -1,0 +1,64 @@
+/* Copyright (C) 2006 - 2013 Jan Kundrát <jkt@flaska.net>
+
+   This file is part of the Trojita Qt IMAP e-mail client,
+   http://trojita.flaska.net/
+
+   This program is free software; you can redistribute it and/or
+   modify it under the terms of the GNU General Public License as
+   published by the Free Software Foundation; either version 2 of
+   the License or (at your option) version 3 or any later version
+   accepted by the membership of KDE e.V. (or its successor approved
+   by the membership of KDE e.V.), which shall act as a proxy
+   defined in Section 14 of version 3 of the license.
+
+   This program is distributed in the hope that it will be useful,
+   but WITHOUT ANY WARRANTY; without even the implied warranty of
+   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+   GNU General Public License for more details.
+
+   You should have received a copy of the GNU General Public License
+   along with this program.  If not, see <http://www.gnu.org/licenses/>.
+*/
+#include <QApplication>
+#include <QLibraryInfo>
+#include <QSettings>
+#include <QTranslator>
+
+#include "AppVersion/SetCoreApplication.h"
+#include "Common/Application.h"
+#include "Gui/Util.h"
+#include "Gui/Window.h"
+
+int main(int argc, char **argv)
+{
+    QApplication app(argc, argv);
+    Q_INIT_RESOURCE(icons);
+
+    QTranslator qtTranslator;
+    qtTranslator.load(QLatin1String("qt_") + QLocale::system().name(),
+                      QLibraryInfo::location(QLibraryInfo::TranslationsPath));
+    app.installTranslator(&qtTranslator);
+
+    QLatin1String localeSuffix("/locale");
+    QString localeName(QLatin1String("trojita_common_") + QLocale::system().name());
+
+    // The "installed to system" localization
+    QTranslator appSystemTranslator;
+    if (!Gui::Util::pkgDataDir().isEmpty()) {
+        appSystemTranslator.load(localeName, Gui::Util::pkgDataDir() + localeSuffix);
+        app.installTranslator(&appSystemTranslator);
+    }
+
+    // The "in the directory with the binary" localization
+    QTranslator appDirectoryTranslator;
+    appDirectoryTranslator.load(localeName, app.applicationDirPath() + localeSuffix);
+    app.installTranslator(&appDirectoryTranslator);
+
+    AppVersion::setGitVersion();
+    AppVersion::setCoreApplicationData();
+    app.setWindowIcon(QIcon(QLatin1String(":/icons/trojita.png")));
+    QSettings settings(Common::Application::organization, Common::Application::name);
+    Gui::MainWindow win(&settings);
+    win.show();
+    return app.exec();
+}

@@ -1,0 +1,7 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=JDownloader 2
+Exec="/home/josh/jd2/JDownloader2"  %U
+Icon=/home/josh/jd2/.install4j/i4j_extf_6_69g5ss_1kdboqw.ico
+StartupWMClass=install4j-org-jdownloader-update-launcher-JDLauncher

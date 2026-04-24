@@ -1,0 +1,7 @@
+SocketOut_autogen/timestamp: \
+	/home/joscha/DSPatcher/DSPatchables/Components/Sockets/Mongoose/mongoose.c \
+	/home/joscha/DSPatcher/DSPatchables/Components/Sockets/Mongoose/mongoose.h \
+	/home/joscha/DSPatcher/DSPatchables/Components/Sockets/SocketOut/CMakeLists.txt \
+	/home/joscha/DSPatcher/DSPatchables/Components/Sockets/SocketOut/SocketOut.cpp \
+	/home/joscha/DSPatcher/DSPatchables/Components/Sockets/SocketOut/SocketOut.h \
+	/usr/bin/cmake

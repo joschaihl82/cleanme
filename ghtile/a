@@ -1,0 +1,99 @@
+In file included from earth.cpp:527:
+earth.moc:23:8: error: redefinition of ‘struct qt_meta_stringdata_GlobeWidget_t’
+   23 | struct qt_meta_stringdata_GlobeWidget_t {
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from earth.cpp:518:
+earth.moc:23:8: note: previous definition of ‘struct qt_meta_stringdata_GlobeWidget_t’
+   23 | struct qt_meta_stringdata_GlobeWidget_t {
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.moc:32:47: error: redefinition of ‘const qt_meta_stringdata_GlobeWidget_t qt_meta_stringdata_GlobeWidget’
+   32 | static const qt_meta_stringdata_GlobeWidget_t qt_meta_stringdata_GlobeWidget = {
+      |                                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.moc:32:47: note: ‘const qt_meta_stringdata_GlobeWidget_t qt_meta_stringdata_GlobeWidget’ previously defined here
+   32 | static const qt_meta_stringdata_GlobeWidget_t qt_meta_stringdata_GlobeWidget = {
+      |                                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.moc:43:19: error: redefinition of ‘const uint qt_meta_data_GlobeWidget []’
+   43 | static const uint qt_meta_data_GlobeWidget[] = {
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~
+earth.moc:43:19: note: ‘const uint qt_meta_data_GlobeWidget [21]’ previously defined here
+   43 | static const uint qt_meta_data_GlobeWidget[] = {
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~
+earth.moc:65:6: error: redefinition of ‘static void GlobeWidget::qt_static_metacall(QObject*, QMetaObject::Call, int, void**)’
+   65 | void GlobeWidget::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+      |      ^~~~~~~~~~~
+earth.moc:65:6: note: ‘static void GlobeWidget::qt_static_metacall(QObject*, QMetaObject::Call, int, void**)’ previously defined here
+   65 | void GlobeWidget::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+      |      ^~~~~~~~~~~
+earth.moc:78:38: error: redefinition of ‘const QMetaObject GlobeWidget::staticMetaObject’
+   78 | QT_INIT_METAOBJECT const QMetaObject GlobeWidget::staticMetaObject = { {
+      |                                      ^~~~~~~~~~~
+earth.moc:78:38: note: ‘const QMetaObject GlobeWidget::staticMetaObject’ previously defined here
+   78 | QT_INIT_METAOBJECT const QMetaObject GlobeWidget::staticMetaObject = { {
+      |                                      ^~~~~~~~~~~
+earth.moc:88:20: error: redefinition of ‘const QMetaObject* GlobeWidget::metaObject() const’
+   88 | const QMetaObject *GlobeWidget::metaObject() const
+      |                    ^~~~~~~~~~~
+earth.moc:88:20: note: ‘virtual const QMetaObject* GlobeWidget::metaObject() const’ previously defined here
+   88 | const QMetaObject *GlobeWidget::metaObject() const
+      |                    ^~~~~~~~~~~
+earth.moc:93:7: error: redefinition of ‘void* GlobeWidget::qt_metacast(const char*)’
+   93 | void *GlobeWidget::qt_metacast(const char *_clname)
+      |       ^~~~~~~~~~~
+earth.moc:93:7: note: ‘virtual void* GlobeWidget::qt_metacast(const char*)’ previously defined here
+   93 | void *GlobeWidget::qt_metacast(const char *_clname)
+      |       ^~~~~~~~~~~
+earth.moc:103:5: error: redefinition of ‘int GlobeWidget::qt_metacall(QMetaObject::Call, int, void**)’
+  103 | int GlobeWidget::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+      |     ^~~~~~~~~~~
+earth.moc:103:5: note: ‘virtual int GlobeWidget::qt_metacall(QMetaObject::Call, int, void**)’ previously defined here
+  103 | int GlobeWidget::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+      |     ^~~~~~~~~~~
+earth.moc:119:8: error: redefinition of ‘struct qt_meta_stringdata_MainWindow_t’
+  119 | struct qt_meta_stringdata_MainWindow_t {
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.moc:119:8: note: previous definition of ‘struct qt_meta_stringdata_MainWindow_t’
+  119 | struct qt_meta_stringdata_MainWindow_t {
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.moc:128:46: error: redefinition of ‘const qt_meta_stringdata_MainWindow_t qt_meta_stringdata_MainWindow’
+  128 | static const qt_meta_stringdata_MainWindow_t qt_meta_stringdata_MainWindow = {
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.moc:128:46: note: ‘const qt_meta_stringdata_MainWindow_t qt_meta_stringdata_MainWindow’ previously defined here
+  128 | static const qt_meta_stringdata_MainWindow_t qt_meta_stringdata_MainWindow = {
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.moc:137:19: error: redefinition of ‘const uint qt_meta_data_MainWindow []’
+  137 | static const uint qt_meta_data_MainWindow[] = {
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~
+earth.moc:137:19: note: ‘const uint qt_meta_data_MainWindow [15]’ previously defined here
+  137 | static const uint qt_meta_data_MainWindow[] = {
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~
+earth.moc:153:6: error: redefinition of ‘static void MainWindow::qt_static_metacall(QObject*, QMetaObject::Call, int, void**)’
+  153 | void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+      |      ^~~~~~~~~~
+earth.moc:153:6: note: ‘static void MainWindow::qt_static_metacall(QObject*, QMetaObject::Call, int, void**)’ previously defined here
+  153 | void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+      |      ^~~~~~~~~~
+earth.moc:161:38: error: redefinition of ‘const QMetaObject MainWindow::staticMetaObject’
+  161 | QT_INIT_METAOBJECT const QMetaObject MainWindow::staticMetaObject = { {
+      |                                      ^~~~~~~~~~
+earth.moc:161:38: note: ‘const QMetaObject MainWindow::staticMetaObject’ previously defined here
+  161 | QT_INIT_METAOBJECT const QMetaObject MainWindow::staticMetaObject = { {
+      |                                      ^~~~~~~~~~
+earth.moc:171:20: error: redefinition of ‘const QMetaObject* MainWindow::metaObject() const’
+  171 | const QMetaObject *MainWindow::metaObject() const
+      |                    ^~~~~~~~~~
+earth.moc:171:20: note: ‘virtual const QMetaObject* MainWindow::metaObject() const’ previously defined here
+  171 | const QMetaObject *MainWindow::metaObject() const
+      |                    ^~~~~~~~~~
+earth.moc:176:7: error: redefinition of ‘void* MainWindow::qt_metacast(const char*)’
+  176 | void *MainWindow::qt_metacast(const char *_clname)
+      |       ^~~~~~~~~~
+earth.moc:176:7: note: ‘virtual void* MainWindow::qt_metacast(const char*)’ previously defined here
+  176 | void *MainWindow::qt_metacast(const char *_clname)
+      |       ^~~~~~~~~~
+earth.moc:184:5: error: redefinition of ‘int MainWindow::qt_metacall(QMetaObject::Call, int, void**)’
+  184 | int MainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+      |     ^~~~~~~~~~
+earth.moc:184:5: note: ‘virtual int MainWindow::qt_metacall(QMetaObject::Call, int, void**)’ previously defined here
+  184 | int MainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+      |     ^~~~~~~~~~
+make: *** [Makefile:444: earth.o] Fehler 1

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Traktor 2
+Exec=env "WINEPREFIX=/home/josh/.wine" wine "C:\\\\Program Files\\\\Native Instruments\\\\Traktor 2\\\\Traktor.exe" ""
+Type=Application
+StartupNotify=true
+Icon=7483_Traktor.0
+StartupWMClass=traktor.exe

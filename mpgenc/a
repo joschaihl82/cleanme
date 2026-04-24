@@ -1,0 +1,160 @@
+[000055a9005faca0] main libvlc: Running vlc with the default interface. Use 'cvlc' to use vlc without interface.
+libva info: VA-API version 1.22.0
+libva info: Trying to open /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_22
+libva info: va_openDriver() returns 0
+[00007f34a8c0e490] avcodec decoder: Using OpenGL/VAAPI backend for VDPAU for hardware decoding
+[mpeg2video @ 0x7f34a8c1fec0] Failed setup for format vdpau: hwaccel initialisation returned error.
+[00007f34a8c0e490] avcodec decoder error: existing hardware acceleration cannot be reused
+[mpeg2video @ 0x7f34a8c1fec0] ac-tex damaged at 12 0
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] ac-tex damaged at 12 0
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] ac-tex damaged at 13 0
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] ac-tex damaged at 13 0
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] ac-tex damaged at 12 0
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] ac-tex damaged at 14 0
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] ac-tex damaged at 26 0
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available
+[mpeg2video @ 0x7f34a8c1fec0] first mb_incr damaged
+[mpeg2video @ 0x7f34a8c1fec0] Warning MVs not available

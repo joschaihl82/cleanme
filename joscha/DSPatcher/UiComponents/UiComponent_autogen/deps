@@ -1,0 +1,5 @@
+UiComponent_autogen/timestamp: \
+	/home/joscha/DSPatcher/UiComponents/CMakeLists.txt \
+	/home/joscha/DSPatcher/UiComponents/UiComponent.cpp \
+	/home/joscha/DSPatcher/UiComponents/UiComponent.h \
+	/usr/bin/cmake

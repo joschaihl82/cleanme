@@ -1,0 +1,5 @@
+InOut_autogen/timestamp: \
+	/home/joscha/DSPatcher/DSPatchables/Components/InOut/CMakeLists.txt \
+	/home/joscha/DSPatcher/DSPatchables/Components/InOut/InOut.cpp \
+	/home/joscha/DSPatcher/DSPatchables/Components/InOut/InOut.h \
+	/usr/bin/cmake

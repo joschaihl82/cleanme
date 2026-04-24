@@ -1,0 +1,92 @@
+earth.cpp: In member function ‘void TileCache::requestTile(int, int, int)’:
+earth.cpp:78:10: error: ‘cite_start’ was not declared in this scope; did you mean ‘va_start’?
+   78 |         [cite_start]// Download start [cite: 1]
+      |          ^~~~~~~~~~
+      |          va_start
+earth.cpp: In lambda function:
+earth.cpp:79:9: error: expected ‘{’ before ‘QUrl’
+   79 |         QUrl url(QString("%1/%2/%3/%4.png").arg(TILE_SERVER).arg(z).arg(x).arg(y));
+      |         ^~~~
+earth.cpp: In member function ‘void TileCache::requestTile(int, int, int)’:
+earth.cpp:79:9: error: expected ‘;’ before ‘QUrl’
+earth.cpp:80:29: error: ‘url’ was not declared in this scope
+   80 |         QNetworkRequest req(url);
+      |                             ^~~
+earth.cpp: In member function ‘void CPUGlobeRenderer::renderFrame(bool)’:
+earth.cpp:255:28: warning: parentheses were disambiguated as a function declaration [-Wvexing-parse]
+  255 |                 QVector3D p(float(nx), float(ny), float(nz));
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:255:28: note: replace parentheses with braces to declare a variable
+  255 |                 QVector3D p(float(nx), float(ny), float(nz));
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                            -
+      |                            {                               -
+      |                                                            }
+earth.cpp:258:29: error: cannot convert ‘QVector3D(float, float, float)’ to ‘const QVector3D&’
+  258 |                 p = rotateX(p, rotationX * float(M_PI/180.0));
+      |                             ^
+      |                             |
+      |                             QVector3D(float, float, float)
+earth.cpp:218:47: note:   initializing argument 1 of ‘static QVector3D CPUGlobeRenderer::rotateX(const QVector3D&, float)’
+  218 |     static QVector3D rotateX(const QVector3D& p, float a) {
+      |                              ~~~~~~~~~~~~~~~~~^
+earth.cpp:259:29: error: cannot convert ‘QVector3D(float, float, float)’ to ‘const QVector3D&’
+  259 |                 p = rotateY(p, rotationY * float(M_PI/180.0));
+      |                             ^
+      |                             |
+      |                             QVector3D(float, float, float)
+earth.cpp:222:47: note:   initializing argument 1 of ‘static QVector3D CPUGlobeRenderer::rotateY(const QVector3D&, float)’
+  222 |     static QVector3D rotateY(const QVector3D& p, float a) {
+      |                              ~~~~~~~~~~~~~~~~~^
+earth.cpp:262:43: error: request for member ‘z’ in ‘p’, which is of non-class type ‘QVector3D(float, float, float)’
+  262 |                 double lon = std::atan2(p.z(), p.x()); // [-pi, pi]
+      |                                           ^
+earth.cpp:262:50: error: request for member ‘x’ in ‘p’, which is of non-class type ‘QVector3D(float, float, float)’
+  262 |                 double lon = std::atan2(p.z(), p.x()); // [-pi, pi]
+      |                                                  ^
+earth.cpp:263:42: error: request for member ‘y’ in ‘p’, which is of non-class type ‘QVector3D(float, float, float)’
+  263 |                 double lat = std::asin(p.y());         // [-pi/2, pi/2]
+      |                                          ^
+earth.cpp:277:72: error: request for member ‘normalized’ in ‘p’, which is of non-class type ‘QVector3D(float, float, float)’
+  277 |                 float lambert = std::max(0.0f, QVector3D::dotProduct(p.normalized(), sunDir));
+      |                                                                        ^~~~~~~~~~
+earth.cpp: In static member function ‘static QColor CPUGlobeRenderer::mixColor(const QColor&, const QColor&, double)’:
+earth.cpp:349:21: error: no matching function for call to ‘lerp(int, int, double&)’
+  349 |             int(lerp(a.red(),   b.red(),   t)),
+      |                 ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:35:24: note: candidate: ‘template<class T> T lerp(T, T, T)’
+   35 | template<typename T> T lerp(T a, T b, T t) { return a + (b - a) * t; }
+      |                        ^~~~
+earth.cpp:35:24: note:   template argument deduction/substitution failed:
+earth.cpp:349:21: note:   deduced conflicting types for parameter ‘T’ (‘int’ and ‘double’)
+  349 |             int(lerp(a.red(),   b.red(),   t)),
+      |                 ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:350:21: error: no matching function for call to ‘lerp(int, int, double&)’
+  350 |             int(lerp(a.green(), b.green(), t)),
+      |                 ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:35:24: note: candidate: ‘template<class T> T lerp(T, T, T)’
+   35 | template<typename T> T lerp(T a, T b, T t) { return a + (b - a) * t; }
+      |                        ^~~~
+earth.cpp:35:24: note:   template argument deduction/substitution failed:
+earth.cpp:350:21: note:   deduced conflicting types for parameter ‘T’ (‘int’ and ‘double’)
+  350 |             int(lerp(a.green(), b.green(), t)),
+      |                 ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:351:21: error: no matching function for call to ‘lerp(int, int, double&)’
+  351 |             int(lerp(a.blue(),  b.blue(),  t))
+      |                 ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:35:24: note: candidate: ‘template<class T> T lerp(T, T, T)’
+   35 | template<typename T> T lerp(T a, T b, T t) { return a + (b - a) * t; }
+      |                        ^~~~
+earth.cpp:35:24: note:   template argument deduction/substitution failed:
+earth.cpp:351:21: note:   deduced conflicting types for parameter ‘T’ (‘int’ and ‘double’)
+  351 |             int(lerp(a.blue(),  b.blue(),  t))
+      |                 ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp: In member function ‘virtual void GlobeWidget::resizeEvent(QResizeEvent*)’:
+earth.cpp:427:36: warning: unused parameter ‘e’ [-Wunused-parameter]
+  427 |     void resizeEvent(QResizeEvent* e) override {
+      |                      ~~~~~~~~~~~~~~^
+earth.cpp: In member function ‘void GlobeWidget::onAtlasUpdated(const QImage&, int, bool)’:
+earth.cpp:482:58: warning: unused parameter ‘complete’ [-Wunused-parameter]
+  482 |     void onAtlasUpdated(const QImage& atlas, int z, bool complete) {
+      |                                                     ~~~~~^~~~~~~~
+make: *** [Makefile:444: earth.o] Fehler 1

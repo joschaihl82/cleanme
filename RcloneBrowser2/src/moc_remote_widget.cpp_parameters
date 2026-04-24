@@ -1,0 +1,6 @@
+-I/home/josh/RcloneBrowser2/src
+-I/home/josh/RcloneBrowser2/src
+-DRCLONE_BROWSER_VERSION="1.2"
+-o
+/home/josh/RcloneBrowser2/src/moc_remote_widget.cpp
+/home/josh/RcloneBrowser2/src/remote_widget.h

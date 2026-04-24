@@ -1,0 +1,33 @@
+earth.cpp: In member function ‘virtual void TrippyMarbleWidget::customPaint(Marble::GeoPainter*)’:
+earth.cpp:210:34: error: invalid ‘static_cast’ from type ‘Marble::GeoDataPoint’ to type ‘const Marble::GeoDataCoordinates&’
+  210 |             painter->drawEllipse(static_cast<const GeoDataCoordinates&>(currentGeoPoint), 6.0, 6.0, false);
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:221:35: error: invalid ‘static_cast’ from type ‘Marble::GeoDataPoint’ to type ‘const Marble::GeoDataCoordinates&’
+  221 |                 painter->drawLine(static_cast<const GeoDataCoordinates&>(currentGeoPoint), static_cast<const GeoDataCoordinates&>(lastGeoPoint));
+      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:221:92: error: invalid ‘static_cast’ from type ‘Marble::GeoDataPoint’ to type ‘const Marble::GeoDataCoordinates&’
+  221 |                 painter->drawLine(static_cast<const GeoDataCoordinates&>(currentGeoPoint), static_cast<const GeoDataCoordinates&>(lastGeoPoint));
+      |                                                                                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:228:33: warning: implicitly-declared ‘Marble::GeoDataPoint& Marble::GeoDataPoint::operator=(const Marble::GeoDataPoint&)’ is deprecated [-Wdeprecated-copy]
+  228 |                 selectedPoint = currentGeoPoint;
+      |                                 ^~~~~~~~~~~~~~~
+In file included from earth.cpp:34:
+/usr/include/marble/GeoDataPoint.h:48:5: note: because ‘Marble::GeoDataPoint’ has user-provided ‘Marble::GeoDataPoint::GeoDataPoint(const Marble::GeoDataPoint&)’
+   48 |     GeoDataPoint( const GeoDataPoint& other );
+      |     ^~~~~~~~~~~~
+earth.cpp:234:123: warning: implicitly-declared ‘Marble::GeoDataPoint& Marble::GeoDataPoint::operator=(const Marble::GeoDataPoint&)’ is deprecated [-Wdeprecated-copy]
+  234 |                     selectedSourcePoint = GeoDataPoint(last.getGpsLong(), last.getGpsLat(), 0 , GeoDataCoordinates::Degree);
+      |                                                                                                                           ^
+/usr/include/marble/GeoDataPoint.h:48:5: note: because ‘Marble::GeoDataPoint’ has user-provided ‘Marble::GeoDataPoint::GeoDataPoint(const Marble::GeoDataPoint&)’
+   48 |     GeoDataPoint( const GeoDataPoint& other );
+      |     ^~~~~~~~~~~~
+earth.cpp:244:34: error: invalid ‘static_cast’ from type ‘Marble::GeoDataPoint’ to type ‘const Marble::GeoDataCoordinates&’
+  244 |             painter->drawEllipse(static_cast<const GeoDataCoordinates&>(selectedPoint), 6.0, 6.0, false);
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:248:35: error: invalid ‘static_cast’ from type ‘Marble::GeoDataPoint’ to type ‘const Marble::GeoDataCoordinates&’
+  248 |                 painter->drawLine(static_cast<const GeoDataCoordinates&>(selectedPoint), static_cast<const GeoDataCoordinates&>(selectedSourcePoint));
+      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:248:90: error: invalid ‘static_cast’ from type ‘Marble::GeoDataPoint’ to type ‘const Marble::GeoDataCoordinates&’
+  248 |                 painter->drawLine(static_cast<const GeoDataCoordinates&>(selectedPoint), static_cast<const GeoDataCoordinates&>(selectedSourcePoint));
+      |                                                                                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+make: *** [Makefile:447: earth.o] Fehler 1

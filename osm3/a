@@ -1,0 +1,21 @@
+earth.cpp: In member function ‘void SatelliteImageDownloader::downloadTile(int, int, int)’:
+earth.cpp:435:28: warning: parentheses were disambiguated as a function declaration [-Wvexing-parse]
+  435 |     QNetworkRequest request(QUrl(url));
+      |                            ^~~~~~~~~~~
+earth.cpp:435:28: note: replace parentheses with braces to declare a variable
+  435 |     QNetworkRequest request(QUrl(url));
+      |                            ^~~~~~~~~~~
+      |                            -
+      |                            {         -
+      |                                      }
+earth.cpp:436:49: error: cannot convert ‘QNetworkRequest(QUrl)’ to ‘const QNetworkRequest&’
+  436 |     QNetworkReply *reply = m_networkManager.get(request);
+      |                                                 ^~~~~~~
+      |                                                 |
+      |                                                 QNetworkRequest(QUrl)
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtNetwork/QNetworkAccessManager:1,
+                 from earth.cpp:21:
+/usr/include/x86_64-linux-gnu/qt5/QtNetwork/qnetworkaccessmanager.h:137:47: note:   initializing argument 1 of ‘QNetworkReply* QNetworkAccessManager::get(const QNetworkRequest&)’
+  137 |     QNetworkReply *get(const QNetworkRequest &request);
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+make: *** [Makefile:426: earth.o] Fehler 1

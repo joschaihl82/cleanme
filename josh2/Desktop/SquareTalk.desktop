@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=SquareTalk
+Exec=env "WINEPREFIX=/home/josh/.wine" wine "C:\\\\users\\\\josh\\\\AppData\\\\Local\\\\SquareTalk\\\\SquareTalk.exe" ""
+Type=Application
+StartupNotify=true
+Path=/home/josh/.wine/drive_c/users/josh/AppData/Local/SquareTalk
+Icon=4662_SquareTalk.0
+StartupWMClass=squaretalk.exe

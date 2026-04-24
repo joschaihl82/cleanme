@@ -1,0 +1,5 @@
+WaveWriter_autogen/timestamp: \
+	/home/joscha/DSPatcher/DSPatchables/Components/WaveWriter/CMakeLists.txt \
+	/home/joscha/DSPatcher/DSPatchables/Components/WaveWriter/WaveWriter.cpp \
+	/home/joscha/DSPatcher/DSPatchables/Components/WaveWriter/WaveWriter.h \
+	/usr/bin/cmake

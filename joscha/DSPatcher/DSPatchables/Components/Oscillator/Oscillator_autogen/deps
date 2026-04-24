@@ -1,0 +1,5 @@
+Oscillator_autogen/timestamp: \
+	/home/joscha/DSPatcher/DSPatchables/Components/Oscillator/CMakeLists.txt \
+	/home/joscha/DSPatcher/DSPatchables/Components/Oscillator/Oscillator.cpp \
+	/home/joscha/DSPatcher/DSPatchables/Components/Oscillator/Oscillator.h \
+	/usr/bin/cmake

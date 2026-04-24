@@ -1,0 +1,2056 @@
+pico.c:16:20: warning: extra tokens at end of #include directive
+   16 | #include <limits.h>  // UINT_MAX
+      |                    ^
+pico.c:17:20: warning: extra tokens at end of #include directive
+   17 | #include <stdint.h>  // int*_t
+      |                    ^
+pico.c:37:15: error: stray ‘\302’ in program
+   37 |     PCM_ACCESS<U+00A0> <U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_ACCESS,
+      |               ^~~~~~~~
+pico.c:37:17: error: stray ‘\302’ in program
+   37 |     PCM_ACCESS<U+00A0> <U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_ACCESS,
+      |                        ^~~~~~~~
+pico.c:37:19: error: stray ‘\302’ in program
+   37 |     PCM_ACCESS<U+00A0> <U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_ACCESS,
+      |                                 ^~~~~~~~
+pico.c:38:15: error: stray ‘\302’ in program
+   38 |     PCM_FORMAT<U+00A0> <U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_FORMAT,
+      |               ^~~~~~~~
+pico.c:38:17: error: stray ‘\302’ in program
+   38 |     PCM_FORMAT<U+00A0> <U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_FORMAT,
+      |                        ^~~~~~~~
+pico.c:38:19: error: stray ‘\302’ in program
+   38 |     PCM_FORMAT<U+00A0> <U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_FORMAT,
+      |                                 ^~~~~~~~
+pico.c:39:17: error: stray ‘\302’ in program
+   39 |     PCM_CHANNELS<U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_CHANNELS,
+      |                 ^~~~~~~~
+pico.c:39:19: error: stray ‘\302’ in program
+   39 |     PCM_CHANNELS<U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_CHANNELS,
+      |                          ^~~~~~~~
+pico.c:40:13: error: stray ‘\302’ in program
+   40 |     PCM_RATE<U+00A0> <U+00A0> <U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_RATE,
+      |             ^~~~~~~~
+pico.c:40:15: error: stray ‘\302’ in program
+   40 |     PCM_RATE<U+00A0> <U+00A0> <U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_RATE,
+      |                      ^~~~~~~~
+pico.c:40:17: error: stray ‘\302’ in program
+   40 |     PCM_RATE<U+00A0> <U+00A0> <U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_RATE,
+      |                               ^~~~~~~~
+pico.c:40:19: error: stray ‘\302’ in program
+   40 |     PCM_RATE<U+00A0> <U+00A0> <U+00A0> <U+00A0> = SNDRV_PCM_HW_PARAM_RATE,
+      |                                        ^~~~~~~~
+pico.c:43:18: error: stray ‘\302’ in program
+   43 |     PCM_LAST_MASK<U+00A0> <U+00A0>= SNDRV_PCM_HW_PARAM_LAST_MASK,<U+00A0> <U+00A0> <U+00A0> // Letzter Mask-Parameter
+      |                  ^~~~~~~~
+pico.c:43:20: error: stray ‘\302’ in program
+   43 |     PCM_LAST_MASK<U+00A0> <U+00A0>= SNDRV_PCM_HW_PARAM_LAST_MASK,<U+00A0> <U+00A0> <U+00A0> // Letzter Mask-Parameter
+      |                           ^~~~~~~~
+pico.c:43:52: error: stray ‘\302’ in program
+   43 |     PCM_LAST_MASK<U+00A0> <U+00A0>= SNDRV_PCM_HW_PARAM_LAST_MASK,<U+00A0> <U+00A0> <U+00A0> // Letzter Mask-Parameter
+      |                                                                  ^~~~~~~~
+pico.c:43:54: error: stray ‘\302’ in program
+   43 |     PCM_LAST_MASK<U+00A0> <U+00A0>= SNDRV_PCM_HW_PARAM_LAST_MASK,<U+00A0> <U+00A0> <U+00A0> // Letzter Mask-Parameter
+      |                                                                           ^~~~~~~~
+pico.c:43:56: error: stray ‘\302’ in program
+   43 |     PCM_LAST_MASK<U+00A0> <U+00A0>= SNDRV_PCM_HW_PARAM_LAST_MASK,<U+00A0> <U+00A0> <U+00A0> // Letzter Mask-Parameter
+      |                                                                                    ^~~~~~~~
+pico.c:46:19: error: stray ‘\302’ in program
+   46 |     PCM_INTERRUPT,<U+00A0> <U+00A0> <U+00A0> // Custom flag
+      |                   ^~~~~~~~
+pico.c:46:21: error: stray ‘\302’ in program
+   46 |     PCM_INTERRUPT,<U+00A0> <U+00A0> <U+00A0> // Custom flag
+      |                            ^~~~~~~~
+pico.c:46:23: error: stray ‘\302’ in program
+   46 |     PCM_INTERRUPT,<U+00A0> <U+00A0> <U+00A0> // Custom flag
+      |                                     ^~~~~~~~
+pico.c:47:21: error: stray ‘\302’ in program
+   47 |     PCM_TSTAMP_TYPE,<U+00A0> <U+00A0> // Software parameter
+      |                     ^~~~~~~~
+pico.c:47:23: error: stray ‘\302’ in program
+   47 |     PCM_TSTAMP_TYPE,<U+00A0> <U+00A0> // Software parameter
+      |                              ^~~~~~~~
+pico.c:48:19: error: stray ‘\302’ in program
+   48 |     PCM_AVAIL_MIN,<U+00A0> <U+00A0> <U+00A0> // Software parameter
+      |                   ^~~~~~~~
+pico.c:48:21: error: stray ‘\302’ in program
+   48 |     PCM_AVAIL_MIN,<U+00A0> <U+00A0> <U+00A0> // Software parameter
+      |                            ^~~~~~~~
+pico.c:48:23: error: stray ‘\302’ in program
+   48 |     PCM_AVAIL_MIN,<U+00A0> <U+00A0> <U+00A0> // Software parameter
+      |                                     ^~~~~~~~
+pico.c:52:22: error: stray ‘\302’ in program
+   52 |     PCM_SILENCE_SIZE,<U+00A0> <U+00A0> // Software parameter
+      |                      ^~~~~~~~
+pico.c:52:24: error: stray ‘\302’ in program
+   52 |     PCM_SILENCE_SIZE,<U+00A0> <U+00A0> // Software parameter
+      |                               ^~~~~~~~
+pico.c:56:9: warning: ISO C99 requires whitespace after the macro name
+   56 | #define PCM_OUTPUT    0
+      |         ^~~~~~~~~~
+pico.c:57:9: warning: ISO C99 requires whitespace after the macro name
+   57 | #define PCM_INPUT     1
+      |         ^~~~~~~~~
+pico.c:71:28: error: field ‘control’ has incomplete type
+   71 |     struct snd_pcm_control control;
+      |                            ^~~~~~~
+pico.c:86:1: error: stray ‘\302’ in program
+   86 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      | ^~~~~~~~
+pico.c:86:3: error: stray ‘\302’ in program
+   86 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |          ^~~~~~~~
+pico.c:86:5: error: stray ‘\302’ in program
+   86 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                   ^~~~~~~~
+pico.c:86:7: error: stray ‘\302’ in program
+   86 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                            ^~~~~~~~
+pico.c:86:9: error: stray ‘\302’ in program
+   86 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                     ^~~~~~~~
+pico.c:86:11: error: stray ‘\302’ in program
+   86 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                              ^~~~~~~~
+pico.c:86:13: error: stray ‘\302’ in program
+   86 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                                       ^~~~~~~~
+pico.c:86:15: error: stray ‘\302’ in program
+   86 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                                                ^~~~~~~~
+pico.c:86:17: error: stray ‘\302’ in program
+   86 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                                                         ^~~~~~~~
+pico.c:86:19: error: stray ‘\302’ in program
+   86 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                                                                  ^~~~~~~~
+pico.c:89:1: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      | ^~~~~~~~
+pico.c:89:3: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      |          ^~~~~~~~
+pico.c:89:5: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      |                   ^~~~~~~~
+pico.c:89:7: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      |                            ^~~~~~~~
+pico.c:89:9: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      |                                     ^~~~~~~~
+pico.c:89:11: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      |                                              ^~~~~~~~
+pico.c:89:13: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      |                                                       ^~~~~~~~
+pico.c:89:15: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      |                                                                ^~~~~~~~
+pico.c:89:17: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      |                                                                         ^~~~~~~~
+pico.c:89:19: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      |                                                                                  ^~~~~~~~
+pico.c:89:21: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      |                                                                                           ^~~~~~~~
+pico.c:89:23: error: stray ‘\302’ in program
+   89 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max);
+      |                                                                                                    ^~~~~~~~
+pico.c:96:1: error: stray ‘\302’ in program
+   96 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      | ^~~~~~~~
+pico.c:96:3: error: stray ‘\302’ in program
+   96 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |          ^~~~~~~~
+pico.c:96:5: error: stray ‘\302’ in program
+   96 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                   ^~~~~~~~
+pico.c:96:7: error: stray ‘\302’ in program
+   96 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                            ^~~~~~~~
+pico.c:96:9: error: stray ‘\302’ in program
+   96 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                     ^~~~~~~~
+pico.c:96:11: error: stray ‘\302’ in program
+   96 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                              ^~~~~~~~
+pico.c:96:13: error: stray ‘\302’ in program
+   96 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                                       ^~~~~~~~
+pico.c:96:15: error: stray ‘\302’ in program
+   96 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                                                ^~~~~~~~
+pico.c:96:17: error: stray ‘\302’ in program
+   96 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                                                         ^~~~~~~~
+pico.c:96:19: error: stray ‘\302’ in program
+   96 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value);
+      |                                                                                  ^~~~~~~~
+pico.c:99:1: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      | ^~~~~~~~
+pico.c:99:3: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      |          ^~~~~~~~
+pico.c:99:5: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      |                   ^~~~~~~~
+pico.c:99:7: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      |                            ^~~~~~~~
+pico.c:99:9: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      |                                     ^~~~~~~~
+pico.c:99:11: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      |                                              ^~~~~~~~
+pico.c:99:13: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      |                                                       ^~~~~~~~
+pico.c:99:15: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      |                                                                ^~~~~~~~
+pico.c:99:17: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      |                                                                         ^~~~~~~~
+pico.c:99:19: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      |                                                                                  ^~~~~~~~
+pico.c:99:21: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      |                                                                                           ^~~~~~~~
+pico.c:99:23: error: stray ‘\302’ in program
+   99 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max);
+      |                                                                                                    ^~~~~~~~
+pico.c: In function ‘get_mask_struct’:
+pico.c:131:1: error: stray ‘\302’ in program
+  131 | <U+00A0> <U+00A0> return &p->masks[parameter - SNDRV_PCM_HW_PARAM_FIRST_MASK];
+      | ^~~~~~~~
+pico.c:131:3: error: stray ‘\302’ in program
+  131 | <U+00A0> <U+00A0> return &p->masks[parameter - SNDRV_PCM_HW_PARAM_FIRST_MASK];
+      |          ^~~~~~~~
+pico.c: In function ‘get_interval_struct’:
+pico.c:137:1: error: stray ‘\302’ in program
+  137 | <U+00A0> <U+00A0> return &p->intervals[parameter - SNDRV_PCM_HW_PARAM_FIRST_INTERVAL];
+      | ^~~~~~~~
+pico.c:137:3: error: stray ‘\302’ in program
+  137 | <U+00A0> <U+00A0> return &p->intervals[parameter - SNDRV_PCM_HW_PARAM_FIRST_INTERVAL];
+      |          ^~~~~~~~
+pico.c: At top level:
+pico.c:142:1: error: stray ‘\302’ in program
+  142 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      | ^~~~~~~~
+pico.c:142:3: error: stray ‘\302’ in program
+  142 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |          ^~~~~~~~
+pico.c:142:5: error: stray ‘\302’ in program
+  142 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                   ^~~~~~~~
+pico.c:142:7: error: stray ‘\302’ in program
+  142 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                            ^~~~~~~~
+pico.c:142:9: error: stray ‘\302’ in program
+  142 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                     ^~~~~~~~
+pico.c:142:11: error: stray ‘\302’ in program
+  142 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                              ^~~~~~~~
+pico.c:142:13: error: stray ‘\302’ in program
+  142 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                                       ^~~~~~~~
+pico.c:142:15: error: stray ‘\302’ in program
+  142 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                                                ^~~~~~~~
+pico.c:142:17: error: stray ‘\302’ in program
+  142 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                                                         ^~~~~~~~
+pico.c:142:19: error: stray ‘\302’ in program
+  142 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                                                                  ^~~~~~~~
+pico.c: In function ‘hw_params_set_mask’:
+pico.c:144:1: error: stray ‘\302’ in program
+  144 | <U+00A0> <U+00A0> struct snd_mask *m = get_mask_struct(p, parameter);
+      | ^~~~~~~~
+pico.c:144:3: error: stray ‘\302’ in program
+  144 | <U+00A0> <U+00A0> struct snd_mask *m = get_mask_struct(p, parameter);
+      |          ^~~~~~~~
+pico.c:146:1: error: stray ‘\302’ in program
+  146 | <U+00A0> <U+00A0> // if value is set, mask is assumed as filled by
+      | ^~~~~~~~
+pico.c:146:3: error: stray ‘\302’ in program
+  146 | <U+00A0> <U+00A0> // if value is set, mask is assumed as filled by
+      |          ^~~~~~~~
+pico.c:147:1: error: stray ‘\302’ in program
+  147 | <U+00A0> <U+00A0> // hw_params_fill(), then it is cleared.
+      | ^~~~~~~~
+pico.c:147:3: error: stray ‘\302’ in program
+  147 | <U+00A0> <U+00A0> // hw_params_fill(), then it is cleared.
+      |          ^~~~~~~~
+pico.c:148:1: error: stray ‘\302’ in program
+  148 | <U+00A0> <U+00A0> if (m->bits[get_index(value)] & get_mask(value))
+      | ^~~~~~~~
+pico.c:148:3: error: stray ‘\302’ in program
+  148 | <U+00A0> <U+00A0> if (m->bits[get_index(value)] & get_mask(value))
+      |          ^~~~~~~~
+pico.c:117:21: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                     ^~~~~~~~
+pico.c:148:17: note: in expansion of macro ‘get_index’
+  148 |     if (m->bits[get_index(value)] & get_mask(value))
+      |                 ^~~~~~~~~
+pico.c:117:23: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                              ^~~~~~~~
+pico.c:148:17: note: in expansion of macro ‘get_index’
+  148 |     if (m->bits[get_index(value)] & get_mask(value))
+      |                 ^~~~~~~~~
+pico.c:117:25: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                                       ^~~~~~~~
+pico.c:148:17: note: in expansion of macro ‘get_index’
+  148 |     if (m->bits[get_index(value)] & get_mask(value))
+      |                 ^~~~~~~~~
+pico.c:117:27: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                                                ^~~~~~~~
+pico.c:148:17: note: in expansion of macro ‘get_index’
+  148 |     if (m->bits[get_index(value)] & get_mask(value))
+      |                 ^~~~~~~~~
+pico.c:118:20: error: stray ‘\302’ in program
+  118 | #define get_mask(i)<U+00A0> (1 << ((i) % 32))
+      |                    ^~~~~~~~
+pico.c:148:37: note: in expansion of macro ‘get_mask’
+  148 |     if (m->bits[get_index(value)] & get_mask(value))
+      |                                     ^~~~~~~~
+pico.c:149:1: error: stray ‘\302’ in program
+  149 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> memset(m, 0x00, sizeof(*m));
+      | ^~~~~~~~
+pico.c:149:3: error: stray ‘\302’ in program
+  149 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> memset(m, 0x00, sizeof(*m));
+      |          ^~~~~~~~
+pico.c:149:5: error: stray ‘\302’ in program
+  149 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> memset(m, 0x00, sizeof(*m));
+      |                   ^~~~~~~~
+pico.c:149:7: error: stray ‘\302’ in program
+  149 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> memset(m, 0x00, sizeof(*m));
+      |                            ^~~~~~~~
+pico.c:151:1: error: stray ‘\302’ in program
+  151 | <U+00A0> <U+00A0> m->bits[get_index(value)] |= get_mask(value);
+      | ^~~~~~~~
+pico.c:151:3: error: stray ‘\302’ in program
+  151 | <U+00A0> <U+00A0> m->bits[get_index(value)] |= get_mask(value);
+      |          ^~~~~~~~
+pico.c:117:21: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                     ^~~~~~~~
+pico.c:151:13: note: in expansion of macro ‘get_index’
+  151 |     m->bits[get_index(value)] |= get_mask(value);
+      |             ^~~~~~~~~
+pico.c:117:23: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                              ^~~~~~~~
+pico.c:151:13: note: in expansion of macro ‘get_index’
+  151 |     m->bits[get_index(value)] |= get_mask(value);
+      |             ^~~~~~~~~
+pico.c:117:25: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                                       ^~~~~~~~
+pico.c:151:13: note: in expansion of macro ‘get_index’
+  151 |     m->bits[get_index(value)] |= get_mask(value);
+      |             ^~~~~~~~~
+pico.c:117:27: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                                                ^~~~~~~~
+pico.c:151:13: note: in expansion of macro ‘get_index’
+  151 |     m->bits[get_index(value)] |= get_mask(value);
+      |             ^~~~~~~~~
+pico.c:118:20: error: stray ‘\302’ in program
+  118 | #define get_mask(i)<U+00A0> (1 << ((i) % 32))
+      |                    ^~~~~~~~
+pico.c:151:34: note: in expansion of macro ‘get_mask’
+  151 |     m->bits[get_index(value)] |= get_mask(value);
+      |                                  ^~~~~~~~
+pico.c: At top level:
+pico.c:156:1: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      | ^~~~~~~~
+pico.c:156:3: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      |          ^~~~~~~~
+pico.c:156:5: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      |                   ^~~~~~~~
+pico.c:156:7: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      |                            ^~~~~~~~
+pico.c:156:9: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      |                                     ^~~~~~~~
+pico.c:156:11: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      |                                              ^~~~~~~~
+pico.c:156:13: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      |                                                       ^~~~~~~~
+pico.c:156:15: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      |                                                                ^~~~~~~~
+pico.c:156:17: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      |                                                                         ^~~~~~~~
+pico.c:156:19: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      |                                                                                  ^~~~~~~~
+pico.c:156:21: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      |                                                                                           ^~~~~~~~
+pico.c:156:23: error: stray ‘\302’ in program
+  156 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int min, unsigned int max)
+      |                                                                                                    ^~~~~~~~
+pico.c: In function ‘hw_params_set_interval’:
+pico.c:158:1: error: stray ‘\302’ in program
+  158 | <U+00A0> <U+00A0> struct snd_interval *i = get_interval_struct(p, parameter);
+      | ^~~~~~~~
+pico.c:158:3: error: stray ‘\302’ in program
+  158 | <U+00A0> <U+00A0> struct snd_interval *i = get_interval_struct(p, parameter);
+      |          ^~~~~~~~
+pico.c:160:1: error: stray ‘\302’ in program
+  160 | <U+00A0> <U+00A0> // close interval
+      | ^~~~~~~~
+pico.c:160:3: error: stray ‘\302’ in program
+  160 | <U+00A0> <U+00A0> // close interval
+      |          ^~~~~~~~
+pico.c:161:1: error: stray ‘\302’ in program
+  161 | <U+00A0> <U+00A0> i->openmin = 0;
+      | ^~~~~~~~
+pico.c:161:3: error: stray ‘\302’ in program
+  161 | <U+00A0> <U+00A0> i->openmin = 0;
+      |          ^~~~~~~~
+pico.c:162:1: error: stray ‘\302’ in program
+  162 | <U+00A0> <U+00A0> i->openmax = 0;
+      | ^~~~~~~~
+pico.c:162:3: error: stray ‘\302’ in program
+  162 | <U+00A0> <U+00A0> i->openmax = 0;
+      |          ^~~~~~~~
+pico.c:163:1: error: stray ‘\302’ in program
+  163 | <U+00A0> <U+00A0> i->integer = 1;
+      | ^~~~~~~~
+pico.c:163:3: error: stray ‘\302’ in program
+  163 | <U+00A0> <U+00A0> i->integer = 1;
+      |          ^~~~~~~~
+pico.c:165:1: error: stray ‘\302’ in program
+  165 | <U+00A0> <U+00A0> // TODO: can a refined interval be empty?
+      | ^~~~~~~~
+pico.c:165:3: error: stray ‘\302’ in program
+  165 | <U+00A0> <U+00A0> // TODO: can a refined interval be empty?
+      |          ^~~~~~~~
+pico.c:167:1: error: stray ‘\302’ in program
+  167 | <U+00A0> <U+00A0> i->min = min;
+      | ^~~~~~~~
+pico.c:167:3: error: stray ‘\302’ in program
+  167 | <U+00A0> <U+00A0> i->min = min;
+      |          ^~~~~~~~
+pico.c:168:1: error: stray ‘\302’ in program
+  168 | <U+00A0> <U+00A0> i->max = max;
+      | ^~~~~~~~
+pico.c:168:3: error: stray ‘\302’ in program
+  168 | <U+00A0> <U+00A0> i->max = max;
+      |          ^~~~~~~~
+pico.c: In function ‘hw_params_set’:
+pico.c:174:1: error: stray ‘\302’ in program
+  174 | <U+00A0> <U+00A0> if (is_mask(parameter))
+      | ^~~~~~~~
+pico.c:174:3: error: stray ‘\302’ in program
+  174 | <U+00A0> <U+00A0> if (is_mask(parameter))
+      |          ^~~~~~~~
+pico.c:121:1: error: stray ‘\302’ in program
+  121 | <U+00A0> <U+00A0> (parameter >= SNDRV_PCM_HW_PARAM_FIRST_MASK && \
+      | ^~~~~~~~
+pico.c:174:9: note: in expansion of macro ‘is_mask’
+  174 |     if (is_mask(parameter))
+      |         ^~~~~~~
+pico.c:121:3: error: stray ‘\302’ in program
+  121 | <U+00A0> <U+00A0> (parameter >= SNDRV_PCM_HW_PARAM_FIRST_MASK && \
+      |          ^~~~~~~~
+pico.c:174:9: note: in expansion of macro ‘is_mask’
+  174 |     if (is_mask(parameter))
+      |         ^~~~~~~
+pico.c:122:1: error: stray ‘\302’ in program
+  122 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_MASK)
+      | ^~~~~~~~
+pico.c:174:9: note: in expansion of macro ‘is_mask’
+  174 |     if (is_mask(parameter))
+      |         ^~~~~~~
+pico.c:122:3: error: stray ‘\302’ in program
+  122 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_MASK)
+      |          ^~~~~~~~
+pico.c:174:9: note: in expansion of macro ‘is_mask’
+  174 |     if (is_mask(parameter))
+      |         ^~~~~~~
+pico.c:122:5: error: stray ‘\302’ in program
+  122 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_MASK)
+      |                   ^~~~~~~~
+pico.c:174:9: note: in expansion of macro ‘is_mask’
+  174 |     if (is_mask(parameter))
+      |         ^~~~~~~
+pico.c:175:1: error: stray ‘\302’ in program
+  175 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_mask(p, parameter, value);
+      | ^~~~~~~~
+pico.c:175:3: error: stray ‘\302’ in program
+  175 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_mask(p, parameter, value);
+      |          ^~~~~~~~
+pico.c:175:5: error: stray ‘\302’ in program
+  175 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_mask(p, parameter, value);
+      |                   ^~~~~~~~
+pico.c:175:7: error: stray ‘\302’ in program
+  175 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_mask(p, parameter, value);
+      |                            ^~~~~~~~
+pico.c:176:1: error: stray ‘\302’ in program
+  176 | <U+00A0> <U+00A0> else if (is_interval(parameter))
+      | ^~~~~~~~
+pico.c:176:3: error: stray ‘\302’ in program
+  176 | <U+00A0> <U+00A0> else if (is_interval(parameter))
+      |          ^~~~~~~~
+pico.c:125:1: error: stray ‘\302’ in program
+  125 | <U+00A0> <U+00A0> (parameter >= SNDRV_PCM_HW_PARAM_FIRST_INTERVAL && \
+      | ^~~~~~~~
+pico.c:176:14: note: in expansion of macro ‘is_interval’
+  176 |     else if (is_interval(parameter))
+      |              ^~~~~~~~~~~
+pico.c:125:3: error: stray ‘\302’ in program
+  125 | <U+00A0> <U+00A0> (parameter >= SNDRV_PCM_HW_PARAM_FIRST_INTERVAL && \
+      |          ^~~~~~~~
+pico.c:176:14: note: in expansion of macro ‘is_interval’
+  176 |     else if (is_interval(parameter))
+      |              ^~~~~~~~~~~
+pico.c:126:1: error: stray ‘\302’ in program
+  126 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_INTERVAL)
+      | ^~~~~~~~
+pico.c:176:14: note: in expansion of macro ‘is_interval’
+  176 |     else if (is_interval(parameter))
+      |              ^~~~~~~~~~~
+pico.c:126:3: error: stray ‘\302’ in program
+  126 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_INTERVAL)
+      |          ^~~~~~~~
+pico.c:176:14: note: in expansion of macro ‘is_interval’
+  176 |     else if (is_interval(parameter))
+      |              ^~~~~~~~~~~
+pico.c:126:5: error: stray ‘\302’ in program
+  126 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_INTERVAL)
+      |                   ^~~~~~~~
+pico.c:176:14: note: in expansion of macro ‘is_interval’
+  176 |     else if (is_interval(parameter))
+      |              ^~~~~~~~~~~
+pico.c:177:1: error: stray ‘\302’ in program
+  177 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_interval(p, parameter, value, value);
+      | ^~~~~~~~
+pico.c:177:3: error: stray ‘\302’ in program
+  177 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_interval(p, parameter, value, value);
+      |          ^~~~~~~~
+pico.c:177:5: error: stray ‘\302’ in program
+  177 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_interval(p, parameter, value, value);
+      |                   ^~~~~~~~
+pico.c:177:7: error: stray ‘\302’ in program
+  177 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_interval(p, parameter, value, value);
+      |                            ^~~~~~~~
+pico.c: At top level:
+pico.c:185:1: error: stray ‘\302’ in program
+  185 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      | ^~~~~~~~
+pico.c:185:3: error: stray ‘\302’ in program
+  185 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |          ^~~~~~~~
+pico.c:185:5: error: stray ‘\302’ in program
+  185 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                   ^~~~~~~~
+pico.c:185:7: error: stray ‘\302’ in program
+  185 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                            ^~~~~~~~
+pico.c:185:9: error: stray ‘\302’ in program
+  185 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                     ^~~~~~~~
+pico.c:185:11: error: stray ‘\302’ in program
+  185 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                              ^~~~~~~~
+pico.c:185:13: error: stray ‘\302’ in program
+  185 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                                       ^~~~~~~~
+pico.c:185:15: error: stray ‘\302’ in program
+  185 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                                                ^~~~~~~~
+pico.c:185:17: error: stray ‘\302’ in program
+  185 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                                                         ^~~~~~~~
+pico.c:185:19: error: stray ‘\302’ in program
+  185 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int value)
+      |                                                                                  ^~~~~~~~
+pico.c: In function ‘hw_params_get_mask’:
+pico.c:187:1: error: stray ‘\302’ in program
+  187 | <U+00A0> <U+00A0> struct snd_mask *m = get_mask_struct(p, parameter);
+      | ^~~~~~~~
+pico.c:187:3: error: stray ‘\302’ in program
+  187 | <U+00A0> <U+00A0> struct snd_mask *m = get_mask_struct(p, parameter);
+      |          ^~~~~~~~
+pico.c:189:1: error: stray ‘\302’ in program
+  189 | <U+00A0> <U+00A0> return m->bits[get_index(value)] & get_mask(value);
+      | ^~~~~~~~
+pico.c:189:3: error: stray ‘\302’ in program
+  189 | <U+00A0> <U+00A0> return m->bits[get_index(value)] & get_mask(value);
+      |          ^~~~~~~~
+pico.c:117:21: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                     ^~~~~~~~
+pico.c:189:20: note: in expansion of macro ‘get_index’
+  189 |     return m->bits[get_index(value)] & get_mask(value);
+      |                    ^~~~~~~~~
+pico.c:117:23: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                              ^~~~~~~~
+pico.c:189:20: note: in expansion of macro ‘get_index’
+  189 |     return m->bits[get_index(value)] & get_mask(value);
+      |                    ^~~~~~~~~
+pico.c:117:25: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                                       ^~~~~~~~
+pico.c:189:20: note: in expansion of macro ‘get_index’
+  189 |     return m->bits[get_index(value)] & get_mask(value);
+      |                    ^~~~~~~~~
+pico.c:117:27: error: stray ‘\302’ in program
+  117 | #define get_index(i)<U+00A0> <U+00A0> <U+00A0> <U+00A0>((i) / 32)
+      |                                                ^~~~~~~~
+pico.c:189:20: note: in expansion of macro ‘get_index’
+  189 |     return m->bits[get_index(value)] & get_mask(value);
+      |                    ^~~~~~~~~
+pico.c:118:20: error: stray ‘\302’ in program
+  118 | #define get_mask(i)<U+00A0> (1 << ((i) % 32))
+      |                    ^~~~~~~~
+pico.c:189:40: note: in expansion of macro ‘get_mask’
+  189 |     return m->bits[get_index(value)] & get_mask(value);
+      |                                        ^~~~~~~~
+pico.c: At top level:
+pico.c:195:1: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      | ^~~~~~~~
+pico.c:195:3: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      |          ^~~~~~~~
+pico.c:195:5: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      |                   ^~~~~~~~
+pico.c:195:7: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      |                            ^~~~~~~~
+pico.c:195:9: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      |                                     ^~~~~~~~
+pico.c:195:11: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      |                                              ^~~~~~~~
+pico.c:195:13: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      |                                                       ^~~~~~~~
+pico.c:195:15: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      |                                                                ^~~~~~~~
+pico.c:195:17: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      |                                                                         ^~~~~~~~
+pico.c:195:19: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      |                                                                                  ^~~~~~~~
+pico.c:195:21: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      |                                                                                           ^~~~~~~~
+pico.c:195:23: error: stray ‘\302’ in program
+  195 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>unsigned int *min, unsigned int *max)
+      |                                                                                                    ^~~~~~~~
+pico.c: In function ‘hw_params_get_interval’:
+pico.c:197:1: error: stray ‘\302’ in program
+  197 | <U+00A0> <U+00A0> struct snd_interval *i = get_interval_struct(p, parameter);
+      | ^~~~~~~~
+pico.c:197:3: error: stray ‘\302’ in program
+  197 | <U+00A0> <U+00A0> struct snd_interval *i = get_interval_struct(p, parameter);
+      |          ^~~~~~~~
+pico.c:199:1: error: stray ‘\302’ in program
+  199 | <U+00A0> <U+00A0> // return closed interval
+      | ^~~~~~~~
+pico.c:199:3: error: stray ‘\302’ in program
+  199 | <U+00A0> <U+00A0> // return closed interval
+      |          ^~~~~~~~
+pico.c:200:1: error: stray ‘\302’ in program
+  200 | <U+00A0> <U+00A0> *min = i->min + i->openmin;
+      | ^~~~~~~~
+pico.c:200:3: error: stray ‘\302’ in program
+  200 | <U+00A0> <U+00A0> *min = i->min + i->openmin;
+      |          ^~~~~~~~
+pico.c:201:1: error: stray ‘\302’ in program
+  201 | <U+00A0> <U+00A0> *max = i->max - i->openmax;
+      | ^~~~~~~~
+pico.c:201:3: error: stray ‘\302’ in program
+  201 | <U+00A0> <U+00A0> *max = i->max - i->openmax;
+      |          ^~~~~~~~
+pico.c: In function ‘hw_params_get’:
+pico.c:207:1: error: stray ‘\302’ in program
+  207 | <U+00A0> <U+00A0> unsigned int ret, tmp;
+      | ^~~~~~~~
+pico.c:207:3: error: stray ‘\302’ in program
+  207 | <U+00A0> <U+00A0> unsigned int ret, tmp;
+      |          ^~~~~~~~
+pico.c:209:1: error: stray ‘\302’ in program
+  209 | <U+00A0> <U+00A0> if (is_mask(parameter))
+      | ^~~~~~~~
+pico.c:209:3: error: stray ‘\302’ in program
+  209 | <U+00A0> <U+00A0> if (is_mask(parameter))
+      |          ^~~~~~~~
+pico.c:121:1: error: stray ‘\302’ in program
+  121 | <U+00A0> <U+00A0> (parameter >= SNDRV_PCM_HW_PARAM_FIRST_MASK && \
+      | ^~~~~~~~
+pico.c:209:9: note: in expansion of macro ‘is_mask’
+  209 |     if (is_mask(parameter))
+      |         ^~~~~~~
+pico.c:121:3: error: stray ‘\302’ in program
+  121 | <U+00A0> <U+00A0> (parameter >= SNDRV_PCM_HW_PARAM_FIRST_MASK && \
+      |          ^~~~~~~~
+pico.c:209:9: note: in expansion of macro ‘is_mask’
+  209 |     if (is_mask(parameter))
+      |         ^~~~~~~
+pico.c:122:1: error: stray ‘\302’ in program
+  122 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_MASK)
+      | ^~~~~~~~
+pico.c:209:9: note: in expansion of macro ‘is_mask’
+  209 |     if (is_mask(parameter))
+      |         ^~~~~~~
+pico.c:122:3: error: stray ‘\302’ in program
+  122 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_MASK)
+      |          ^~~~~~~~
+pico.c:209:9: note: in expansion of macro ‘is_mask’
+  209 |     if (is_mask(parameter))
+      |         ^~~~~~~
+pico.c:122:5: error: stray ‘\302’ in program
+  122 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_MASK)
+      |                   ^~~~~~~~
+pico.c:209:9: note: in expansion of macro ‘is_mask’
+  209 |     if (is_mask(parameter))
+      |         ^~~~~~~
+pico.c:210:1: error: stray ‘\302’ in program
+  210 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> ret = hw_params_get_mask(p, parameter, value);
+      | ^~~~~~~~
+pico.c:210:3: error: stray ‘\302’ in program
+  210 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> ret = hw_params_get_mask(p, parameter, value);
+      |          ^~~~~~~~
+pico.c:210:5: error: stray ‘\302’ in program
+  210 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> ret = hw_params_get_mask(p, parameter, value);
+      |                   ^~~~~~~~
+pico.c:210:7: error: stray ‘\302’ in program
+  210 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> ret = hw_params_get_mask(p, parameter, value);
+      |                            ^~~~~~~~
+pico.c:211:1: error: stray ‘\302’ in program
+  211 | <U+00A0> <U+00A0> else if (is_interval(parameter))
+      | ^~~~~~~~
+pico.c:211:3: error: stray ‘\302’ in program
+  211 | <U+00A0> <U+00A0> else if (is_interval(parameter))
+      |          ^~~~~~~~
+pico.c:125:1: error: stray ‘\302’ in program
+  125 | <U+00A0> <U+00A0> (parameter >= SNDRV_PCM_HW_PARAM_FIRST_INTERVAL && \
+      | ^~~~~~~~
+pico.c:211:14: note: in expansion of macro ‘is_interval’
+  211 |     else if (is_interval(parameter))
+      |              ^~~~~~~~~~~
+pico.c:125:3: error: stray ‘\302’ in program
+  125 | <U+00A0> <U+00A0> (parameter >= SNDRV_PCM_HW_PARAM_FIRST_INTERVAL && \
+      |          ^~~~~~~~
+pico.c:211:14: note: in expansion of macro ‘is_interval’
+  211 |     else if (is_interval(parameter))
+      |              ^~~~~~~~~~~
+pico.c:126:1: error: stray ‘\302’ in program
+  126 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_INTERVAL)
+      | ^~~~~~~~
+pico.c:211:14: note: in expansion of macro ‘is_interval’
+  211 |     else if (is_interval(parameter))
+      |              ^~~~~~~~~~~
+pico.c:126:3: error: stray ‘\302’ in program
+  126 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_INTERVAL)
+      |          ^~~~~~~~
+pico.c:211:14: note: in expansion of macro ‘is_interval’
+  211 |     else if (is_interval(parameter))
+      |              ^~~~~~~~~~~
+pico.c:126:5: error: stray ‘\302’ in program
+  126 | <U+00A0> <U+00A0> <U+00A0>parameter <= SNDRV_PCM_HW_PARAM_LAST_INTERVAL)
+      |                   ^~~~~~~~
+pico.c:211:14: note: in expansion of macro ‘is_interval’
+  211 |     else if (is_interval(parameter))
+      |              ^~~~~~~~~~~
+pico.c:212:1: error: stray ‘\302’ in program
+  212 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_get_interval(p, parameter, &ret, &tmp);
+      | ^~~~~~~~
+pico.c:212:3: error: stray ‘\302’ in program
+  212 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_get_interval(p, parameter, &ret, &tmp);
+      |          ^~~~~~~~
+pico.c:212:5: error: stray ‘\302’ in program
+  212 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_get_interval(p, parameter, &ret, &tmp);
+      |                   ^~~~~~~~
+pico.c:212:7: error: stray ‘\302’ in program
+  212 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_get_interval(p, parameter, &ret, &tmp);
+      |                            ^~~~~~~~
+pico.c:213:1: error: stray ‘\302’ in program
+  213 | <U+00A0> <U+00A0> else
+      | ^~~~~~~~
+pico.c:213:3: error: stray ‘\302’ in program
+  213 | <U+00A0> <U+00A0> else
+      |          ^~~~~~~~
+pico.c:214:1: error: stray ‘\302’ in program
+  214 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return 0;
+      | ^~~~~~~~
+pico.c:214:3: error: stray ‘\302’ in program
+  214 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return 0;
+      |          ^~~~~~~~
+pico.c:214:5: error: stray ‘\302’ in program
+  214 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return 0;
+      |                   ^~~~~~~~
+pico.c:214:7: error: stray ‘\302’ in program
+  214 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return 0;
+      |                            ^~~~~~~~
+pico.c:216:1: error: stray ‘\302’ in program
+  216 | <U+00A0> <U+00A0> return ret;
+      | ^~~~~~~~
+pico.c:216:3: error: stray ‘\302’ in program
+  216 | <U+00A0> <U+00A0> return ret;
+      |          ^~~~~~~~
+pico.c: At top level:
+pico.c:220:1: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      | ^~~~~~~~
+pico.c:220:3: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |          ^~~~~~~~
+pico.c:220:5: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                   ^~~~~~~~
+pico.c:220:7: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                            ^~~~~~~~
+pico.c:220:9: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                     ^~~~~~~~
+pico.c:220:11: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                              ^~~~~~~~
+pico.c:220:13: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                                       ^~~~~~~~
+pico.c:220:15: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                                                ^~~~~~~~
+pico.c:220:17: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                                                         ^~~~~~~~
+pico.c:220:19: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                                                                  ^~~~~~~~
+pico.c:220:21: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                                                                           ^~~~~~~~
+pico.c:220:23: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                                                                                    ^~~~~~~~
+pico.c:220:25: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                                                                                             ^~~~~~~~
+pico.c:220:27: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                                                                                                      ^~~~~~~~
+pico.c:220:29: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                                                                                                               ^~~~~~~~
+pico.c:220:31: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                                                                                                                        ^~~~~~~~
+pico.c:220:33: error: stray ‘\302’ in program
+  220 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> SNDRV_PCM_HW_PARAM_FIRST_INTERVAL;
+      |                                                                                                                                                 ^~~~~~~~
+pico.c: In function ‘hw_params_fill’:
+pico.c:233:1: error: stray ‘\302’ in program
+  233 | <U+00A0> <U+00A0> int i;
+      | ^~~~~~~~
+pico.c:233:3: error: stray ‘\302’ in program
+  233 | <U+00A0> <U+00A0> int i;
+      |          ^~~~~~~~
+pico.c:235:1: error: stray ‘\302’ in program
+  235 | <U+00A0> <U+00A0> // clear struct
+      | ^~~~~~~~
+pico.c:235:3: error: stray ‘\302’ in program
+  235 | <U+00A0> <U+00A0> // clear struct
+      |          ^~~~~~~~
+pico.c:236:1: error: stray ‘\302’ in program
+  236 | <U+00A0> <U+00A0> memset(p, 0, sizeof(*p));
+      | ^~~~~~~~
+pico.c:236:3: error: stray ‘\302’ in program
+  236 | <U+00A0> <U+00A0> memset(p, 0, sizeof(*p));
+      |          ^~~~~~~~
+pico.c:238:1: error: stray ‘\302’ in program
+  238 | <U+00A0> <U+00A0> // fill all masks with ones
+      | ^~~~~~~~
+pico.c:238:3: error: stray ‘\302’ in program
+  238 | <U+00A0> <U+00A0> // fill all masks with ones
+      |          ^~~~~~~~
+pico.c:239:1: error: stray ‘\302’ in program
+  239 | <U+00A0> <U+00A0> memset(p->masks, 0xff, sizeof(p->masks));
+      | ^~~~~~~~
+pico.c:239:3: error: stray ‘\302’ in program
+  239 | <U+00A0> <U+00A0> memset(p->masks, 0xff, sizeof(p->masks));
+      |          ^~~~~~~~
+pico.c:241:1: error: stray ‘\302’ in program
+  241 | <U+00A0> <U+00A0> // Fill all intervals with the lowest value in min
+      | ^~~~~~~~
+pico.c:241:3: error: stray ‘\302’ in program
+  241 | <U+00A0> <U+00A0> // Fill all intervals with the lowest value in min
+      |          ^~~~~~~~
+pico.c:242:1: error: stray ‘\302’ in program
+  242 | <U+00A0> <U+00A0> // and the highest value in max.
+      | ^~~~~~~~
+pico.c:242:3: error: stray ‘\302’ in program
+  242 | <U+00A0> <U+00A0> // and the highest value in max.
+      |          ^~~~~~~~
+pico.c:243:1: error: stray ‘\302’ in program
+  243 | <U+00A0> <U+00A0> for (i = 0; i <= INTERVAL_COUNT; i++) {
+      | ^~~~~~~~
+pico.c:243:3: error: stray ‘\302’ in program
+  243 | <U+00A0> <U+00A0> for (i = 0; i <= INTERVAL_COUNT; i++) {
+      |          ^~~~~~~~
+pico.c:244:1: error: stray ‘\302’ in program
+  244 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> p->intervals[i].min = 0;
+      | ^~~~~~~~
+pico.c:244:3: error: stray ‘\302’ in program
+  244 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> p->intervals[i].min = 0;
+      |          ^~~~~~~~
+pico.c:244:5: error: stray ‘\302’ in program
+  244 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> p->intervals[i].min = 0;
+      |                   ^~~~~~~~
+pico.c:244:7: error: stray ‘\302’ in program
+  244 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> p->intervals[i].min = 0;
+      |                            ^~~~~~~~
+pico.c:245:1: error: stray ‘\302’ in program
+  245 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> p->intervals[i].max = UINT_MAX;
+      | ^~~~~~~~
+pico.c:245:3: error: stray ‘\302’ in program
+  245 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> p->intervals[i].max = UINT_MAX;
+      |          ^~~~~~~~
+pico.c:245:5: error: stray ‘\302’ in program
+  245 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> p->intervals[i].max = UINT_MAX;
+      |                   ^~~~~~~~
+pico.c:245:7: error: stray ‘\302’ in program
+  245 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> p->intervals[i].max = UINT_MAX;
+      |                            ^~~~~~~~
+pico.c:246:1: error: stray ‘\302’ in program
+  246 | <U+00A0> <U+00A0> }
+      | ^~~~~~~~
+pico.c:246:3: error: stray ‘\302’ in program
+  246 | <U+00A0> <U+00A0> }
+      |          ^~~~~~~~
+pico.c:248:1: error: stray ‘\302’ in program
+  248 | <U+00A0> <U+00A0> // Refine mask: ALSA only refines the parameters
+      | ^~~~~~~~
+pico.c:248:3: error: stray ‘\302’ in program
+  248 | <U+00A0> <U+00A0> // Refine mask: ALSA only refines the parameters
+      |          ^~~~~~~~
+pico.c:249:1: error: stray ‘\302’ in program
+  249 | <U+00A0> <U+00A0> // (masks and intervals) that are in this mask. To
+      | ^~~~~~~~
+pico.c:249:3: error: stray ‘\302’ in program
+  249 | <U+00A0> <U+00A0> // (masks and intervals) that are in this mask. To
+      |          ^~~~~~~~
+pico.c:250:1: error: stray ‘\302’ in program
+  250 | <U+00A0> <U+00A0> // refine all parameters, here it's completely
+      | ^~~~~~~~
+pico.c:250:3: error: stray ‘\302’ in program
+  250 | <U+00A0> <U+00A0> // refine all parameters, here it's completely
+      |          ^~~~~~~~
+pico.c:251:1: error: stray ‘\302’ in program
+  251 | <U+00A0> <U+00A0> // filled in. This is ignored in HW_PARAMS ioctl.
+      | ^~~~~~~~
+pico.c:251:3: error: stray ‘\302’ in program
+  251 | <U+00A0> <U+00A0> // filled in. This is ignored in HW_PARAMS ioctl.
+      |          ^~~~~~~~
+pico.c:252:1: error: stray ‘\302’ in program
+  252 | <U+00A0> <U+00A0> p->rmask = UINT_MAX;
+      | ^~~~~~~~
+pico.c:252:3: error: stray ‘\302’ in program
+  252 | <U+00A0> <U+00A0> p->rmask = UINT_MAX;
+      |          ^~~~~~~~
+pico.c:254:1: error: stray ‘\302’ in program
+  254 | <U+00A0> <U+00A0> // Changed mask: ALSA returns the parameters it has
+      | ^~~~~~~~
+pico.c:254:3: error: stray ‘\302’ in program
+  254 | <U+00A0> <U+00A0> // Changed mask: ALSA returns the parameters it has
+      |          ^~~~~~~~
+pico.c:255:1: error: stray ‘\302’ in program
+  255 | <U+00A0> <U+00A0> // changed in this mask.
+      | ^~~~~~~~
+pico.c:255:3: error: stray ‘\302’ in program
+  255 | <U+00A0> <U+00A0> // changed in this mask.
+      |          ^~~~~~~~
+pico.c:256:1: error: stray ‘\302’ in program
+  256 | <U+00A0> <U+00A0> p->cmask = 0;
+      | ^~~~~~~~
+pico.c:256:3: error: stray ‘\302’ in program
+  256 | <U+00A0> <U+00A0> p->cmask = 0;
+      |          ^~~~~~~~
+pico.c:258:1: error: stray ‘\302’ in program
+  258 | <U+00A0> <U+00A0> // Additional information flags returned by ALSA.
+      | ^~~~~~~~
+pico.c:258:3: error: stray ‘\302’ in program
+  258 | <U+00A0> <U+00A0> // Additional information flags returned by ALSA.
+      |          ^~~~~~~~
+pico.c:259:1: error: stray ‘\302’ in program
+  259 | <U+00A0> <U+00A0> // See SNDRV_PCM_INFO_* flags in sound/asound.h
+      | ^~~~~~~~
+pico.c:259:3: error: stray ‘\302’ in program
+  259 | <U+00A0> <U+00A0> // See SNDRV_PCM_INFO_* flags in sound/asound.h
+      |          ^~~~~~~~
+pico.c:260:1: error: stray ‘\302’ in program
+  260 | <U+00A0> <U+00A0> p->info = UINT_MAX;
+      | ^~~~~~~~
+pico.c:260:3: error: stray ‘\302’ in program
+  260 | <U+00A0> <U+00A0> p->info = UINT_MAX;
+      |          ^~~~~~~~
+pico.c:262:1: error: stray ‘\302’ in program
+  262 | <U+00A0> <U+00A0> // deprecated
+      | ^~~~~~~~
+pico.c:262:3: error: stray ‘\302’ in program
+  262 | <U+00A0> <U+00A0> // deprecated
+      |          ^~~~~~~~
+pico.c:263:1: error: stray ‘\302’ in program
+  263 | <U+00A0> <U+00A0> p->msbits = 0;<U+00A0> <U+00A0>// sample bits
+      | ^~~~~~~~
+pico.c:263:3: error: stray ‘\302’ in program
+  263 | <U+00A0> <U+00A0> p->msbits = 0;<U+00A0> <U+00A0>// sample bits
+      |          ^~~~~~~~
+pico.c:263:19: error: stray ‘\302’ in program
+  263 | <U+00A0> <U+00A0> p->msbits = 0;<U+00A0> <U+00A0>// sample bits
+      |                                 ^~~~~~~~
+pico.c:263:21: error: stray ‘\302’ in program
+  263 | <U+00A0> <U+00A0> p->msbits = 0;<U+00A0> <U+00A0>// sample bits
+      |                                          ^~~~~~~~
+pico.c:264:1: error: stray ‘\302’ in program
+  264 | <U+00A0> <U+00A0> p->rate_num = 0; // rate
+      | ^~~~~~~~
+pico.c:264:3: error: stray ‘\302’ in program
+  264 | <U+00A0> <U+00A0> p->rate_num = 0; // rate
+      |          ^~~~~~~~
+pico.c:265:1: error: stray ‘\302’ in program
+  265 | <U+00A0> <U+00A0> p->rate_den = 0; // always 1
+      | ^~~~~~~~
+pico.c:265:3: error: stray ‘\302’ in program
+  265 | <U+00A0> <U+00A0> p->rate_den = 0; // always 1
+      |          ^~~~~~~~
+pico.c: In function ‘pcm_sync’:
+pico.c:276:1: error: stray ‘\302’ in program
+  276 | <U+00A0> <U+00A0> struct snd_pcm_sync_ptr tmp;
+      | ^~~~~~~~
+pico.c:276:3: error: stray ‘\302’ in program
+  276 | <U+00A0> <U+00A0> struct snd_pcm_sync_ptr tmp;
+      |          ^~~~~~~~
+pico.c:278:1: error: stray ‘\302’ in program
+  278 | <U+00A0> <U+00A0> // flip flags for their real meaning (get instead of set)
+      | ^~~~~~~~
+pico.c:278:3: error: stray ‘\302’ in program
+  278 | <U+00A0> <U+00A0> // flip flags for their real meaning (get instead of set)
+      |          ^~~~~~~~
+pico.c:279:1: error: stray ‘\302’ in program
+  279 | <U+00A0> <U+00A0> flags ^= PCM_SET_APPL | PCM_SET_AVAIL_MIN;
+      | ^~~~~~~~
+pico.c:279:3: error: stray ‘\302’ in program
+  279 | <U+00A0> <U+00A0> flags ^= PCM_SET_APPL | PCM_SET_AVAIL_MIN;
+      |          ^~~~~~~~
+pico.c:281:1: error: stray ‘\302’ in program
+  281 | <U+00A0> <U+00A0> tmp.flags = flags;
+      | ^~~~~~~~
+pico.c:281:3: error: stray ‘\302’ in program
+  281 | <U+00A0> <U+00A0> tmp.flags = flags;
+      |          ^~~~~~~~
+pico.c:282:1: error: stray ‘\302’ in program
+  282 | <U+00A0> <U+00A0> if (ioctl(fd, SNDRV_PCM_IOCTL_SYNC_PTR, &tmp) == -1)
+      | ^~~~~~~~
+pico.c:282:3: error: stray ‘\302’ in program
+  282 | <U+00A0> <U+00A0> if (ioctl(fd, SNDRV_PCM_IOCTL_SYNC_PTR, &tmp) == -1)
+      |          ^~~~~~~~
+pico.c:283:1: error: stray ‘\302’ in program
+  283 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      | ^~~~~~~~
+pico.c:283:3: error: stray ‘\302’ in program
+  283 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |          ^~~~~~~~
+pico.c:283:5: error: stray ‘\302’ in program
+  283 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |                   ^~~~~~~~
+pico.c:283:7: error: stray ‘\302’ in program
+  283 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |                            ^~~~~~~~
+pico.c:285:1: error: stray ‘\302’ in program
+  285 | <U+00A0> <U+00A0> sync->control = tmp.c.control;
+      | ^~~~~~~~
+pico.c:285:3: error: stray ‘\302’ in program
+  285 | <U+00A0> <U+00A0> sync->control = tmp.c.control;
+      |          ^~~~~~~~
+pico.c:286:1: error: stray ‘\302’ in program
+  286 | <U+00A0> <U+00A0> sync->status<U+00A0> = tmp.s.status;
+      | ^~~~~~~~
+pico.c:286:3: error: stray ‘\302’ in program
+  286 | <U+00A0> <U+00A0> sync->status<U+00A0> = tmp.s.status;
+      |          ^~~~~~~~
+pico.c:286:17: error: stray ‘\302’ in program
+  286 | <U+00A0> <U+00A0> sync->status<U+00A0> = tmp.s.status;
+      |                               ^~~~~~~~
+pico.c:286:21: error: incompatible types when assigning to type ‘struct snd_pcm_status’ from type ‘struct snd_pcm_mmap_status’
+  286 |     sync->status  = tmp.s.status;
+      |                     ^~~
+pico.c:288:1: error: stray ‘\302’ in program
+  288 | <U+00A0> <U+00A0> return 0;
+      | ^~~~~~~~
+pico.c:288:3: error: stray ‘\302’ in program
+  288 | <U+00A0> <U+00A0> return 0;
+      |          ^~~~~~~~
+pico.c: In function ‘pcm_action_timestamp’:
+pico.c:295:1: error: stray ‘\302’ in program
+  295 | <U+00A0> <U+00A0> struct snd_pcm_status status;
+      | ^~~~~~~~
+pico.c:295:3: error: stray ‘\302’ in program
+  295 | <U+00A0> <U+00A0> struct snd_pcm_status status;
+      |          ^~~~~~~~
+pico.c:297:1: error: stray ‘\302’ in program
+  297 | <U+00A0> <U+00A0> if (ioctl(fd, SNDRV_PCM_IOCTL_STATUS, &status) == -1)
+      | ^~~~~~~~
+pico.c:297:3: error: stray ‘\302’ in program
+  297 | <U+00A0> <U+00A0> if (ioctl(fd, SNDRV_PCM_IOCTL_STATUS, &status) == -1)
+      |          ^~~~~~~~
+pico.c:298:1: error: stray ‘\302’ in program
+  298 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      | ^~~~~~~~
+pico.c:298:3: error: stray ‘\302’ in program
+  298 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |          ^~~~~~~~
+pico.c:298:5: error: stray ‘\302’ in program
+  298 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |                   ^~~~~~~~
+pico.c:298:7: error: stray ‘\302’ in program
+  298 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |                            ^~~~~~~~
+pico.c:300:1: error: stray ‘\302’ in program
+  300 | <U+00A0> <U+00A0> *ts = status.trigger_tstamp;
+      | ^~~~~~~~
+pico.c:300:3: error: stray ‘\302’ in program
+  300 | <U+00A0> <U+00A0> *ts = status.trigger_tstamp;
+      |          ^~~~~~~~
+pico.c:302:1: error: stray ‘\302’ in program
+  302 | <U+00A0> <U+00A0> return 0;
+      | ^~~~~~~~
+pico.c:302:3: error: stray ‘\302’ in program
+  302 | <U+00A0> <U+00A0> return 0;
+      |          ^~~~~~~~
+pico.c: In function ‘pcm_params_init’:
+pico.c:314:1: error: stray ‘\302’ in program
+  314 | <U+00A0> <U+00A0> hw_params_fill(&p->hw_params);
+      | ^~~~~~~~
+pico.c:314:3: error: stray ‘\302’ in program
+  314 | <U+00A0> <U+00A0> hw_params_fill(&p->hw_params);
+      |          ^~~~~~~~
+pico.c:316:1: error: stray ‘\302’ in program
+  316 | <U+00A0> <U+00A0> pcm_sw_params_t *sw = &p->sw_params;
+      | ^~~~~~~~
+pico.c:316:3: error: stray ‘\302’ in program
+  316 | <U+00A0> <U+00A0> pcm_sw_params_t *sw = &p->sw_params;
+      |          ^~~~~~~~
+pico.c:317:1: error: stray ‘\302’ in program
+  317 | <U+00A0> <U+00A0> memset(sw, 0, sizeof(*sw));
+      | ^~~~~~~~
+pico.c:317:3: error: stray ‘\302’ in program
+  317 | <U+00A0> <U+00A0> memset(sw, 0, sizeof(*sw));
+      |          ^~~~~~~~
+pico.c:318:1: error: stray ‘\302’ in program
+  318 | <U+00A0> <U+00A0> // TODO set to kernel defaults
+      | ^~~~~~~~
+pico.c:318:3: error: stray ‘\302’ in program
+  318 | <U+00A0> <U+00A0> // TODO set to kernel defaults
+      |          ^~~~~~~~
+pico.c:319:1: error: stray ‘\302’ in program
+  319 | <U+00A0> <U+00A0> // In HW_PARAMS_SETUP ioctl:
+      | ^~~~~~~~
+pico.c:319:3: error: stray ‘\302’ in program
+  319 | <U+00A0> <U+00A0> // In HW_PARAMS_SETUP ioctl:
+      |          ^~~~~~~~
+pico.c:320:1: error: stray ‘\302’ in program
+  320 | <U+00A0> <U+00A0> //<U+00A0> <U+00A0>- boundary is set by the kernel
+      | ^~~~~~~~
+pico.c:320:3: error: stray ‘\302’ in program
+  320 | <U+00A0> <U+00A0> //<U+00A0> <U+00A0>- boundary is set by the kernel
+      |          ^~~~~~~~
+pico.c:321:1: error: stray ‘\302’ in program
+  321 | <U+00A0> <U+00A0> // After HW_PARAMS_SETUP, but before calling SW_PARAMS_SETUP:
+      | ^~~~~~~~
+pico.c:321:3: error: stray ‘\302’ in program
+  321 | <U+00A0> <U+00A0> // After HW_PARAMS_SETUP, but before calling SW_PARAMS_SETUP:
+      |          ^~~~~~~~
+pico.c:322:1: error: stray ‘\302’ in program
+  322 | <U+00A0> <U+00A0> //<U+00A0> <U+00A0>- if zero, stop_threshold defaults to the returned buffer_size
+      | ^~~~~~~~
+pico.c:322:3: error: stray ‘\302’ in program
+  322 | <U+00A0> <U+00A0> //<U+00A0> <U+00A0>- if zero, stop_threshold defaults to the returned buffer_size
+      |          ^~~~~~~~
+pico.c:323:1: error: stray ‘\302’ in program
+  323 | <U+00A0> <U+00A0> //<U+00A0> <U+00A0>- if zero, avail_min defaults to the returned period_size
+      | ^~~~~~~~
+pico.c:323:3: error: stray ‘\302’ in program
+  323 | <U+00A0> <U+00A0> //<U+00A0> <U+00A0>- if zero, avail_min defaults to the returned period_size
+      |          ^~~~~~~~
+pico.c:324:1: error: stray ‘\302’ in program
+  324 | <U+00A0> <U+00A0> // Here, we set:
+      | ^~~~~~~~
+pico.c:324:3: error: stray ‘\302’ in program
+  324 | <U+00A0> <U+00A0> // Here, we set:
+      |          ^~~~~~~~
+pico.c:325:1: error: stray ‘\302’ in program
+  325 | <U+00A0> <U+00A0> sw->start_threshold = 1;
+      | ^~~~~~~~
+pico.c:325:3: error: stray ‘\302’ in program
+  325 | <U+00A0> <U+00A0> sw->start_threshold = 1;
+      |          ^~~~~~~~
+pico.c:326:1: error: stray ‘\302’ in program
+  326 | <U+00A0> <U+00A0> sw->period_step = 1; // is deprecated?
+      | ^~~~~~~~
+pico.c:326:3: error: stray ‘\302’ in program
+  326 | <U+00A0> <U+00A0> sw->period_step = 1; // is deprecated?
+      |          ^~~~~~~~
+pico.c: In function ‘pcm_set’:
+pico.c:332:1: error: stray ‘\302’ in program
+  332 | <U+00A0> <U+00A0> pcm_hw_params_t *hw = &params->hw_params;
+      | ^~~~~~~~
+pico.c:332:3: error: stray ‘\302’ in program
+  332 | <U+00A0> <U+00A0> pcm_hw_params_t *hw = &params->hw_params;
+      |          ^~~~~~~~
+pico.c:333:1: error: stray ‘\302’ in program
+  333 | <U+00A0> <U+00A0> pcm_sw_params_t *sw = &params->sw_params;
+      | ^~~~~~~~
+pico.c:333:3: error: stray ‘\302’ in program
+  333 | <U+00A0> <U+00A0> pcm_sw_params_t *sw = &params->sw_params;
+      |          ^~~~~~~~
+pico.c:334:1: error: stray ‘\302’ in program
+  334 | <U+00A0> <U+00A0> switch (parameter) {
+      | ^~~~~~~~
+pico.c:334:3: error: stray ‘\302’ in program
+  334 | <U+00A0> <U+00A0> switch (parameter) {
+      |          ^~~~~~~~
+pico.c:335:1: error: stray ‘\302’ in program
+  335 | <U+00A0> <U+00A0> default:
+      | ^~~~~~~~
+pico.c:335:3: error: stray ‘\302’ in program
+  335 | <U+00A0> <U+00A0> default:
+      |          ^~~~~~~~
+pico.c:336:1: error: stray ‘\302’ in program
+  336 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // unsigned long value must be truncated to unsigned int (this is expected)
+      | ^~~~~~~~
+pico.c:336:3: error: stray ‘\302’ in program
+  336 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // unsigned long value must be truncated to unsigned int (this is expected)
+      |          ^~~~~~~~
+pico.c:336:5: error: stray ‘\302’ in program
+  336 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // unsigned long value must be truncated to unsigned int (this is expected)
+      |                   ^~~~~~~~
+pico.c:336:7: error: stray ‘\302’ in program
+  336 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // unsigned long value must be truncated to unsigned int (this is expected)
+      |                            ^~~~~~~~
+pico.c:337:1: error: stray ‘\302’ in program
+  337 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set(hw, parameter, value);
+      | ^~~~~~~~
+pico.c:337:3: error: stray ‘\302’ in program
+  337 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set(hw, parameter, value);
+      |          ^~~~~~~~
+pico.c:337:5: error: stray ‘\302’ in program
+  337 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set(hw, parameter, value);
+      |                   ^~~~~~~~
+pico.c:337:7: error: stray ‘\302’ in program
+  337 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set(hw, parameter, value);
+      |                            ^~~~~~~~
+pico.c:338:1: error: stray ‘\302’ in program
+  338 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      | ^~~~~~~~
+pico.c:338:3: error: stray ‘\302’ in program
+  338 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      |          ^~~~~~~~
+pico.c:338:5: error: stray ‘\302’ in program
+  338 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      |                   ^~~~~~~~
+pico.c:338:7: error: stray ‘\302’ in program
+  338 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      |                            ^~~~~~~~
+pico.c:339:1: error: stray ‘\302’ in program
+  339 | <U+00A0> <U+00A0> case PCM_INTERRUPT:
+      | ^~~~~~~~
+pico.c:339:3: error: stray ‘\302’ in program
+  339 | <U+00A0> <U+00A0> case PCM_INTERRUPT:
+      |          ^~~~~~~~
+pico.c:340:1: error: stray ‘\302’ in program
+  340 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw->flags = value ? hw->flags |<U+00A0> PCM_NO_INTERRUPTS
+      | ^~~~~~~~
+pico.c:340:3: error: stray ‘\302’ in program
+  340 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw->flags = value ? hw->flags |<U+00A0> PCM_NO_INTERRUPTS
+      |          ^~~~~~~~
+pico.c:340:5: error: stray ‘\302’ in program
+  340 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw->flags = value ? hw->flags |<U+00A0> PCM_NO_INTERRUPTS
+      |                   ^~~~~~~~
+pico.c:340:7: error: stray ‘\302’ in program
+  340 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw->flags = value ? hw->flags |<U+00A0> PCM_NO_INTERRUPTS
+      |                            ^~~~~~~~
+pico.c:340:40: error: stray ‘\302’ in program
+  340 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw->flags = value ? hw->flags |<U+00A0> PCM_NO_INTERRUPTS
+      |                                                                    ^~~~~~~~
+pico.c:341:1: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      | ^~~~~~~~
+pico.c:341:3: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |          ^~~~~~~~
+pico.c:341:5: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |                   ^~~~~~~~
+pico.c:341:7: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |                            ^~~~~~~~
+pico.c:341:9: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |                                     ^~~~~~~~
+pico.c:341:11: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |                                              ^~~~~~~~
+pico.c:341:13: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |                                                       ^~~~~~~~
+pico.c:341:15: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |                                                                ^~~~~~~~
+pico.c:341:17: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |                                                                         ^~~~~~~~
+pico.c:341:19: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |                                                                                  ^~~~~~~~
+pico.c:341:21: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |                                                                                           ^~~~~~~~
+pico.c:341:23: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |                                                                                                    ^~~~~~~~
+pico.c:341:25: error: stray ‘\302’ in program
+  341 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> : hw->flags & ~PCM_NO_INTERRUPTS;
+      |                                                                                                             ^~~~~~~~
+pico.c:342:1: error: stray ‘\302’ in program
+  342 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      | ^~~~~~~~
+pico.c:342:3: error: stray ‘\302’ in program
+  342 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      |          ^~~~~~~~
+pico.c:342:5: error: stray ‘\302’ in program
+  342 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      |                   ^~~~~~~~
+pico.c:342:7: error: stray ‘\302’ in program
+  342 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      |                            ^~~~~~~~
+pico.c:344:1: error: stray ‘\302’ in program
+  344 | <U+00A0> <U+00A0> // Software parameters
+      | ^~~~~~~~
+pico.c:344:3: error: stray ‘\302’ in program
+  344 | <U+00A0> <U+00A0> // Software parameters
+      |          ^~~~~~~~
+pico.c:345:1: error: stray ‘\302’ in program
+  345 | <U+00A0> <U+00A0> case PCM_TSTAMP_TYPE:
+      | ^~~~~~~~
+pico.c:345:3: error: stray ‘\302’ in program
+  345 | <U+00A0> <U+00A0> case PCM_TSTAMP_TYPE:
+      |          ^~~~~~~~
+pico.c:346:1: error: stray ‘\302’ in program
+  346 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // enable timestamp automatically when this setting is set
+      | ^~~~~~~~
+pico.c:346:3: error: stray ‘\302’ in program
+  346 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // enable timestamp automatically when this setting is set
+      |          ^~~~~~~~
+pico.c:346:5: error: stray ‘\302’ in program
+  346 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // enable timestamp automatically when this setting is set
+      |                   ^~~~~~~~
+pico.c:346:7: error: stray ‘\302’ in program
+  346 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // enable timestamp automatically when this setting is set
+      |                            ^~~~~~~~
+pico.c:347:1: error: stray ‘\302’ in program
+  347 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // Otherwise, timestamp is disabled.
+      | ^~~~~~~~
+pico.c:347:3: error: stray ‘\302’ in program
+  347 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // Otherwise, timestamp is disabled.
+      |          ^~~~~~~~
+pico.c:347:5: error: stray ‘\302’ in program
+  347 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // Otherwise, timestamp is disabled.
+      |                   ^~~~~~~~
+pico.c:347:7: error: stray ‘\302’ in program
+  347 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> // Otherwise, timestamp is disabled.
+      |                            ^~~~~~~~
+pico.c:348:1: error: stray ‘\302’ in program
+  348 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> sw->tstamp_mode = SNDRV_PCM_TSTAMP_ENABLE;
+      | ^~~~~~~~
+pico.c:348:3: error: stray ‘\302’ in program
+  348 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> sw->tstamp_mode = SNDRV_PCM_TSTAMP_ENABLE;
+      |          ^~~~~~~~
+pico.c:348:5: error: stray ‘\302’ in program
+  348 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> sw->tstamp_mode = SNDRV_PCM_TSTAMP_ENABLE;
+      |                   ^~~~~~~~
+pico.c:348:7: error: stray ‘\302’ in program
+  348 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> sw->tstamp_mode = SNDRV_PCM_TSTAMP_ENABLE;
+      |                            ^~~~~~~~
+pico.c:349:1: error: stray ‘\302’ in program
+  349 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> sw->tstamp_type = value;
+      | ^~~~~~~~
+pico.c:349:3: error: stray ‘\302’ in program
+  349 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> sw->tstamp_type = value;
+      |          ^~~~~~~~
+pico.c:349:5: error: stray ‘\302’ in program
+  349 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> sw->tstamp_type = value;
+      |                   ^~~~~~~~
+pico.c:349:7: error: stray ‘\302’ in program
+  349 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> sw->tstamp_type = value;
+      |                            ^~~~~~~~
+pico.c:350:1: error: stray ‘\302’ in program
+  350 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      | ^~~~~~~~
+pico.c:350:3: error: stray ‘\302’ in program
+  350 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      |          ^~~~~~~~
+pico.c:350:5: error: stray ‘\302’ in program
+  350 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      |                   ^~~~~~~~
+pico.c:350:7: error: stray ‘\302’ in program
+  350 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> break;
+      |                            ^~~~~~~~
+pico.c:351:1: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      | ^~~~~~~~
+pico.c:351:3: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      |          ^~~~~~~~
+pico.c:351:24: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      |                                      ^~~~~~~~
+pico.c:351:26: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      |                                               ^~~~~~~~
+pico.c:351:28: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      |                                                        ^~~~~~~~
+pico.c:351:30: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      |                                                                 ^~~~~~~~
+pico.c:351:32: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      |                                                                          ^~~~~~~~
+pico.c:351:46: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      |                                                                                               ^~~~~~~~
+pico.c:351:48: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      |                                                                                                        ^~~~~~~~
+pico.c:351:50: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      |                                                                                                                 ^~~~~~~~
+pico.c:351:52: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      |                                                                                                                          ^~~~~~~~
+pico.c:351:54: error: stray ‘\302’ in program
+  351 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>sw->avail_min<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>= value; break;
+      |                                                                                                                                   ^~~~~~~~
+pico.c:352:1: error: stray ‘\302’ in program
+  352 | <U+00A0> <U+00A0> case PCM_START_THRESHOLD:<U+00A0> <U+00A0>sw->start_threshold<U+00A0> <U+00A0>= value; break;
+      | ^~~~~~~~
+pico.c:352:3: error: stray ‘\302’ in program
+  352 | <U+00A0> <U+00A0> case PCM_START_THRESHOLD:<U+00A0> <U+00A0>sw->start_threshold<U+00A0> <U+00A0>= value; break;
+      |          ^~~~~~~~
+pico.c:352:30: error: stray ‘\302’ in program
+  352 | <U+00A0> <U+00A0> case PCM_START_THRESHOLD:<U+00A0> <U+00A0>sw->start_threshold<U+00A0> <U+00A0>= value; break;
+      |                                            ^~~~~~~~
+pico.c:352:32: error: stray ‘\302’ in program
+  352 | <U+00A0> <U+00A0> case PCM_START_THRESHOLD:<U+00A0> <U+00A0>sw->start_threshold<U+00A0> <U+00A0>= value; break;
+      |                                                     ^~~~~~~~
+pico.c:352:52: error: stray ‘\302’ in program
+  352 | <U+00A0> <U+00A0> case PCM_START_THRESHOLD:<U+00A0> <U+00A0>sw->start_threshold<U+00A0> <U+00A0>= value; break;
+      |                                                                                ^~~~~~~~
+pico.c:352:54: error: stray ‘\302’ in program
+  352 | <U+00A0> <U+00A0> case PCM_START_THRESHOLD:<U+00A0> <U+00A0>sw->start_threshold<U+00A0> <U+00A0>= value; break;
+      |                                                                                         ^~~~~~~~
+pico.c:353:1: error: stray ‘\302’ in program
+  353 | <U+00A0> <U+00A0> case PCM_XRUN_THRESHOLD:<U+00A0> <U+00A0> sw->stop_threshold<U+00A0> <U+00A0> = value; break;
+      | ^~~~~~~~
+pico.c:353:3: error: stray ‘\302’ in program
+  353 | <U+00A0> <U+00A0> case PCM_XRUN_THRESHOLD:<U+00A0> <U+00A0> sw->stop_threshold<U+00A0> <U+00A0> = value; break;
+      |          ^~~~~~~~
+pico.c:353:29: error: stray ‘\302’ in program
+  353 | <U+00A0> <U+00A0> case PCM_XRUN_THRESHOLD:<U+00A0> <U+00A0> sw->stop_threshold<U+00A0> <U+00A0> = value; break;
+      |                                           ^~~~~~~~
+pico.c:353:31: error: stray ‘\302’ in program
+  353 | <U+00A0> <U+00A0> case PCM_XRUN_THRESHOLD:<U+00A0> <U+00A0> sw->stop_threshold<U+00A0> <U+00A0> = value; break;
+      |                                                    ^~~~~~~~
+pico.c:353:51: error: stray ‘\302’ in program
+  353 | <U+00A0> <U+00A0> case PCM_XRUN_THRESHOLD:<U+00A0> <U+00A0> sw->stop_threshold<U+00A0> <U+00A0> = value; break;
+      |                                                                               ^~~~~~~~
+pico.c:353:53: error: stray ‘\302’ in program
+  353 | <U+00A0> <U+00A0> case PCM_XRUN_THRESHOLD:<U+00A0> <U+00A0> sw->stop_threshold<U+00A0> <U+00A0> = value; break;
+      |                                                                                        ^~~~~~~~
+pico.c:354:1: error: stray ‘\302’ in program
+  354 | <U+00A0> <U+00A0> case PCM_SILENCE_THRESHOLD: sw->silence_threshold = value; break;
+      | ^~~~~~~~
+pico.c:354:3: error: stray ‘\302’ in program
+  354 | <U+00A0> <U+00A0> case PCM_SILENCE_THRESHOLD: sw->silence_threshold = value; break;
+      |          ^~~~~~~~
+pico.c:355:1: error: stray ‘\302’ in program
+  355 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> sw->silence_size<U+00A0> <U+00A0> <U+00A0> = value; break;
+      | ^~~~~~~~
+pico.c:355:3: error: stray ‘\302’ in program
+  355 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> sw->silence_size<U+00A0> <U+00A0> <U+00A0> = value; break;
+      |          ^~~~~~~~
+pico.c:355:27: error: stray ‘\302’ in program
+  355 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> sw->silence_size<U+00A0> <U+00A0> <U+00A0> = value; break;
+      |                                         ^~~~~~~~
+pico.c:355:29: error: stray ‘\302’ in program
+  355 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> sw->silence_size<U+00A0> <U+00A0> <U+00A0> = value; break;
+      |                                                  ^~~~~~~~
+pico.c:355:31: error: stray ‘\302’ in program
+  355 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> sw->silence_size<U+00A0> <U+00A0> <U+00A0> = value; break;
+      |                                                           ^~~~~~~~
+pico.c:355:49: error: stray ‘\302’ in program
+  355 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> sw->silence_size<U+00A0> <U+00A0> <U+00A0> = value; break;
+      |                                                                                    ^~~~~~~~
+pico.c:355:51: error: stray ‘\302’ in program
+  355 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> sw->silence_size<U+00A0> <U+00A0> <U+00A0> = value; break;
+      |                                                                                             ^~~~~~~~
+pico.c:355:53: error: stray ‘\302’ in program
+  355 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> sw->silence_size<U+00A0> <U+00A0> <U+00A0> = value; break;
+      |                                                                                                      ^~~~~~~~
+pico.c:356:1: error: stray ‘\302’ in program
+  356 | <U+00A0> <U+00A0> }
+      | ^~~~~~~~
+pico.c:356:3: error: stray ‘\302’ in program
+  356 | <U+00A0> <U+00A0> }
+      |          ^~~~~~~~
+pico.c: At top level:
+pico.c:361:1: error: stray ‘\302’ in program
+  361 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int min, unsigned int max)
+      | ^~~~~~~~
+pico.c:361:3: error: stray ‘\302’ in program
+  361 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int min, unsigned int max)
+      |          ^~~~~~~~
+pico.c:361:5: error: stray ‘\302’ in program
+  361 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int min, unsigned int max)
+      |                   ^~~~~~~~
+pico.c:361:7: error: stray ‘\302’ in program
+  361 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int min, unsigned int max)
+      |                            ^~~~~~~~
+pico.c:361:9: error: stray ‘\302’ in program
+  361 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int min, unsigned int max)
+      |                                     ^~~~~~~~
+pico.c:361:11: error: stray ‘\302’ in program
+  361 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int min, unsigned int max)
+      |                                              ^~~~~~~~
+pico.c:361:13: error: stray ‘\302’ in program
+  361 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int min, unsigned int max)
+      |                                                       ^~~~~~~~
+pico.c: In function ‘pcm_set_range’:
+pico.c:363:1: error: stray ‘\302’ in program
+  363 | <U+00A0> <U+00A0> if (parameter <= PCM_LAST_MASK || parameter > PCM_LAST_INTERVAL)
+      | ^~~~~~~~
+pico.c:363:3: error: stray ‘\302’ in program
+  363 | <U+00A0> <U+00A0> if (parameter <= PCM_LAST_MASK || parameter > PCM_LAST_INTERVAL)
+      |          ^~~~~~~~
+pico.c:364:1: error: stray ‘\302’ in program
+  364 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, parameter, min);
+      | ^~~~~~~~
+pico.c:364:3: error: stray ‘\302’ in program
+  364 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, parameter, min);
+      |          ^~~~~~~~
+pico.c:364:5: error: stray ‘\302’ in program
+  364 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, parameter, min);
+      |                   ^~~~~~~~
+pico.c:364:7: error: stray ‘\302’ in program
+  364 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, parameter, min);
+      |                            ^~~~~~~~
+pico.c:365:1: error: stray ‘\302’ in program
+  365 | <U+00A0> <U+00A0> else
+      | ^~~~~~~~
+pico.c:365:3: error: stray ‘\302’ in program
+  365 | <U+00A0> <U+00A0> else
+      |          ^~~~~~~~
+pico.c:366:1: error: stray ‘\302’ in program
+  366 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_interval(&params->hw_params, parameter, min, max);
+      | ^~~~~~~~
+pico.c:366:3: error: stray ‘\302’ in program
+  366 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_interval(&params->hw_params, parameter, min, max);
+      |          ^~~~~~~~
+pico.c:366:5: error: stray ‘\302’ in program
+  366 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_interval(&params->hw_params, parameter, min, max);
+      |                   ^~~~~~~~
+pico.c:366:7: error: stray ‘\302’ in program
+  366 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> hw_params_set_interval(&params->hw_params, parameter, min, max);
+      |                            ^~~~~~~~
+pico.c: In function ‘pcm_get’:
+pico.c:373:1: error: stray ‘\302’ in program
+  373 | <U+00A0> <U+00A0> pcm_hw_params_t *hw = &params->hw_params;
+      | ^~~~~~~~
+pico.c:373:3: error: stray ‘\302’ in program
+  373 | <U+00A0> <U+00A0> pcm_hw_params_t *hw = &params->hw_params;
+      |          ^~~~~~~~
+pico.c:374:1: error: stray ‘\302’ in program
+  374 | <U+00A0> <U+00A0> pcm_sw_params_t *sw = &params->sw_params;
+      | ^~~~~~~~
+pico.c:374:3: error: stray ‘\302’ in program
+  374 | <U+00A0> <U+00A0> pcm_sw_params_t *sw = &params->sw_params;
+      |          ^~~~~~~~
+pico.c:375:1: error: stray ‘\302’ in program
+  375 | <U+00A0> <U+00A0> switch (parameter) {
+      | ^~~~~~~~
+pico.c:375:3: error: stray ‘\302’ in program
+  375 | <U+00A0> <U+00A0> switch (parameter) {
+      |          ^~~~~~~~
+pico.c:376:1: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      | ^~~~~~~~
+pico.c:376:3: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      |          ^~~~~~~~
+pico.c:376:13: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      |                           ^~~~~~~~
+pico.c:376:15: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      |                                    ^~~~~~~~
+pico.c:376:17: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      |                                             ^~~~~~~~
+pico.c:376:19: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      |                                                      ^~~~~~~~
+pico.c:376:21: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      |                                                               ^~~~~~~~
+pico.c:376:23: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      |                                                                        ^~~~~~~~
+pico.c:376:25: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      |                                                                                 ^~~~~~~~
+pico.c:376:27: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      |                                                                                          ^~~~~~~~
+pico.c:376:29: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      |                                                                                                   ^~~~~~~~
+pico.c:376:31: error: stray ‘\302’ in program
+  376 | <U+00A0> <U+00A0> default:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> return hw_params_get(hw, parameter, value);
+      |                                                                                                            ^~~~~~~~
+pico.c:377:1: error: stray ‘\302’ in program
+  377 | <U+00A0> <U+00A0> case PCM_INTERRUPT:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return hw->flags & PCM_NO_INTERRUPTS;
+      | ^~~~~~~~
+pico.c:377:3: error: stray ‘\302’ in program
+  377 | <U+00A0> <U+00A0> case PCM_INTERRUPT:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return hw->flags & PCM_NO_INTERRUPTS;
+      |          ^~~~~~~~
+pico.c:377:24: error: stray ‘\302’ in program
+  377 | <U+00A0> <U+00A0> case PCM_INTERRUPT:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return hw->flags & PCM_NO_INTERRUPTS;
+      |                                      ^~~~~~~~
+pico.c:377:26: error: stray ‘\302’ in program
+  377 | <U+00A0> <U+00A0> case PCM_INTERRUPT:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return hw->flags & PCM_NO_INTERRUPTS;
+      |                                               ^~~~~~~~
+pico.c:377:28: error: stray ‘\302’ in program
+  377 | <U+00A0> <U+00A0> case PCM_INTERRUPT:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return hw->flags & PCM_NO_INTERRUPTS;
+      |                                                        ^~~~~~~~
+pico.c:377:30: error: stray ‘\302’ in program
+  377 | <U+00A0> <U+00A0> case PCM_INTERRUPT:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return hw->flags & PCM_NO_INTERRUPTS;
+      |                                                                 ^~~~~~~~
+pico.c:377:32: error: stray ‘\302’ in program
+  377 | <U+00A0> <U+00A0> case PCM_INTERRUPT:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return hw->flags & PCM_NO_INTERRUPTS;
+      |                                                                          ^~~~~~~~
+pico.c:378:1: error: stray ‘\302’ in program
+  378 | <U+00A0> <U+00A0> case PCM_TSTAMP_TYPE:<U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->tstamp_mode ? sw->tstamp_type : UINT_MAX;
+      | ^~~~~~~~
+pico.c:378:3: error: stray ‘\302’ in program
+  378 | <U+00A0> <U+00A0> case PCM_TSTAMP_TYPE:<U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->tstamp_mode ? sw->tstamp_type : UINT_MAX;
+      |          ^~~~~~~~
+pico.c:378:26: error: stray ‘\302’ in program
+  378 | <U+00A0> <U+00A0> case PCM_TSTAMP_TYPE:<U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->tstamp_mode ? sw->tstamp_type : UINT_MAX;
+      |                                        ^~~~~~~~
+pico.c:378:28: error: stray ‘\302’ in program
+  378 | <U+00A0> <U+00A0> case PCM_TSTAMP_TYPE:<U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->tstamp_mode ? sw->tstamp_type : UINT_MAX;
+      |                                                 ^~~~~~~~
+pico.c:378:30: error: stray ‘\302’ in program
+  378 | <U+00A0> <U+00A0> case PCM_TSTAMP_TYPE:<U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->tstamp_mode ? sw->tstamp_type : UINT_MAX;
+      |                                                          ^~~~~~~~
+pico.c:378:32: error: stray ‘\302’ in program
+  378 | <U+00A0> <U+00A0> case PCM_TSTAMP_TYPE:<U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->tstamp_mode ? sw->tstamp_type : UINT_MAX;
+      |                                                                   ^~~~~~~~
+pico.c:379:1: error: stray ‘\302’ in program
+  379 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->avail_min;
+      | ^~~~~~~~
+pico.c:379:3: error: stray ‘\302’ in program
+  379 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->avail_min;
+      |          ^~~~~~~~
+pico.c:379:24: error: stray ‘\302’ in program
+  379 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->avail_min;
+      |                                      ^~~~~~~~
+pico.c:379:26: error: stray ‘\302’ in program
+  379 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->avail_min;
+      |                                               ^~~~~~~~
+pico.c:379:28: error: stray ‘\302’ in program
+  379 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->avail_min;
+      |                                                        ^~~~~~~~
+pico.c:379:30: error: stray ‘\302’ in program
+  379 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->avail_min;
+      |                                                                 ^~~~~~~~
+pico.c:379:32: error: stray ‘\302’ in program
+  379 | <U+00A0> <U+00A0> case PCM_AVAIL_MIN:<U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>return sw->avail_min;
+      |                                                                          ^~~~~~~~
+pico.c:380:1: error: stray ‘\302’ in program
+  380 | <U+00A0> <U+00A0> case PCM_START_THRESHOLD:<U+00A0> <U+00A0>return sw->start_threshold;
+      | ^~~~~~~~
+pico.c:380:3: error: stray ‘\302’ in program
+  380 | <U+00A0> <U+00A0> case PCM_START_THRESHOLD:<U+00A0> <U+00A0>return sw->start_threshold;
+      |          ^~~~~~~~
+pico.c:380:30: error: stray ‘\302’ in program
+  380 | <U+00A0> <U+00A0> case PCM_START_THRESHOLD:<U+00A0> <U+00A0>return sw->start_threshold;
+      |                                            ^~~~~~~~
+pico.c:380:32: error: stray ‘\302’ in program
+  380 | <U+00A0> <U+00A0> case PCM_START_THRESHOLD:<U+00A0> <U+00A0>return sw->start_threshold;
+      |                                                     ^~~~~~~~
+pico.c:381:1: error: stray ‘\302’ in program
+  381 | <U+00A0> <U+00A0> case PCM_XRUN_THRESHOLD:<U+00A0> <U+00A0> return sw->stop_threshold;
+      | ^~~~~~~~
+pico.c:381:3: error: stray ‘\302’ in program
+  381 | <U+00A0> <U+00A0> case PCM_XRUN_THRESHOLD:<U+00A0> <U+00A0> return sw->stop_threshold;
+      |          ^~~~~~~~
+pico.c:381:29: error: stray ‘\302’ in program
+  381 | <U+00A0> <U+00A0> case PCM_XRUN_THRESHOLD:<U+00A0> <U+00A0> return sw->stop_threshold;
+      |                                           ^~~~~~~~
+pico.c:381:31: error: stray ‘\302’ in program
+  381 | <U+00A0> <U+00A0> case PCM_XRUN_THRESHOLD:<U+00A0> <U+00A0> return sw->stop_threshold;
+      |                                                    ^~~~~~~~
+pico.c:382:1: error: stray ‘\302’ in program
+  382 | <U+00A0> <U+00A0> case PCM_SILENCE_THRESHOLD: return sw->silence_threshold;
+      | ^~~~~~~~
+pico.c:382:3: error: stray ‘\302’ in program
+  382 | <U+00A0> <U+00A0> case PCM_SILENCE_THRESHOLD: return sw->silence_threshold;
+      |          ^~~~~~~~
+pico.c:383:1: error: stray ‘\302’ in program
+  383 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> return sw->silence_size;
+      | ^~~~~~~~
+pico.c:383:3: error: stray ‘\302’ in program
+  383 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> return sw->silence_size;
+      |          ^~~~~~~~
+pico.c:383:27: error: stray ‘\302’ in program
+  383 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> return sw->silence_size;
+      |                                         ^~~~~~~~
+pico.c:383:29: error: stray ‘\302’ in program
+  383 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> return sw->silence_size;
+      |                                                  ^~~~~~~~
+pico.c:383:31: error: stray ‘\302’ in program
+  383 | <U+00A0> <U+00A0> case PCM_SILENCE_SIZE:<U+00A0> <U+00A0> <U+00A0> return sw->silence_size;
+      |                                                           ^~~~~~~~
+pico.c:384:1: error: stray ‘\302’ in program
+  384 | <U+00A0> <U+00A0> }
+      | ^~~~~~~~
+pico.c:384:3: error: stray ‘\302’ in program
+  384 | <U+00A0> <U+00A0> }
+      |          ^~~~~~~~
+pico.c: At top level:
+pico.c:389:1: error: stray ‘\302’ in program
+  389 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int *min, unsigned int *max)
+      | ^~~~~~~~
+pico.c:389:3: error: stray ‘\302’ in program
+  389 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int *min, unsigned int *max)
+      |          ^~~~~~~~
+pico.c:389:5: error: stray ‘\302’ in program
+  389 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int *min, unsigned int *max)
+      |                   ^~~~~~~~
+pico.c:389:7: error: stray ‘\302’ in program
+  389 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int *min, unsigned int *max)
+      |                            ^~~~~~~~
+pico.c:389:9: error: stray ‘\302’ in program
+  389 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int *min, unsigned int *max)
+      |                                     ^~~~~~~~
+pico.c:389:11: error: stray ‘\302’ in program
+  389 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int *min, unsigned int *max)
+      |                                              ^~~~~~~~
+pico.c:389:13: error: stray ‘\302’ in program
+  389 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> unsigned int *min, unsigned int *max)
+      |                                                       ^~~~~~~~
+pico.c: In function ‘pcm_get_range’:
+pico.c:391:1: error: stray ‘\302’ in program
+  391 | <U+00A0> <U+00A0> hw_params_get_interval(&params->hw_params, parameter, min, max);
+      | ^~~~~~~~
+pico.c:391:3: error: stray ‘\302’ in program
+  391 | <U+00A0> <U+00A0> hw_params_get_interval(&params->hw_params, parameter, min, max);
+      |          ^~~~~~~~
+pico.c: In function ‘pcm_params_refine’:
+pico.c:397:1: error: stray ‘\302’ in program
+  397 | <U+00A0> <U+00A0> return ioctl(fd, SNDRV_PCM_IOCTL_HW_REFINE, &params->hw_params);
+      | ^~~~~~~~
+pico.c:397:3: error: stray ‘\302’ in program
+  397 | <U+00A0> <U+00A0> return ioctl(fd, SNDRV_PCM_IOCTL_HW_REFINE, &params->hw_params);
+      |          ^~~~~~~~
+pico.c: In function ‘pcm_params_setup’:
+pico.c:403:1: error: stray ‘\302’ in program
+  403 | <U+00A0> <U+00A0> // send hardware parameters to ALSA in kernel
+      | ^~~~~~~~
+pico.c:403:3: error: stray ‘\302’ in program
+  403 | <U+00A0> <U+00A0> // send hardware parameters to ALSA in kernel
+      |          ^~~~~~~~
+pico.c:404:1: error: stray ‘\302’ in program
+  404 | <U+00A0> <U+00A0> if (ioctl(fd, SNDRV_PCM_IOCTL_HW_PARAMS, &params->hw_params) == -1)
+      | ^~~~~~~~
+pico.c:404:3: error: stray ‘\302’ in program
+  404 | <U+00A0> <U+00A0> if (ioctl(fd, SNDRV_PCM_IOCTL_HW_PARAMS, &params->hw_params) == -1)
+      |          ^~~~~~~~
+pico.c:405:1: error: stray ‘\302’ in program
+  405 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      | ^~~~~~~~
+pico.c:405:3: error: stray ‘\302’ in program
+  405 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |          ^~~~~~~~
+pico.c:405:5: error: stray ‘\302’ in program
+  405 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |                   ^~~~~~~~
+pico.c:405:7: error: stray ‘\302’ in program
+  405 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |                            ^~~~~~~~
+pico.c:407:1: error: stray ‘\302’ in program
+  407 | <U+00A0> <U+00A0> if (!pcm_get(params, PCM_AVAIL_MIN, 0))
+      | ^~~~~~~~
+pico.c:407:3: error: stray ‘\302’ in program
+  407 | <U+00A0> <U+00A0> if (!pcm_get(params, PCM_AVAIL_MIN, 0))
+      |          ^~~~~~~~
+pico.c:408:1: error: stray ‘\302’ in program
+  408 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, PCM_AVAIL_MIN, pcm_get(params, PCM_PERIOD_SIZE, 0));
+      | ^~~~~~~~
+pico.c:408:3: error: stray ‘\302’ in program
+  408 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, PCM_AVAIL_MIN, pcm_get(params, PCM_PERIOD_SIZE, 0));
+      |          ^~~~~~~~
+pico.c:408:5: error: stray ‘\302’ in program
+  408 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, PCM_AVAIL_MIN, pcm_get(params, PCM_PERIOD_SIZE, 0));
+      |                   ^~~~~~~~
+pico.c:408:7: error: stray ‘\302’ in program
+  408 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, PCM_AVAIL_MIN, pcm_get(params, PCM_PERIOD_SIZE, 0));
+      |                            ^~~~~~~~
+pico.c:409:1: error: stray ‘\302’ in program
+  409 | <U+00A0> <U+00A0> if (!pcm_get(params, PCM_XRUN_THRESHOLD, 0))
+      | ^~~~~~~~
+pico.c:409:3: error: stray ‘\302’ in program
+  409 | <U+00A0> <U+00A0> if (!pcm_get(params, PCM_XRUN_THRESHOLD, 0))
+      |          ^~~~~~~~
+pico.c:410:1: error: stray ‘\302’ in program
+  410 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, PCM_XRUN_THRESHOLD, pcm_get(params, PCM_BUFFER_SIZE, 0));
+      | ^~~~~~~~
+pico.c:410:3: error: stray ‘\302’ in program
+  410 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, PCM_XRUN_THRESHOLD, pcm_get(params, PCM_BUFFER_SIZE, 0));
+      |          ^~~~~~~~
+pico.c:410:5: error: stray ‘\302’ in program
+  410 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, PCM_XRUN_THRESHOLD, pcm_get(params, PCM_BUFFER_SIZE, 0));
+      |                   ^~~~~~~~
+pico.c:410:7: error: stray ‘\302’ in program
+  410 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> pcm_set(params, PCM_XRUN_THRESHOLD, pcm_get(params, PCM_BUFFER_SIZE, 0));
+      |                            ^~~~~~~~
+pico.c:412:1: error: stray ‘\302’ in program
+  412 | <U+00A0> <U+00A0> // must use TTSTAMP ioctl before 2.0.12 protocol
+      | ^~~~~~~~
+pico.c:412:3: error: stray ‘\302’ in program
+  412 | <U+00A0> <U+00A0> // must use TTSTAMP ioctl before 2.0.12 protocol
+      |          ^~~~~~~~
+pico.c:414:1: error: stray ‘\302’ in program
+  414 | <U+00A0> <U+00A0> if (ioctl(fd, SNDRV_PCM_IOCTL_TTSTAMP, &params->sw_params.tstamp_type) == -1)
+      | ^~~~~~~~
+pico.c:414:3: error: stray ‘\302’ in program
+  414 | <U+00A0> <U+00A0> if (ioctl(fd, SNDRV_PCM_IOCTL_TTSTAMP, &params->sw_params.tstamp_type) == -1)
+      |          ^~~~~~~~
+pico.c:415:1: error: stray ‘\302’ in program
+  415 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      | ^~~~~~~~
+pico.c:415:3: error: stray ‘\302’ in program
+  415 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |          ^~~~~~~~
+pico.c:415:5: error: stray ‘\302’ in program
+  415 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |                   ^~~~~~~~
+pico.c:415:7: error: stray ‘\302’ in program
+  415 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |                            ^~~~~~~~
+pico.c:418:1: error: stray ‘\302’ in program
+  418 | <U+00A0> <U+00A0> // send software parameters to ALSA in kernel
+      | ^~~~~~~~
+pico.c:418:3: error: stray ‘\302’ in program
+  418 | <U+00A0> <U+00A0> // send software parameters to ALSA in kernel
+      |          ^~~~~~~~
+pico.c:419:1: error: stray ‘\302’ in program
+  419 | <U+00A0> <U+00A0> if (ioctl(fd, SNDRV_PCM_IOCTL_SW_PARAMS, &params->sw_params) == -1)
+      | ^~~~~~~~
+pico.c:419:3: error: stray ‘\302’ in program
+  419 | <U+00A0> <U+00A0> if (ioctl(fd, SNDRV_PCM_IOCTL_SW_PARAMS, &params->sw_params) == -1)
+      |          ^~~~~~~~
+pico.c:420:1: error: stray ‘\302’ in program
+  420 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      | ^~~~~~~~
+pico.c:420:3: error: stray ‘\302’ in program
+  420 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |          ^~~~~~~~
+pico.c:420:5: error: stray ‘\302’ in program
+  420 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |                   ^~~~~~~~
+pico.c:420:7: error: stray ‘\302’ in program
+  420 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> return -1;
+      |                            ^~~~~~~~
+pico.c:422:1: error: stray ‘\302’ in program
+  422 | <U+00A0> <U+00A0> return ioctl(fd, SNDRV_PCM_IOCTL_PREPARE);
+      | ^~~~~~~~
+pico.c:422:3: error: stray ‘\302’ in program
+  422 | <U+00A0> <U+00A0> return ioctl(fd, SNDRV_PCM_IOCTL_PREPARE);
+      |          ^~~~~~~~
+pico.c: In function ‘pcm_open’:
+pico.c:435:1: error: stray ‘\302’ in program
+  435 | <U+00A0> <U+00A0> char path[PATH_MAX];
+      | ^~~~~~~~
+pico.c:435:3: error: stray ‘\302’ in program
+  435 | <U+00A0> <U+00A0> char path[PATH_MAX];
+      |          ^~~~~~~~
+pico.c:437:1: error: stray ‘\302’ in program
+  437 | <U+00A0> <U+00A0> snprintf(path, sizeof(path), PCM_DEV_PATH "pcmC%uD%u%c", card, device,
+      | ^~~~~~~~
+pico.c:437:3: error: stray ‘\302’ in program
+  437 | <U+00A0> <U+00A0> snprintf(path, sizeof(path), PCM_DEV_PATH "pcmC%uD%u%c", card, device,
+      |          ^~~~~~~~
+pico.c:438:1: error: stray ‘\302’ in program
+  438 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>(flags & 1) == PCM_INPUT ? 'c' : 'p');
+      | ^~~~~~~~
+pico.c:438:3: error: stray ‘\302’ in program
+  438 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>(flags & 1) == PCM_INPUT ? 'c' : 'p');
+      |          ^~~~~~~~
+pico.c:438:5: error: stray ‘\302’ in program
+  438 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>(flags & 1) == PCM_INPUT ? 'c' : 'p');
+      |                   ^~~~~~~~
+pico.c:438:7: error: stray ‘\302’ in program
+  438 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>(flags & 1) == PCM_INPUT ? 'c' : 'p');
+      |                            ^~~~~~~~
+pico.c:438:9: error: stray ‘\302’ in program
+  438 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>(flags & 1) == PCM_INPUT ? 'c' : 'p');
+      |                                     ^~~~~~~~
+pico.c:438:11: error: stray ‘\302’ in program
+  438 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>(flags & 1) == PCM_INPUT ? 'c' : 'p');
+      |                                              ^~~~~~~~
+pico.c:438:13: error: stray ‘\302’ in program
+  438 | <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0> <U+00A0>(flags & 1) == PCM_INPUT ? 'c' : 'p');
+      |                                                       ^~~~~~~~
+pico.c:57:18: error: stray ‘\302’ in program
+   57 | #define PCM_INPUT<U+00A0> <U+00A0><U+00A0> 1
+      |                  ^~~~~~~~
+pico.c:438:29: note: in expansion of macro ‘PCM_INPUT’
+  438 |              (flags & 1) == PCM_INPUT ? 'c' : 'p');
+      |                             ^~~~~~~~~
+pico.c:57:20: error: stray ‘\302’ in program
+   57 | #define PCM_INPUT<U+00A0> <U+00A0><U+00A0> 1
+      |                           ^~~~~~~~
+pico.c:438:29: note: in expansion of macro ‘PCM_INPUT’
+  438 |              (flags & 1) == PCM_INPUT ? 'c' : 'p');
+      |                             ^~~~~~~~~
+pico.c:57:21: error: stray ‘\302’ in program
+   57 | #define PCM_INPUT<U+00A0> <U+00A0><U+00A0> 1
+      |                                   ^~~~~~~~
+pico.c:438:29: note: in expansion of macro ‘PCM_INPUT’
+  438 |              (flags & 1) == PCM_INPUT ? 'c' : 'p');
+      |                             ^~~~~~~~~
+pico.c:440:1: error: stray ‘\302’ in program
+  440 | <U+00A0> <U+00A0> return open(path, O_RDWR | (flags & PCM_NONBLOCK ? O_NONBLOCK : 0));
+      | ^~~~~~~~
+pico.c:440:3: error: stray ‘\302’ in program
+  440 | <U+00A0> <U+00A0> return open(path, O_RDWR | (flags & PCM_NONBLOCK ? O_NONBLOCK : 0));
+      |          ^~~~~~~~
+pico.c: At top level:
+pico.c:447:9: warning: ISO C99 requires whitespace after the macro name
+  447 | #define CHANNELS    1
+      |         ^~~~~~~~
+pico.c: In function ‘main’:
+pico.c:447:17: error: stray ‘\302’ in program
+  447 | #define CHANNELS<U+00A0> <U+00A0> 1
+      |                 ^~~~~~~~
+pico.c:459:34: note: in expansion of macro ‘CHANNELS’
+  459 |     short buffer[buffer_frames * CHANNELS];
+      |                                  ^~~~~~~~
+pico.c:447:19: error: stray ‘\302’ in program
+  447 | #define CHANNELS<U+00A0> <U+00A0> 1
+      |                          ^~~~~~~~
+pico.c:459:34: note: in expansion of macro ‘CHANNELS’
+  459 |     short buffer[buffer_frames * CHANNELS];
+      |                                  ^~~~~~~~
+pico.c:56:19: error: stray ‘\302’ in program
+   56 | #define PCM_OUTPUT<U+00A0> <U+00A0> 0
+      |                   ^~~~~~~~
+pico.c:462:25: note: in expansion of macro ‘PCM_OUTPUT’
+  462 |     fd = pcm_open(0, 0, PCM_OUTPUT);
+      |                         ^~~~~~~~~~
+pico.c:56:21: error: stray ‘\302’ in program
+   56 | #define PCM_OUTPUT<U+00A0> <U+00A0> 0
+      |                            ^~~~~~~~
+pico.c:462:25: note: in expansion of macro ‘PCM_OUTPUT’
+  462 |     fd = pcm_open(0, 0, PCM_OUTPUT);
+      |                         ^~~~~~~~~~
+pico.c:447:17: error: stray ‘\302’ in program
+  447 | #define CHANNELS<U+00A0> <U+00A0> 1
+      |                 ^~~~~~~~
+pico.c:474:36: note: in expansion of macro ‘CHANNELS’
+  474 |     pcm_set(&params, PCM_CHANNELS, CHANNELS);
+      |                                    ^~~~~~~~
+pico.c:447:19: error: stray ‘\302’ in program
+  447 | #define CHANNELS<U+00A0> <U+00A0> 1
+      |                          ^~~~~~~~
+pico.c:474:36: note: in expansion of macro ‘CHANNELS’
+  474 |     pcm_set(&params, PCM_CHANNELS, CHANNELS);
+      |                                    ^~~~~~~~
+pico.c:448:19: error: stray ‘\302’ in program
+  448 | #define FREQUENCY <U+00A0> 440.0
+      |                   ^~~~~~~~
+pico.c:490:59: note: in expansion of macro ‘FREQUENCY’
+  490 |     printf("Playing %g Hz sine wave for %d seconds...\n", FREQUENCY, DURATION_SEC);
+      |                                                           ^~~~~~~~~
+pico.c:449:19: error: stray ‘\302’ in program
+  449 | #define AMPLITUDE <U+00A0> 32000 // Max amplitude for signed 16-bit short
+      |                   ^~~~~~~~
+pico.c:500:33: note: in expansion of macro ‘AMPLITUDE’
+  500 |             buffer[j] = (short)(AMPLITUDE * sin(2.0 * M_PI * FREQUENCY * t));
+      |                                 ^~~~~~~~~
+pico.c:448:19: error: stray ‘\302’ in program
+  448 | #define FREQUENCY <U+00A0> 440.0
+      |                   ^~~~~~~~
+pico.c:500:62: note: in expansion of macro ‘FREQUENCY’
+  500 |             buffer[j] = (short)(AMPLITUDE * sin(2.0 * M_PI * FREQUENCY * t));
+      |                                                              ^~~~~~~~~
+pico.c:447:17: error: stray ‘\302’ in program
+  447 | #define CHANNELS<U+00A0> <U+00A0> 1
+      |                 ^~~~~~~~
+pico.c:504:59: note: in expansion of macro ‘CHANNELS’
+  504 |         ssize_t bytes_to_write = (ssize_t)buffer_frames * CHANNELS * sizeof(short);
+      |                                                           ^~~~~~~~
+pico.c:447:19: error: stray ‘\302’ in program
+  447 | #define CHANNELS<U+00A0> <U+00A0> 1
+      |                          ^~~~~~~~
+pico.c:504:59: note: in expansion of macro ‘CHANNELS’
+  504 |         ssize_t bytes_to_write = (ssize_t)buffer_frames * CHANNELS * sizeof(short);
+      |                                                           ^~~~~~~~
+pico.c:447:17: error: stray ‘\302’ in program
+  447 | #define CHANNELS<U+00A0> <U+00A0> 1
+      |                 ^~~~~~~~
+pico.c:514:37: note: in expansion of macro ‘CHANNELS’
+  514 |         i += (long)written_bytes / (CHANNELS * sizeof(short));
+      |                                     ^~~~~~~~
+pico.c:447:19: error: stray ‘\302’ in program
+  447 | #define CHANNELS<U+00A0> <U+00A0> 1
+      |                          ^~~~~~~~
+pico.c:514:37: note: in expansion of macro ‘CHANNELS’
+  514 |         i += (long)written_bytes / (CHANNELS * sizeof(short));
+      |                                     ^~~~~~~~

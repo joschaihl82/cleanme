@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=minimoog V Original
+Exec=env "WINEPREFIX=/home/josh/.wine" wine "C:\\\\Program Files\\\\Arturia\\\\minimoog V Original\\\\minimoog V Original.exe" ""
+Type=Application
+StartupNotify=true
+Path=/home/josh/.wine/drive_c/Program Files/Arturia/minimoog V Original
+Icon=3EF9_minimoog V Original.0
+StartupWMClass=minimoog v original.exe

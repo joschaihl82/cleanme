@@ -1,0 +1,1440 @@
+[17119.815227] uvcvideo 1-8:1.1: Failed to resubmit video URB (-1).
+[17210.606857] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17210.606869] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17210.606872] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17210.606875] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17217.020632] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17217.020641] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17217.020643] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17217.020645] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17218.170747] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17218.170756] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17218.170758] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17218.170761] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17219.017367] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17219.017379] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17219.017382] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17219.017385] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17223.366795] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17223.366805] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17223.366807] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17223.366809] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17274.512991] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17274.513001] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17274.513002] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17274.513004] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17317.032743] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17317.032752] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17317.032754] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17317.032756] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17390.807397] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17390.807419] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17390.807425] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17390.807432] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17395.765245] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17395.765255] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17395.765258] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17395.765261] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17406.721550] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17406.721657] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17406.721662] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17406.721669] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17421.838595] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17421.838606] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17421.838609] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17421.838612] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17511.096807] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17511.096825] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17511.096831] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17511.096837] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17530.753578] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17530.753687] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17530.753693] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17530.753701] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17629.966601] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17629.966631] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17629.966633] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17629.966635] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17795.596423] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17795.596430] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17795.596432] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17795.596434] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17829.884985] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17829.885004] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17829.885010] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17829.885017] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17837.412166] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17837.412177] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17837.412180] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17837.412182] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17938.027516] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17938.027541] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17938.027549] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17938.027556] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[17954.485822] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[17954.485833] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[17954.485834] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[17954.485835] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18107.029294] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18107.029304] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18107.029306] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18107.029307] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18169.641996] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18169.642006] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18169.642008] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18169.642010] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18188.998365] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18188.998379] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18188.998382] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18188.998387] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18196.465417] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18196.465429] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18196.465432] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18196.465436] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18250.302693] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18250.302712] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18250.302718] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18250.302725] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18269.818351] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18269.818361] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18269.818362] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18269.818364] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18322.857675] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18322.857788] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18322.857792] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18322.857805] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18416.053626] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18416.053637] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18416.053640] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18416.053643] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18418.616446] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18418.616458] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18418.616460] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18418.616464] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18421.201956] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18421.201968] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18421.201970] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18421.201974] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18659.353599] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18659.353607] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18659.353610] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18659.353612] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18710.667618] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18710.667629] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18710.667631] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18710.667632] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18715.888792] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18715.888818] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18715.888826] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18715.888837] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18740.684485] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18740.684582] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18740.684584] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18740.684586] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18775.587258] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18775.587304] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18775.587306] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18775.587308] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18804.208259] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18804.208277] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18804.208282] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18804.208288] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18867.022789] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18867.022803] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18867.022807] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18867.022812] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18895.407161] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18895.407173] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18895.407176] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18895.407180] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18911.773781] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18911.773787] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18911.773789] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18911.773791] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[18945.316749] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[18945.316758] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[18945.316760] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[18945.316762] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19025.136716] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19025.136730] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19025.136734] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19025.136738] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19149.041007] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19149.041022] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19149.041025] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19149.041029] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19192.304503] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19192.304523] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19192.304529] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19192.304535] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19208.073461] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19208.073477] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19208.073482] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19208.073487] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19467.765908] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19467.766011] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19467.766025] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19467.766033] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19815.736020] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19815.736044] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19815.736052] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19815.736062] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19836.010480] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19836.010502] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19836.010508] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19836.010516] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19905.008938] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19905.009045] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19905.009051] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19905.009057] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19941.063024] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19941.063126] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19941.063129] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19941.063133] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19944.738300] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19944.738428] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19944.738434] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19944.738441] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19956.375604] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19956.376130] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19956.376135] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19956.376141] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[19973.616013] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[19973.616024] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[19973.616026] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[19973.616029] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[20312.639853] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[20312.639864] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[20312.639866] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[20312.639869] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[20366.394013] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[20366.394025] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[20366.394027] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[20366.394030] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[20470.256810] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[20470.256822] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[20470.256824] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[20470.256828] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[20521.466213] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[20521.466224] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[20521.466227] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[20521.466230] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[20575.216138] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[20575.216159] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[20575.216165] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[20575.216172] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[20595.080588] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[20595.080609] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[20595.080616] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[20595.080623] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[20599.042589] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[20599.042602] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[20599.042606] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[20599.042610] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[20936.335739] ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.RP09.PEGP.NVDN], AE_NOT_FOUND (20240827/psargs-332)
+[20936.335745] ACPI Error: Aborting method \_SB.PCI0.LPCB.EC._Q27 due to previous error (AE_NOT_FOUND) (20240827/psparse-529)
+[20941.557078] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[20941.557091] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[20941.557094] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[20941.557098] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[20990.520650] wlp0s20f3: disconnect from AP 68:51:34:4c:4d:42 for new auth to 68:51:34:4c:d3:82
+[20990.652528] wlp0s20f3: authenticate with 68:51:34:4c:d3:82 (local address=98:af:65:a6:28:27)
+[20990.652951] wlp0s20f3: send auth to 68:51:34:4c:d3:82 (try 1/3)
+[20990.692930] wlp0s20f3: authenticated
+[20990.695520] wlp0s20f3: associate with 68:51:34:4c:d3:82 (try 1/3)
+[20990.698731] wlp0s20f3: RX ReassocResp from 68:51:34:4c:d3:82 (capab=0x401 status=0 aid=1)
+[20990.708236] wlp0s20f3: associated
+[21057.538471] wlp0s20f3: disconnect from AP 68:51:34:4c:d3:82 for new auth to 68:51:34:4b:d7:52
+[21057.658110] wlp0s20f3: authenticate with 68:51:34:4b:d7:52 (local address=98:af:65:a6:28:27)
+[21057.658699] wlp0s20f3: send auth to 68:51:34:4b:d7:52 (try 1/3)
+[21057.698677] wlp0s20f3: authenticated
+[21057.699554] wlp0s20f3: associate with 68:51:34:4b:d7:52 (try 1/3)
+[21057.702810] wlp0s20f3: RX ReassocResp from 68:51:34:4b:d7:52 (capab=0x401 status=0 aid=2)
+[21057.705475] wlp0s20f3: associated
+[21098.613969] wlp0s20f3: disconnect from AP 68:51:34:4b:d7:52 for new auth to 68:51:34:4c:4d:42
+[21098.780814] wlp0s20f3: authenticate with 68:51:34:4c:4d:42 (local address=98:af:65:a6:28:27)
+[21098.782599] wlp0s20f3: send auth to 68:51:34:4c:4d:42 (try 1/3)
+[21098.823359] wlp0s20f3: authenticated
+[21098.827596] wlp0s20f3: associate with 68:51:34:4c:4d:42 (try 1/3)
+[21098.830962] wlp0s20f3: RX ReassocResp from 68:51:34:4c:4d:42 (capab=0x401 status=0 aid=3)
+[21098.834474] wlp0s20f3: associated
+[21197.298399] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[21197.298895] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[21197.298900] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[21197.298905] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[21309.424058] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[21309.424080] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[21309.424086] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[21309.424094] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[21730.367754] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[21730.367774] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[21730.367779] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[21730.367786] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[21819.947829] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[21819.947839] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[21819.947841] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[21819.947842] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[21917.826621] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[21917.826631] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[21917.826634] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[21917.826637] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[21944.356384] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[21944.356395] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[21944.356398] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[21944.356401] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22178.856017] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22178.856028] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22178.856030] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22178.856033] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22193.140690] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22193.140701] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22193.140703] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22193.140706] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22495.249691] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22495.249702] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22495.249705] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22495.249708] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22639.933861] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22639.933970] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22639.933975] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22639.933982] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22869.125979] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22869.125990] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22869.125993] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22869.125996] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22900.279354] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22900.279365] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22900.279368] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22900.279371] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22916.280530] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22916.280541] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22916.280543] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22916.280545] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22921.645332] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22921.645351] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22921.645356] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22921.645363] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22924.727233] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22924.727254] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22924.727260] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22924.727268] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22938.829554] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22938.829664] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22938.829670] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22938.829678] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22945.665633] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22945.665644] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22945.665647] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22945.665650] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22951.298862] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22951.298874] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22951.298877] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22951.298881] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22956.941485] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22956.941497] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22956.941499] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22956.941501] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22966.106894] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22966.106905] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22966.106907] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22966.106910] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22998.207626] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22998.207637] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22998.207639] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22998.207642] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[22999.532005] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[22999.532020] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[22999.532024] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[22999.532029] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[23006.757080] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[23006.757091] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[23006.757094] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[23006.757097] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[23058.782464] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[23058.782474] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[23058.782477] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[23058.782480] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[23126.153576] uvcvideo 1-8:1.1: Failed to resubmit video URB (-1).
+[23138.421180] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[23138.421200] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[23138.421205] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[23138.421212] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[23174.146193] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[23174.146200] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[23174.146202] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[23174.146203] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[23206.730511] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[23206.730522] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[23206.730523] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[23206.730525] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[23231.511312] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[23231.511323] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[23231.511325] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[23231.511327] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[23295.484986] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[23295.484995] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[23295.484997] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[23295.484999] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[23528.409603] perf: interrupt took too long (6882 > 6646), lowering kernel.perf_event_max_sample_rate to 29000
+[23638.693734] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[23638.693767] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[23638.693770] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[23638.693773] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[23775.113370] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[23775.113385] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[23775.113389] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[23775.113393] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[23935.100482] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[23935.100489] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[23935.100491] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[23935.100492] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24068.581636] Isolated Web Co invoked oom-killer: gfp_mask=0x140dca(GFP_HIGHUSER_MOVABLE|__GFP_COMP|__GFP_ZERO), order=0, oom_score_adj=100
+[24068.581644] CPU: 4 UID: 1000 PID: 18667 Comm: Isolated Web Co Not tainted 6.12.48+deb13-rt-amd64 #1  Debian 6.12.48-1
+[24068.581647] Hardware name: LENOVO 20N3S08S00/20N3S08S00, BIOS N2IETA5W (1.83 ) 06/20/2024
+[24068.581648] Call Trace:
+[24068.581650]  <TASK>
+[24068.581652]  dump_stack_lvl+0x5d/0x80
+[24068.581656]  dump_header+0x43/0x1aa
+[24068.581658]  oom_kill_process.cold+0x8/0x91
+[24068.581660]  out_of_memory+0x219/0x4b0
+[24068.581663]  __alloc_pages_slowpath.constprop.0+0x9e1/0xda0
+[24068.581667]  __alloc_pages_noprof+0x30f/0x330
+[24068.581670]  alloc_pages_mpol_noprof+0x4c/0xf0
+[24068.581673]  vma_alloc_folio_noprof+0x6f/0xc0
+[24068.581675]  folio_prealloc+0x21/0x90
+[24068.581678]  do_anonymous_page+0x138/0x470
+[24068.581680]  __handle_mm_fault+0x30c/0x350
+[24068.581683]  handle_mm_fault+0xe2/0x2c0
+[24068.581686]  do_user_addr_fault+0x217/0x620
+[24068.581688]  exc_page_fault+0x7e/0x180
+[24068.581690]  asm_exc_page_fault+0x26/0x30
+[24068.581693] RIP: 0033:0x7fbd0ac5fc74
+[24068.581713] Code: 57 c0 0f 11 80 f0 ff 01 00 48 8b 53 58 48 89 02 48 89 4b 50 48 89 c1 48 81 c1 f8 ff 01 00 48 89 4b 58 48 8d 48 08 48 89 4b 48 <4c> 89 38 48 8b bb 88 00 00 00 48 85 ff 74 0c 48 8b 14 24 4c 89 f6
+[24068.581714] RSP: 002b:00007ffcfcaf1410 EFLAGS: 00010283
+[24068.581716] RAX: 00007fbcc9699000 RBX: 00007fb9a0577000 RCX: 00007fbcc9699008
+[24068.581718] RDX: 00007fbd116d5a58 RSI: 00007fbbf9968000 RDI: 00007fb9a0577000
+[24068.581718] RBP: 0000000000000000 R08: 0000000002000000 R09: 00007fbd149557f0
+[24068.581719] R10: 00000000dab68d4a R11: 00007fb949500000 R12: 00007fbd116d6008
+[24068.581720] R13: 00007fbcbfd41ba0 R14: 00007fbbf9968000 R15: 00007fba1c17e3a8
+[24068.581723]  </TASK>
+[24068.581723] Mem-Info:
+[24068.581724] active_anon:590285 inactive_anon:1245285 isolated_anon:0
+                active_file:2580 inactive_file:1301 isolated_file:0
+                unevictable:5247 dirty:4 writeback:19
+                slab_reclaimable:23972 slab_unreclaimable:35887
+                mapped:2800 shmem:136540 pagetables:17125
+                sec_pagetables:768 bounce:0
+                kernel_misc_reclaimable:0
+                free:22276 free_pcp:48 free_cma:0
+[24068.581729] Node 0 active_anon:2361140kB inactive_anon:4981140kB active_file:10320kB inactive_file:5204kB unevictable:20988kB isolated(anon):0kB isolated(file):0kB mapped:11200kB dirty:16kB writeback:76kB shmem:546160kB writeback_tmp:0kB kernel_stack:14896kB pagetables:68500kB sec_pagetables:3072kB all_unreclaimable? no
+[24068.581732] Node 0 DMA free:14336kB boost:0kB min:20kB low:32kB high:44kB reserved_highatomic:0KB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB writepending:0kB present:15992kB managed:15360kB mlocked:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB
+[24068.581736] lowmem_reserve[]: 0 1634 7535 7535 7535
+[24068.581738] Node 0 DMA32 free:34540kB boost:8620kB min:11024kB low:12696kB high:14368kB reserved_highatomic:0KB active_anon:526636kB inactive_anon:1227880kB active_file:0kB inactive_file:0kB unevictable:596kB writepending:0kB present:1877856kB managed:1812316kB mlocked:32kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB
+[24068.581742] lowmem_reserve[]: 0 0 5900 5900 5900
+[24068.581744] Node 0 Normal free:40228kB boost:31152kB min:39840kB low:45880kB high:51920kB reserved_highatomic:0KB active_anon:1834312kB inactive_anon:3753372kB active_file:8804kB inactive_file:6888kB unevictable:19548kB writepending:92kB present:6234112kB managed:6049132kB mlocked:96kB bounce:0kB free_pcp:188kB local_pcp:0kB free_cma:0kB
+[24068.581747] lowmem_reserve[]: 0 0 0 0 0
+[24068.581749] Node 0 DMA: 0*4kB 0*8kB 0*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 1*2048kB (M) 3*4096kB (M) = 14336kB
+[24068.581756] Node 0 DMA32: 4389*4kB (M) 941*8kB (M) 202*16kB (M) 78*32kB (M) 23*64kB (M) 9*128kB (M) 5*256kB (M) 0*512kB 0*1024kB 0*2048kB 0*4096kB = 34716kB
+[24068.581763] Node 0 Normal: 870*4kB (UME) 2710*8kB (UME) 593*16kB (UME) 99*32kB (M) 13*64kB (M) 2*128kB (M) 0*256kB 1*512kB (M) 0*1024kB 0*2048kB 0*4096kB = 39416kB
+[24068.581771] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[24068.581773] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[24068.581773] 156643 total pagecache pages
+[24068.581774] 16048 pages in swap cache
+[24068.581774] Free swap  = 0kB
+[24068.581775] Total swap = 8127484kB
+[24068.581775] 2031990 pages RAM
+[24068.581776] 0 pages HighMem/MovableOnly
+[24068.581776] 62788 pages reserved
+[24068.581777] 0 pages hwpoisoned
+[24068.581777] Tasks state (memory values in pages):
+[24068.581778] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[24068.581786] [    459]     0   459    16916      182       22      158         2   147456      358          -250 systemd-journal
+[24068.581790] [    513]     0   513     9328      218       92      126         0    90112      845         -1000 systemd-udevd
+[24068.581793] [    862]     0   862    77361      103        0      103         0   102400      208             0 accounts-daemon
+[24068.581795] [    865]   102   865     1458      159       32      127         0    53248       53             0 avahi-daemon
+[24068.581798] [    866]     0   866     1817      126       23      103         0    57344       42             0 cron
+[24068.581800] [    867]   991   867     2389      262      173       89         0    57344      472          -900 dbus-daemon
+[24068.581802] [    873]   102   873     1414      184       17      167         0    53248       48             0 avahi-daemon
+[24068.581804] [    874]   990   874    96389      215       49      166         0   118784      689             0 polkitd
+[24068.581806] [    875]     0   875     2422      113       26       87         0    61440      233             0 smartd
+[24068.581808] [    881]     0   881     4687      145        0      145         0    81920      341             0 systemd-logind
+[24068.581810] [    884]     0   884   117581      282       73      209         0   143360      606             0 udisksd
+[24068.581812] [    901]     0   901    84224      365      256      109         0   151552      567             0 NetworkManager
+[24068.581814] [    908]     0   908     4668      115        0      115         0    77824      572             0 wpa_supplicant
+[24068.581816] [   1134]     0  1134    97747      130       16      114         0   122880      466             0 ModemManager
+[24068.581818] [   1144]     0  1144     5087      164        0      164         0    81920      448             0 cupsd
+[24068.581819] [   1151]     0  1151    95218      243       89      154         0    98304      158             0 lightdm
+[24068.581821] [   1164]     0  1164   233256     4318     3167      576       575   876544     9165             0 Xorg
+[24068.581823] [   1167]     0  1167     2040      108        2      106         0    53248       55             0 agetty
+[24068.581825] [   1182]     0  1182    42568      111        0      111         0    98304      242             0 lightdm
+[24068.581827] [   1190]  1000  1190     5771      183       61      122         0    94208      664           100 systemd
+[24068.581829] [   1192]  1000  1192     5606      164        1      163         0    73728      428           100 (sd-pam)
+[24068.581831] [   1213]  1000  1213     1807      154       29      125         0    53248       40           200 mpris-proxy
+[24068.581833] [   1214]  1000  1214   289529      312       57      182        73   282624     1761           200 pulseaudio
+[24068.581835] [   1215]  1000  1215   173562      812      575      237         0   471040     3327             0 xfce4-session
+[24068.581837] [   1221]  1000  1221     2241      210      150       60         0    61440      327           200 dbus-daemon
+[24068.581839] [   1226]   110  1226     5368      149        9      140         0    53248       51             0 rtkit-daemon
+[24068.581841] [   1283]  1000  1283     2633      135        5      130         0    53248      247             0 ssh-agent
+[24068.581843] [   1300]  1000  1300   115095     1207      999      208         0   122880      403             0 ibus-daemon
+[24068.581845] [   1314]  1000  1314    78291      236       81      155         0    98304      135           200 gvfsd
+[24068.581847] [   1322]  1000  1322    42406      102        3       99         0    81920      161             0 ibus-memconf
+[24068.581849] [   1323]  1000  1323   177629      750      564      185         1   483328     3582             0 ibus-ui-gtk3
+[24068.581851] [   1324]  1000  1324   158607      396      236      160         0   479232     5419             0 ibus-extension-
+[24068.581853] [   1328]  1000  1328   133720      245      105      140         0   409600     2549             0 ibus-x11
+[24068.581854] [   1331]  1000  1331    77276      156       30      126         0    94208      180           200 ibus-portal
+[24068.581856] [   1339]  1000  1339    95267      162        0      162         0   114688      223           200 at-spi-bus-laun
+[24068.581858] [   1358]  1000  1358     2013      266      114      152         0    53248       87           200 dbus-daemon
+[24068.581860] [   1371]  1000  1371    42196      226       53      173         0    81920      139           200 at-spi2-registr
+[24068.581862] [   1373]  1000  1373   157269      332      145      187         0   176128      686           200 xdg-desktop-por
+[24068.581864] [   1386]  1000  1386    77294      182        8      174         0   102400      139           200 xdg-permission-
+[24068.581866] [   1391]  1000  1391   153469      106        0      106         0   139264      229           200 xdg-document-po
+[24068.581868] [   1398]  1000  1398      646      111        0      111         0    45056       30           200 fusermount3
+[24068.581869] [   1404]  1000  1404   103709      414      217      197         0   184320     1185           200 xdg-desktop-por
+[24068.581871] [   1417]  1000  1417    38971      176       20      156         0    69632       56           200 gpg-agent
+[24068.581873] [   1422]  1000  1422   206067     2954     2188      314       452   544768     3680             0 xfwm4
+[24068.581875] [   1423]  1000  1423    42438      302      124      178         0    81920       96             0 ibus-engine-sim
+[24068.581877] [   1444]  1000  1444    69566      476      264      212         0   176128     1057             0 xfsettingsd
+[24068.581879] [   1449]  1000  1449    41338      119        0      119         0    77824      194           200 dconf-service
+[24068.581881] [   1453]  1000  1453   134757     2125     1724      394         7   245760     2155             0 xfce4-panel
+[24068.581883] [   1458]  1000  1458   168371     3307     3065      146        96   491520    25999             0 Thunar
+[24068.581885] [   1464]  1000  1464   295418      905      657      248         0   446464    14579             0 xfdesktop
+[24068.581887] [   1474]  1000  1474   230650      167        0      167         0   155648      327             0 xiccd
+[24068.581889] [   1475]  1000  1475  9590513      949      751      174        24   765952     9430             0 skypeforlinux
+[24068.581891] [   1479]  1000  1479   202307      338      204      133         1   229376     2964             0 localsearch-3
+[24068.581893] [   1487]   111  1487    79074      187       15      172         0   114688     1168             0 colord
+[24068.581894] [   1502]  1000  1502    77238      166        3      163         0    94208      143             0 agent
+[24068.581896] [   1503]  1000  1503    87293      293      104      189         0   159744     1129             0 light-locker
+[24068.581898] [   1509]  1000  1509   145260      614      431      182         1   229376     1975             0 nm-applet
+[24068.581900] [   1510]  1000  1510   128875      326      115      185        26   229376     1986             0 polkit-mate-aut
+[24068.581902] [   1511]  1000  1511    16777      184      132       52         0   172032     5063             0 applet.py
+[24068.581904] [   1513]  1000  1513    83672      385      190      195         0   151552     1017             0 xfce4-power-man
+[24068.581906] [   1520]  1000  1520    91514      371      151      220         0   200704     1925           200 xfce4-notifyd
+[24068.581908] [   1540]  1000  1540  8438480       89        1       88         0   307200     1896             0 skypeforlinux
+[24068.581910] [   1542]  1000  1542  8438477      126        2      124         0   323584     1885             0 skypeforlinux
+[24068.581912] [   1549]  1000  1549  8438477      125        2      123         0   184320     1893             0 skypeforlinux
+[24068.581913] [   1550]     0  1550    80247      367      293       74         0   118784      623             0 upowerd
+[24068.581915] [   1554]  1000  1554   123368      504      345      158         1   188416     1601             0 wrapper-2.0
+[24068.581917] [   1589]  1000  1589   104342      394      179      215         0   176128     1227             0 wrapper-2.0
+[24068.581919] [   1590]  1000  1590   140638      740      515      209        16   217088     1949             0 wrapper-2.0
+[24068.581921] [   1591]  1000  1591    73017      364      205      159         0   200704     2013             0 wrapper-2.0
+[24068.581923] [   1611]  1000  1611   116307      319      144      175         0   139264      356           200 gvfs-udisks2-vo
+[24068.581925] [   1617]  1000  1617    77065      123       30       93         0    98304      135           200 gvfs-goa-volume
+[24068.581927] [   1629]  1000  1629    77324      171        0      171         0    94208      265           200 gvfs-gphoto2-vo
+[24068.581929] [   1631]  1000  1631  8398564      179       52      127         0   110592      391             0 chrome_crashpad
+[24068.581931] [   1641]  1000  1641    97616      114        0      114         0   122880      351           200 gvfs-afc-volume
+[24068.581932] [   1661]  1000  1661    77086      109       26       83         0    90112      180           200 gvfs-mtp-volume
+[24068.581934] [   1693]  1000  1693    42414      131       29      102         0    86016      185           200 gvfsd-metadata
+[24068.581936] [   1705]  1000  1705   133694      318      167      151         0   143360      170           200 gvfsd-trash
+[24068.581938] [   1723]  1000  1723  8539462      298      104      194         0   868352     8371           200 skypeforlinux
+[24068.581940] [   1733]     0  1733    48158      124        3      121         0   135168      665             0 cups-browsed
+[24068.581942] [   1745]  1000  1745  8454968      427      258      169         0   413696     2401             0 skypeforlinux
+[24068.581944] [   1801]   112  1801   171325       99        2       97         0   294912    10478             0 tor
+[24068.581946] [   1853]  1000  1853    78618      147        2      145         0   106496      213           200 gnome-keyring-d
+[24068.581948] [   1856]  1000  1856    99146       80        0       80         0   122880      296           200 gnome-keyring-d
+[24068.581950] [   1899]  1000  1899  8518133      234      151       83         0   393216     1959             0 skypeforlinux
+[24068.581951] [   1917]  1000  1917   163694     2277     2103      168         6   274432     2203             0 xfce4-terminal
+[24068.581953] [   2006]  1000  2006 10729679      955      849       89        17  1400832    22776             0 skypeforlinux
+[24068.581955] [   2565]  1000  2565 10604032      170       37      132         1  1384448     7256             0 skypeforlinux
+[24068.581957] [   3004]  1000  3004   115299      195       35      160         0   118784      286           200 gvfsd-network
+[24068.581959] [   3012]  1000  3012    97150      136        1      135         0   118784      278           200 gvfsd-dnssd
+[24068.581961] [   6708]  1000  6708    97030      473      320      153         0   122880      146           200 gvfsd-recent
+[24068.581964] [  12198]  1000 12198     2754      249       75      174         0    61440      864             0 bash
+[24068.581966] [  16938]  1000 16938      670      139        0      139         0    45056        0             0 sensible-browse
+[24068.581968] [  16939]  1000 16939  3011081    14666    13185     1309       172  3137536    46718             0 x-www-browser
+[24068.581970] [  16944]  1000 16944     5199      117        9      108         0    57344       64             0 crashhelper
+[24068.581972] [  17017]  1000 17017    57684      196        0      161        35   372736     2368             0 Socket Process
+[24068.581974] [  17036]  1000 17036   635828     3607     3203      310        94   905216     6977           167 Privileged Cont
+[24068.581976] [  17042]  1000 17042    92266      195       64       96        35   512000     2880             0 RDD Process
+[24068.581978] [  17103]  1000 17103   621507     1476     1189      186       101   753664     4207           100 WebExtensions
+[24068.581980] [  17148]  1000 17148    57727      156        0      121        35   372736     2400             0 Utility Process
+[24068.581981] [  17170]  1000 17170  2725697   511484   511197      142       145 27213824  1460470           100 Isolated Web Co
+[24068.581984] [  18667]  1000 18667  2051198  1131972  1131755      115       102 16031744   236490           100 Isolated Web Co
+[24068.581986] [  18712]  1000 18712   615442      816      445      238       133   602112     3249           100 Isolated Web Co
+[24068.581988] [  19049]  1000 19049     2424      175       96       79         0    69632      512             0 bash
+[24068.581991] [  20212]  1000 20212   179310     4529     4209      192       128   315392       32             0 gedit
+[24068.581993] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1000.slice/session-1.scope,task=Isolated Web Co,pid=17170,uid=1000
+[24068.582073] Out of memory: Killed process 17170 (Isolated Web Co) total-vm:10902788kB, anon-rss:2044788kB, file-rss:568kB, shmem-rss:580kB, UID:1000 pgtables:26576kB oom_score_adj:100
+[24096.690710] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24096.690722] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24096.690726] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24096.690729] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24100.484840] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24100.484850] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24100.484853] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24100.484856] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24113.874795] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24113.874811] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24113.874814] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24113.874818] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24125.370078] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24125.370089] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24125.370092] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24125.370095] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24130.536606] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24130.536622] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24130.536627] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24130.536632] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24196.990178] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24196.990188] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24196.990191] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24196.990194] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24219.078428] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24219.078447] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24219.078452] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24219.078459] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24283.406709] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24283.406722] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24283.406726] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24283.406730] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24284.730728] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24284.730857] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24284.730871] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24284.730877] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24291.134138] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24291.134151] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24291.134153] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24291.134156] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24588.273405] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24588.273923] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24588.273926] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24588.273929] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24607.258450] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24607.258466] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24607.258471] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24607.258476] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24607.387010] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24607.387029] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24607.387035] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24607.387041] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24677.360975] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24677.361431] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24677.361435] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24677.361441] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24686.485278] wlp0s20f3: disconnect from AP 68:51:34:4c:4d:42 for new auth to 68:51:34:4b:d7:52
+[24686.645188] wlp0s20f3: authenticate with 68:51:34:4b:d7:52 (local address=98:af:65:a6:28:27)
+[24686.646271] wlp0s20f3: send auth to 68:51:34:4b:d7:52 (try 1/3)
+[24686.686511] wlp0s20f3: authenticated
+[24686.687478] wlp0s20f3: associate with 68:51:34:4b:d7:52 (try 1/3)
+[24686.690825] wlp0s20f3: RX ReassocResp from 68:51:34:4b:d7:52 (capab=0x401 status=0 aid=4)
+[24686.693648] wlp0s20f3: associated
+[24719.324565] wlp0s20f3: disconnect from AP 68:51:34:4b:d7:52 for new auth to 68:51:34:4b:fc:d2
+[24719.463073] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24719.463179] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24719.463184] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24719.463189] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24719.518540] wlp0s20f3: authenticate with 68:51:34:4b:fc:d2 (local address=98:af:65:a6:28:27)
+[24719.519924] wlp0s20f3: send auth to 68:51:34:4b:fc:d2 (try 1/3)
+[24719.560295] wlp0s20f3: authenticated
+[24719.567803] wlp0s20f3: associate with 68:51:34:4b:fc:d2 (try 1/3)
+[24719.571193] wlp0s20f3: RX ReassocResp from 68:51:34:4b:fc:d2 (capab=0x401 status=0 aid=1)
+[24719.574217] wlp0s20f3: associated
+[24768.240875] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24768.241369] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24768.241373] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24768.241378] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24864.541096] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24864.541107] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24864.541110] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24864.541112] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24865.113145] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24865.113156] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24865.113159] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24865.113162] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[24872.176465] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[24872.176941] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[24872.176945] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[24872.176950] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25085.144304] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25085.144795] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25085.144800] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25085.144805] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25118.687757] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25118.687864] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25118.687869] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25118.687874] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25173.420506] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25173.420985] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25173.420989] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25173.420994] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25239.359826] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25239.359848] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25239.359855] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25239.359863] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25333.977841] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25333.977944] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25333.977948] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25333.977953] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25381.216196] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25381.216214] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25381.216219] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25381.216225] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25381.476619] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25381.477096] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25381.477100] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25381.477105] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25415.970798] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25415.971394] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25415.971398] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25415.971403] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25646.302327] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25646.302777] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25646.302782] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25646.302788] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25673.997534] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25673.997551] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25673.997557] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25673.997564] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25679.087953] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25679.088405] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25679.088410] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25679.088416] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25734.744476] wlp0s20f3: disconnect from AP 68:51:34:4b:fc:d2 for new auth to 68:51:34:4b:d7:52
+[25734.911653] wlp0s20f3: authenticate with 68:51:34:4b:d7:52 (local address=98:af:65:a6:28:27)
+[25734.913759] wlp0s20f3: send auth to 68:51:34:4b:d7:52 (try 1/3)
+[25734.955952] wlp0s20f3: authenticated
+[25734.959598] wlp0s20f3: associate with 68:51:34:4b:d7:52 (try 1/3)
+[25734.962958] wlp0s20f3: RX ReassocResp from 68:51:34:4b:d7:52 (capab=0x401 status=0 aid=2)
+[25734.966197] wlp0s20f3: associated
+[25735.172013] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25735.172109] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25735.172114] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25735.172119] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[25741.115091] wlp0s20f3: disconnect from AP 68:51:34:4b:d7:52 for new auth to 68:51:34:4c:4d:42
+[25741.285842] wlp0s20f3: authenticate with 68:51:34:4c:4d:42 (local address=98:af:65:a6:28:27)
+[25741.287715] wlp0s20f3: send auth to 68:51:34:4c:4d:42 (try 1/3)
+[25741.431754] wlp0s20f3: send auth to 68:51:34:4c:4d:42 (try 2/3)
+[25741.538707] wlp0s20f3: send auth to 68:51:34:4c:4d:42 (try 3/3)
+[25741.640607] wlp0s20f3: authentication with 68:51:34:4c:4d:42 timed out
+[25742.016132] wlp0s20f3: authenticate with 68:51:34:4c:2b:e2 (local address=98:af:65:a6:28:27)
+[25742.018304] wlp0s20f3: send auth to 68:51:34:4c:2b:e2 (try 1/3)
+[25742.191508] wlp0s20f3: send auth to 68:51:34:4c:2b:e2 (try 2/3)
+[25742.192956] wlp0s20f3: authenticated
+[25742.195513] wlp0s20f3: associate with 68:51:34:4c:2b:e2 (try 1/3)
+[25742.198728] wlp0s20f3: RX AssocResp from 68:51:34:4c:2b:e2 (capab=0x401 status=0 aid=1)
+[25742.200695] wlp0s20f3: associated
+[25746.789776] wlp0s20f3: authenticate with 68:51:34:4b:d7:52 (local address=98:af:65:a6:28:27)
+[25746.790882] wlp0s20f3: send auth to 68:51:34:4b:d7:52 (try 1/3)
+[25746.831472] wlp0s20f3: authenticated
+[25746.835768] wlp0s20f3: associate with 68:51:34:4b:d7:52 (try 1/3)
+[25746.852434] wlp0s20f3: RX AssocResp from 68:51:34:4b:d7:52 (capab=0x401 status=0 aid=2)
+[25746.855855] wlp0s20f3: associated
+[25833.108223] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[25833.108730] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[25833.108734] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[25833.108739] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26044.400926] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26044.401374] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26044.401379] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26044.401384] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26150.636121] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26150.636577] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26150.636582] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26150.636588] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26178.931164] wlp0s20f3: disconnect from AP 68:51:34:4b:d7:52 for new auth to 68:51:34:4c:d3:82
+[26179.106645] wlp0s20f3: authenticate with 68:51:34:4c:d3:82 (local address=98:af:65:a6:28:27)
+[26179.107977] wlp0s20f3: send auth to 68:51:34:4c:d3:82 (try 1/3)
+[26179.148454] wlp0s20f3: authenticated
+[26179.151578] wlp0s20f3: associate with 68:51:34:4c:d3:82 (try 1/3)
+[26179.154890] wlp0s20f3: RX ReassocResp from 68:51:34:4c:d3:82 (capab=0x401 status=0 aid=1)
+[26179.157381] wlp0s20f3: associated
+[26213.890722] wlp0s20f3: disconnect from AP 68:51:34:4c:d3:82 for new auth to 68:51:34:4c:4d:42
+[26214.074006] wlp0s20f3: authenticate with 68:51:34:4c:4d:42 (local address=98:af:65:a6:28:27)
+[26214.076002] wlp0s20f3: send auth to 68:51:34:4c:4d:42 (try 1/3)
+[26214.118445] wlp0s20f3: authenticated
+[26214.119508] wlp0s20f3: associate with 68:51:34:4c:4d:42 (try 1/3)
+[26214.122931] wlp0s20f3: RX ReassocResp from 68:51:34:4c:4d:42 (capab=0x401 status=0 aid=4)
+[26214.126606] wlp0s20f3: associated
+[26230.456023] wlp0s20f3: disconnect from AP 68:51:34:4c:4d:42 for new auth to 68:51:34:4b:d7:52
+[26230.610206] wlp0s20f3: authenticate with 68:51:34:4b:d7:52 (local address=98:af:65:a6:28:27)
+[26230.612004] wlp0s20f3: send auth to 68:51:34:4b:d7:52 (try 1/3)
+[26230.754759] wlp0s20f3: send auth to 68:51:34:4b:d7:52 (try 2/3)
+[26230.862777] wlp0s20f3: send auth to 68:51:34:4b:d7:52 (try 3/3)
+[26230.965752] wlp0s20f3: authentication with 68:51:34:4b:d7:52 timed out
+[26231.566781] wlp0s20f3: authenticate with 68:51:34:4b:d8:a2 (local address=98:af:65:a6:28:27)
+[26231.567785] wlp0s20f3: send auth to 68:51:34:4b:d8:a2 (try 1/3)
+[26231.710006] wlp0s20f3: send auth to 68:51:34:4b:d8:a2 (try 2/3)
+[26231.815454] wlp0s20f3: send auth to 68:51:34:4b:d8:a2 (try 3/3)
+[26231.917297] wlp0s20f3: authentication with 68:51:34:4b:d8:a2 timed out
+[26232.727138] wlp0s20f3: authenticate with 68:51:34:4c:d3:82 (local address=98:af:65:a6:28:27)
+[26232.728125] wlp0s20f3: send auth to 68:51:34:4c:d3:82 (try 1/3)
+[26232.870813] wlp0s20f3: send auth to 68:51:34:4c:d3:82 (try 2/3)
+[26232.976940] wlp0s20f3: send auth to 68:51:34:4c:d3:82 (try 3/3)
+[26233.080558] wlp0s20f3: authentication with 68:51:34:4c:d3:82 timed out
+[26234.377711] wlp0s20f3: authenticate with 68:51:34:4b:fc:d2 (local address=98:af:65:a6:28:27)
+[26234.379424] wlp0s20f3: send auth to 68:51:34:4b:fc:d2 (try 1/3)
+[26234.521639] wlp0s20f3: send auth to 68:51:34:4b:fc:d2 (try 2/3)
+[26234.626700] wlp0s20f3: send auth to 68:51:34:4b:fc:d2 (try 3/3)
+[26234.731611] wlp0s20f3: authentication with 68:51:34:4b:fc:d2 timed out
+[26239.792357] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26239.792462] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26239.792467] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26239.792473] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26246.101429] wlp0s20f3: authenticate with 68:51:34:4c:4d:42 (local address=98:af:65:a6:28:27)
+[26246.102449] wlp0s20f3: send auth to 68:51:34:4c:4d:42 (try 1/3)
+[26246.143216] wlp0s20f3: authenticated
+[26247.231923] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26247.232032] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26247.232038] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26247.232044] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26247.876145] wlp0s20f3: authenticate with 68:51:34:4c:4d:42 (local address=98:af:65:a6:28:27)
+[26247.877189] wlp0s20f3: send auth to 68:51:34:4c:4d:42 (try 1/3)
+[26247.916946] wlp0s20f3: authenticated
+[26247.919630] wlp0s20f3: associate with 68:51:34:4c:4d:42 (try 1/3)
+[26247.923009] wlp0s20f3: RX AssocResp from 68:51:34:4c:4d:42 (capab=0x401 status=0 aid=4)
+[26247.925647] wlp0s20f3: associated
+[26248.341648] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26248.341671] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26248.341677] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26248.341684] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26279.267709] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26279.267813] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26279.267818] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26279.267823] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26368.664047] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26368.664055] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26368.664056] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26368.664058] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26373.960806] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26373.960816] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26373.960818] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26373.960819] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26375.528955] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26375.528968] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26375.528970] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26375.528973] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26404.335996] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26404.336097] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26404.336103] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26404.336110] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26544.175120] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26544.175131] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26544.175134] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26544.175137] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26565.840865] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26565.840875] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26565.840877] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26565.840879] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26567.962865] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26567.962876] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26567.962879] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26567.962882] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26691.753769] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26691.753778] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26691.753780] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26691.753781] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[26729.634209] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[26729.634239] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[26729.634248] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[26729.634256] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27027.575181] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27027.575190] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27027.575191] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27027.575193] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27029.025154] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27029.025249] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27029.025251] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27029.025253] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27029.853988] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27029.854014] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27029.854022] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27029.854031] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27036.939751] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27036.939761] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27036.939763] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27036.939765] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27048.441667] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27048.441677] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27048.441678] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27048.441681] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27050.837242] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27050.837252] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27050.837254] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27050.837257] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27066.102701] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27066.102713] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27066.102716] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27066.102718] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27096.426891] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27096.426915] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27096.426918] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27096.426921] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27123.692701] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27123.692711] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27123.692713] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27123.692715] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27135.295063] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27135.295074] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27135.295077] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27135.295080] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27144.195170] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27144.195182] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27144.195184] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27144.195188] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27153.397060] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27153.397071] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27153.397073] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27153.397076] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27387.612358] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27387.612370] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27387.612373] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27387.612376] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27401.235845] geiger[22004]: segfault at 968 ip 00007fc42fb9095d sp 00007fffd9898190 error 4 in libX11.so.6.4.0[3695d,7fc42fb76000+90000] likely on CPU 2 (core 2, socket 0)
+[27401.235857] Code: 88 00 00 00 45 85 e4 75 cd 85 f6 75 dc 44 89 e0 5b 5d 41 5c c3 0f 1f 84 00 00 00 00 00 f3 0f 1e fa 55 53 48 89 fb 48 83 ec 08 <48> 8b 87 68 09 00 00 48 85 c0 74 27 ff 10 8b ab 88 00 00 00 85 ed
+[27434.960259] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27434.960350] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27434.960353] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27434.960356] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27436.565392] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27436.565403] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27436.565406] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27436.565409] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27471.993325] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27471.993337] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27471.993339] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27471.993341] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27538.981986] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27538.981998] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27538.982001] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27538.982004] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27601.976518] geiger[22103]: segfault at 7f57230c6008 ip 00007f5723749262 sp 00007fff2f1cd4e0 error 4 in libc.so.6[a3262,7f57236ce000+165000] likely on CPU 0 (core 0, socket 0)
+[27601.976546] Code: 0f 1f 84 00 00 00 00 00 48 85 ff 0f 84 7f 01 00 00 41 57 41 56 41 55 41 54 55 48 8d 6f f0 53 48 83 ec 28 4c 8b 25 76 3b 14 00 <48> 8b 47 f8 64 45 8b 2c 24 a8 02 0f 85 ed 00 00 00 4c 8b 35 f6 3a
+[27732.722361] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27732.722374] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27732.722376] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27732.722380] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27800.956229] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27800.956240] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27800.956242] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27800.956245] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[27809.308184] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[27809.308195] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[27809.308198] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[27809.308201] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[28013.631336] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[28013.631347] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[28013.631350] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[28013.631353] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[28105.204458] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[28105.204547] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[28105.204548] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[28105.204550] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[28253.590791] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[28253.590806] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[28253.590811] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[28253.590815] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[28922.096164] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[28922.096183] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[28922.096188] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[28922.096194] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[28951.616334] geiger[23222]: segfault at 0 ip 0000000000000000 sp 00007f651d5d3ed8 error 14 likely on CPU 2 (core 2, socket 0)
+[28951.616351] Code: Unable to access opcode bytes at 0xffffffffffffffd6.
+[28979.927831] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[28979.928280] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[28979.928285] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[28979.928291] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[29013.555411] geiger[23244]: segfault at 0 ip 0000000000000000 sp 00007f611acfced8 error 14 likely on CPU 7 (core 3, socket 0)
+[29013.555446] Code: Unable to access opcode bytes at 0xffffffffffffffd6.
+[29018.740538] geiger[23258]: segfault at 0 ip 0000000000000000 sp 00007f5145286ed8 error 14 likely on CPU 0 (core 0, socket 0)
+[29018.740546] Code: Unable to access opcode bytes at 0xffffffffffffffd6.
+[29114.096371] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[29114.096381] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[29114.096383] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[29114.096386] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[29157.873347] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[29157.873447] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[29157.873452] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[29157.873458] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[29172.499393] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[29172.499582] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[29172.499594] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[29172.499603] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[29195.841006] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[29195.841014] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[29195.841015] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[29195.841017] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[29278.245584] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[29278.245598] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[29278.245602] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[29278.245607] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[29335.279821] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[29335.279831] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[29335.279833] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[29335.279835] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[29929.521881] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[29929.521901] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[29929.521907] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[29929.521914] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[29958.772337] ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.RP09.PEGP.NVDN], AE_NOT_FOUND (20240827/psargs-332)
+[29958.772354] ACPI Error: Aborting method \_SB.PCI0.LPCB.EC._Q26 due to previous error (AE_NOT_FOUND) (20240827/psparse-529)
+[30014.646339] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30014.646362] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30014.646368] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30014.646377] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30166.722145] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30166.722165] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30166.722172] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30166.722181] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30166.837106] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30166.837125] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30166.837130] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30166.837136] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30171.890640] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30171.890746] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30171.890752] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30171.890758] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30189.261152] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30189.261161] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30189.261163] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30189.261165] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30273.087808] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30273.087817] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30273.087819] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30273.087821] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30460.309046] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30460.309622] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30460.309628] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30460.309636] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30478.423703] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30478.423711] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30478.423712] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30478.423714] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30613.577644] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30613.577656] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30613.577658] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30613.577661] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30676.772585] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30676.772596] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30676.772599] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30676.772602] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30698.210554] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30698.210561] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30698.210563] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30698.210565] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30699.044492] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30699.044503] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30699.044505] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30699.044507] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30700.027284] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30700.027294] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30700.027296] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30700.027298] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30706.494921] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30706.494932] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30706.494934] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30706.494936] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30762.265095] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30762.265104] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30762.265105] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30762.265107] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30787.931459] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30787.931470] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30787.931472] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30787.931473] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30793.901029] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30793.901042] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30793.901046] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30793.901050] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30814.984010] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30814.984021] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30814.984023] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30814.984024] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30830.892454] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30830.892496] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30830.892503] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30830.892509] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30839.123955] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30839.123976] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30839.123982] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30839.123989] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30843.965492] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30843.965512] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30843.965517] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30843.965522] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30882.303454] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30882.303470] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30882.303475] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30882.303480] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[30887.382662] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[30887.382682] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[30887.382688] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[30887.382695] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[31062.632418] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[31062.632884] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[31062.632888] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[31062.632894] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[31073.008835] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[31073.009444] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[31073.009447] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[31073.009452] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[31080.620858] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[31080.620869] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[31080.620871] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[31080.620873] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[31217.413746] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[31217.413853] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[31217.413859] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[31217.413865] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[31240.880994] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[31240.881091] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[31240.881094] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[31240.881096] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[31465.624102] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[31465.624116] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[31465.624119] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[31465.624122] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[31780.546868] geiger[24523]: segfault at 0 ip 00007f0e19036119 sp 00007fff2dad3918 error 4 in libc.so.6[167119,7f0e18ef7000+165000] likely on CPU 1 (core 1, socket 0)
+[31780.546879] Code: 77 c3 66 2e 0f 1f 84 00 00 00 00 00 0f 1f 44 00 00 89 f8 48 89 fa c5 f9 ef c0 25 ff 0f 00 00 3d e0 0f 00 00 0f 87 37 01 00 00 <c5> fd 74 0f c5 fd d7 c1 85 c0 74 5b f3 0f bc c0 c5 f8 77 c3 0f 1f
+[31784.001331] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[31784.001346] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[31784.001350] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[31784.001355] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[31784.666496] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[31784.666508] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[31784.666511] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[31784.666515] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[31803.157077] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[31803.157107] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[31803.157112] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[31803.157116] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[31856.973973] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[31856.973981] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[31856.973983] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[31856.973984] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[32074.198880] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[32074.198890] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[32074.198893] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[32074.198896] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[32243.804717] geiger[24606]: segfault at 0 ip 00007f136d2e5119 sp 00007ffc090949b8 error 4 in libc.so.6[167119,7f136d1a6000+165000] likely on CPU 5 (core 1, socket 0)
+[32243.804729] Code: 77 c3 66 2e 0f 1f 84 00 00 00 00 00 0f 1f 44 00 00 89 f8 48 89 fa c5 f9 ef c0 25 ff 0f 00 00 3d e0 0f 00 00 0f 87 37 01 00 00 <c5> fd 74 0f c5 fd d7 c1 85 c0 74 5b f3 0f bc c0 c5 f8 77 c3 0f 1f
+[32289.994381] geiger[24648]: segfault at 0 ip 00007f39771df119 sp 00007ffe78c302c8 error 4 in libc.so.6[167119,7f39770a0000+165000] likely on CPU 5 (core 1, socket 0)
+[32289.994393] Code: 77 c3 66 2e 0f 1f 84 00 00 00 00 00 0f 1f 44 00 00 89 f8 48 89 fa c5 f9 ef c0 25 ff 0f 00 00 3d e0 0f 00 00 0f 87 37 01 00 00 <c5> fd 74 0f c5 fd d7 c1 85 c0 74 5b f3 0f bc c0 c5 f8 77 c3 0f 1f
+[32328.949897] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[32328.949908] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[32328.949910] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[32328.949913] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[32359.409154] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[32359.409167] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[32359.409170] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[32359.409174] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[32432.010679] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[32432.010691] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[32432.010693] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[32432.010696] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[32589.080894] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[32589.080907] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[32589.080910] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[32589.080913] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[32657.203817] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[32657.203829] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[32657.203832] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[32657.203835] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[32936.737632] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[32936.737658] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[32936.737665] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[32936.737675] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[32937.196909] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[32937.196920] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[32937.196923] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[32937.196926] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[32973.935171] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[32973.935761] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[32973.935764] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[32973.935768] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[32979.149898] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[32979.150379] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[32979.150382] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[32979.150387] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33027.792632] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33027.792643] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33027.792645] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33027.792648] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33031.258026] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33031.258037] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33031.258039] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33031.258043] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33072.342373] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33072.342392] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33072.342398] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33072.342405] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33268.182468] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33268.182477] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33268.182479] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33268.182481] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33335.357901] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33335.357912] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33335.357914] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33335.357916] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33400.450281] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33400.450389] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33400.450395] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33400.450402] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33413.820473] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33413.820486] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33413.820488] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33413.820491] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33462.188698] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33462.188721] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33462.188729] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33462.188738] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33463.258275] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33463.258286] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33463.258289] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33463.258292] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33504.609241] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33504.609251] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33504.609252] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33504.609254] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33555.533306] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33555.533317] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33555.533320] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33555.533324] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33629.169479] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33629.170017] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33629.170023] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33629.170028] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33642.684191] ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.RP09.PEGP.NVDN], AE_NOT_FOUND (20240827/psargs-332)
+[33642.684208] ACPI Error: Aborting method \_SB.PCI0.LPCB.EC._Q27 due to previous error (AE_NOT_FOUND) (20240827/psparse-529)
+[33686.111366] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33686.111839] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33686.111844] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33686.111849] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33694.065161] wlp0s20f3: disconnect from AP 68:51:34:4c:4d:42 for new auth to 68:51:34:4b:d7:52
+[33694.196471] wlp0s20f3: authenticate with 68:51:34:4b:d7:52 (local address=98:af:65:a6:28:27)
+[33694.197561] wlp0s20f3: send auth to 68:51:34:4b:d7:52 (try 1/3)
+[33694.238670] wlp0s20f3: authenticated
+[33694.239474] wlp0s20f3: associate with 68:51:34:4b:d7:52 (try 1/3)
+[33694.243305] wlp0s20f3: RX ReassocResp from 68:51:34:4b:d7:52 (capab=0x401 status=0 aid=2)
+[33694.246474] wlp0s20f3: associated
+[33709.299708] wlp0s20f3: disconnect from AP 68:51:34:4b:d7:52 for new auth to 68:51:34:4c:4d:42
+[33709.481972] wlp0s20f3: authenticate with 68:51:34:4c:4d:42 (local address=98:af:65:a6:28:27)
+[33709.483778] wlp0s20f3: send auth to 68:51:34:4c:4d:42 (try 1/3)
+[33709.524798] wlp0s20f3: authenticated
+[33709.527592] wlp0s20f3: associate with 68:51:34:4c:4d:42 (try 1/3)
+[33709.532203] wlp0s20f3: RX ReassocResp from 68:51:34:4c:4d:42 (capab=0x401 status=0 aid=2)
+[33709.535758] wlp0s20f3: associated
+[33709.779794] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33709.779812] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33709.779817] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33709.779823] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33721.318282] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33721.318386] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33721.318392] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33721.318398] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33724.913392] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33724.913511] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33724.913516] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33724.913521] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33746.162936] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33746.163417] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33746.163422] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33746.163428] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33751.537592] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33751.538062] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33751.538067] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33751.538072] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33764.228455] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33764.228911] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33764.228916] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33764.228922] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33790.556560] wlp0s20f3: disconnect from AP 68:51:34:4c:4d:42 for new auth to 68:51:34:4b:d7:52
+[33790.726448] wlp0s20f3: authenticate with 68:51:34:4b:d7:52 (local address=98:af:65:a6:28:27)
+[33790.727915] wlp0s20f3: send auth to 68:51:34:4b:d7:52 (try 1/3)
+[33790.768611] wlp0s20f3: authenticated
+[33790.771560] wlp0s20f3: associate with 68:51:34:4b:d7:52 (try 1/3)
+[33790.775128] wlp0s20f3: RX ReassocResp from 68:51:34:4b:d7:52 (capab=0x401 status=0 aid=2)
+[33790.778260] wlp0s20f3: associated
+[33806.321627] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33806.322096] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33806.322100] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33806.322106] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33837.828293] wlp0s20f3: disconnect from AP 68:51:34:4b:d7:52 for new auth to 68:51:34:4c:4d:42
+[33838.011609] wlp0s20f3: authenticate with 68:51:34:4c:4d:42 (local address=98:af:65:a6:28:27)
+[33838.013768] wlp0s20f3: send auth to 68:51:34:4c:4d:42 (try 1/3)
+[33838.055190] wlp0s20f3: authenticated
+[33838.059710] wlp0s20f3: associate with 68:51:34:4c:4d:42 (try 1/3)
+[33838.063144] wlp0s20f3: RX ReassocResp from 68:51:34:4c:4d:42 (capab=0x401 status=0 aid=2)
+[33838.066215] wlp0s20f3: associated
+[33843.860759] wlp0s20f3: disconnect from AP 68:51:34:4c:4d:42 for new auth to 68:51:34:4c:d3:82
+[33843.996939] wlp0s20f3: authenticate with 68:51:34:4c:d3:82 (local address=98:af:65:a6:28:27)
+[33843.998155] wlp0s20f3: send auth to 68:51:34:4c:d3:82 (try 1/3)
+[33844.039547] wlp0s20f3: authenticated
+[33844.043701] wlp0s20f3: associate with 68:51:34:4c:d3:82 (try 1/3)
+[33844.047096] wlp0s20f3: RX ReassocResp from 68:51:34:4c:d3:82 (capab=0x401 status=0 aid=2)
+[33844.050099] wlp0s20f3: associated
+[33852.719426] wlp0s20f3: disconnect from AP 68:51:34:4c:d3:82 for new auth to 68:51:34:4b:d7:52
+[33852.917186] wlp0s20f3: authenticate with 68:51:34:4b:d7:52 (local address=98:af:65:a6:28:27)
+[33852.918307] wlp0s20f3: send auth to 68:51:34:4b:d7:52 (try 1/3)
+[33852.958789] wlp0s20f3: authenticated
+[33852.963438] wlp0s20f3: associate with 68:51:34:4b:d7:52 (try 1/3)
+[33852.966864] wlp0s20f3: RX ReassocResp from 68:51:34:4b:d7:52 (capab=0x401 status=0 aid=2)
+[33852.969954] wlp0s20f3: associated
+[33886.250111] wlp0s20f3: disconnect from AP 68:51:34:4b:d7:52 for new auth to 68:51:34:4c:4d:42
+[33886.419558] wlp0s20f3: authenticate with 68:51:34:4c:4d:42 (local address=98:af:65:a6:28:27)
+[33886.420735] wlp0s20f3: send auth to 68:51:34:4c:4d:42 (try 1/3)
+[33886.461188] wlp0s20f3: authenticated
+[33886.463517] wlp0s20f3: associate with 68:51:34:4c:4d:42 (try 1/3)
+[33886.467047] wlp0s20f3: RX ReassocResp from 68:51:34:4c:4d:42 (capab=0x401 status=0 aid=2)
+[33886.470749] wlp0s20f3: associated
+[33896.943929] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[33896.943945] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[33896.943950] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[33896.943956] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[33917.993507] wlp0s20f3: disconnect from AP 68:51:34:4c:4d:42 for new auth to 68:51:34:4c:eb:82
+[33918.150720] wlp0s20f3: authenticate with 68:51:34:4c:eb:82 (local address=98:af:65:a6:28:27)
+[33918.151870] wlp0s20f3: send auth to 68:51:34:4c:eb:82 (try 1/3)
+[33918.294815] wlp0s20f3: send auth to 68:51:34:4c:eb:82 (try 2/3)
+[33918.400847] wlp0s20f3: send auth to 68:51:34:4c:eb:82 (try 3/3)
+[33918.502878] wlp0s20f3: authentication with 68:51:34:4c:eb:82 timed out
+[33919.210223] wlp0s20f3: authenticate with 68:51:34:4b:d7:52 (local address=98:af:65:a6:28:27)
+[33919.211266] wlp0s20f3: send auth to 68:51:34:4b:d7:52 (try 1/3)
+[33919.293351] wlp0s20f3: authenticated
+[33919.295565] wlp0s20f3: associate with 68:51:34:4b:d7:52 (try 1/3)
+[33919.340413] wlp0s20f3: RX AssocResp from 68:51:34:4b:d7:52 (capab=0x401 status=0 aid=2)
+[33919.343786] wlp0s20f3: associated
+[33951.076507] wlp0s20f3: disconnect from AP 68:51:34:4b:d7:52 for new auth to 68:51:34:4c:4d:42
+[33951.247343] wlp0s20f3: authenticate with 68:51:34:4c:4d:42 (local address=98:af:65:a6:28:27)
+[33951.248401] wlp0s20f3: send auth to 68:51:34:4c:4d:42 (try 1/3)
+[33951.288553] wlp0s20f3: authenticated
+[33951.291509] wlp0s20f3: associate with 68:51:34:4c:4d:42 (try 1/3)
+[33951.295269] wlp0s20f3: RX ReassocResp from 68:51:34:4c:4d:42 (capab=0x401 status=0 aid=2)
+[33951.298442] wlp0s20f3: associated
+[34252.016775] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[34252.016783] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[34252.016785] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[34252.016788] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[34392.668506] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[34392.668517] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[34392.668520] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[34392.668523] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[34461.209809] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[34461.209822] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[34461.209826] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[34461.209830] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[34632.916008] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[34632.916142] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[34632.916154] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[34632.916166] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35236.457060] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35236.457072] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35236.457074] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35236.457078] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35365.104269] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35365.104280] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35365.104282] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35365.104286] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35435.248534] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35435.248643] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35435.248650] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35435.248658] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35560.638286] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35560.638294] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35560.638296] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35560.638298] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35570.447433] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35570.447443] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35570.447446] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35570.447448] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35680.063092] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35680.063584] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35680.063590] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35680.063596] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35683.153369] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35683.153389] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35683.153398] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35683.153405] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35688.544345] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35688.544359] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35688.544363] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35688.544368] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35955.593871] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35955.593879] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35955.593881] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35955.593883] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35979.807330] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35979.807342] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35979.807345] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35979.807348] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35993.243078] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35993.243093] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35993.243096] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35993.243101] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[35994.062326] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[35994.062339] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[35994.062342] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[35994.062346] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36283.478500] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36283.478514] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36283.478518] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36283.478521] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36284.044024] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36284.044035] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36284.044037] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36284.044039] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36394.097793] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36394.097807] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36394.097810] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36394.097813] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36415.509539] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36415.509549] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36415.509550] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36415.509552] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36601.342808] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36601.342921] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36601.342924] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36601.342928] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36612.047757] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36612.048352] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36612.048358] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36612.048365] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36622.415410] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36622.415508] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36622.415511] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36622.415514] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36701.488565] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36701.488578] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36701.488580] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36701.488584] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36718.589036] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36718.589044] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36718.589046] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36718.589048] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36825.391016] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36825.391122] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36825.391128] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36825.391134] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36842.380078] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36842.380556] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36842.380562] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36842.380570] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[36906.435043] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[36906.435617] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[36906.435619] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[36906.435621] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[37033.163450] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[37033.163549] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[37033.163551] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[37033.163554] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[37102.545167] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[37102.545181] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[37102.545185] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[37102.545190] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[37117.708386] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[37117.708504] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[37117.708512] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[37117.708519] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[37121.079141] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[37121.079154] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[37121.079158] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[37121.079162] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[37147.635506] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[37147.635519] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[37147.635523] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[37147.635527] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[37202.983244] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[37202.983776] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[37202.983780] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[37202.983783] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)
+[37238.505172] pcieport 0000:00:1d.4: AER: Correctable error message received from 0000:3d:00.0
+[37238.505183] nvme 0000:3d:00.0: PCIe Bus Error: severity=Correctable, type=Physical Layer, (Receiver ID)
+[37238.505185] nvme 0000:3d:00.0:   device [15b7:5006] error status/mask=00000001/0000e000
+[37238.505188] nvme 0000:3d:00.0:    [ 0] RxErr                  (First)

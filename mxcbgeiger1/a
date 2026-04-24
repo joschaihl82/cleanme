@@ -1,0 +1,122 @@
+geiger.c:137:5: error: unknown type name ‘xcb_shm_segment_info_t’
+  137 |     xcb_shm_segment_info_t shminfo;
+      |     ^~~~~~~~~~~~~~~~~~~~~~
+geiger.c: In function ‘xcb_init’:
+geiger.c:613:19: error: request for member ‘shmid’ in something not a structure or union
+  613 |     xstate.shminfo.shmid = -1;
+      |                   ^
+geiger.c:630:27: error: request for member ‘shmseg’ in something not a structure or union
+  630 |             xstate.shminfo.shmseg = xcb_generate_id(xstate.conn);
+      |                           ^
+geiger.c:631:27: error: request for member ‘shmid’ in something not a structure or union
+  631 |             xstate.shminfo.shmid = shmget(IPC_PRIVATE, size, IPC_CREAT | 0777);
+      |                           ^
+geiger.c:632:31: error: request for member ‘shmid’ in something not a structure or union
+  632 |             if (xstate.shminfo.shmid >= 0) {
+      |                               ^
+geiger.c:633:68: error: request for member ‘shmid’ in something not a structure or union
+  633 |                 xstate.shm_buffer = (uint32_t*)shmat(xstate.shminfo.shmid, 0, 0);
+      |                                                                    ^
+geiger.c:635:63: error: request for member ‘shmseg’ in something not a structure or union
+  635 |                     xcb_shm_attach(xstate.conn, xstate.shminfo.shmseg, xstate.shminfo.shmid, false);
+      |                                                               ^
+geiger.c:635:86: error: request for member ‘shmid’ in something not a structure or union
+  635 |                     xcb_shm_attach(xstate.conn, xstate.shminfo.shmseg, xstate.shminfo.shmid, false);
+      |                                                                                      ^
+geiger.c:636:42: error: request for member ‘shmid’ in something not a structure or union
+  636 |                     shmctl(xstate.shminfo.shmid, IPC_RMID, 0); // Markiert SHM-Segment zum Löschen nach Detach
+      |                                          ^
+geiger.c:638:35: error: request for member ‘shmid’ in something not a structure or union
+  638 |                     xstate.shminfo.shmid = -1; // shmat failed
+      |                                   ^
+geiger.c: In function ‘xcb_recreate_buffers’:
+geiger.c:661:23: error: request for member ‘shmid’ in something not a structure or union
+  661 |     if (xstate.shminfo.shmid >= 0) {
+      |                       ^
+geiger.c:662:51: error: request for member ‘shmseg’ in something not a structure or union
+  662 |         xcb_shm_detach(xstate.conn, xstate.shminfo.shmseg);
+      |                                                   ^
+geiger.c:664:23: error: request for member ‘shmid’ in something not a structure or union
+  664 |         xstate.shminfo.shmid = -1;
+      |                       ^
+geiger.c:669:23: error: request for member ‘shmseg’ in something not a structure or union
+  669 |         xstate.shminfo.shmseg = xcb_generate_id(xstate.conn);
+      |                       ^
+geiger.c:670:23: error: request for member ‘shmid’ in something not a structure or union
+  670 |         xstate.shminfo.shmid = shmget(IPC_PRIVATE, size, IPC_CREAT | 0777);
+      |                       ^
+geiger.c:671:27: error: request for member ‘shmid’ in something not a structure or union
+  671 |         if (xstate.shminfo.shmid >= 0) {
+      |                           ^
+geiger.c:672:64: error: request for member ‘shmid’ in something not a structure or union
+  672 |             xstate.shm_buffer = (uint32_t*)shmat(xstate.shminfo.shmid, 0, 0);
+      |                                                                ^
+geiger.c:674:59: error: request for member ‘shmseg’ in something not a structure or union
+  674 |                 xcb_shm_attach(xstate.conn, xstate.shminfo.shmseg, xstate.shminfo.shmid, false);
+      |                                                           ^
+geiger.c:674:82: error: request for member ‘shmid’ in something not a structure or union
+  674 |                 xcb_shm_attach(xstate.conn, xstate.shminfo.shmseg, xstate.shminfo.shmid, false);
+      |                                                                                  ^
+geiger.c:675:38: error: request for member ‘shmid’ in something not a structure or union
+  675 |                 shmctl(xstate.shminfo.shmid, IPC_RMID, 0);
+      |                                      ^
+geiger.c:677:31: error: request for member ‘shmid’ in something not a structure or union
+  677 |                 xstate.shminfo.shmid = -1;
+      |                               ^
+geiger.c: In function ‘xcb_close’:
+geiger.c:684:23: error: request for member ‘shmid’ in something not a structure or union
+  684 |     if (xstate.shminfo.shmid >= 0) {
+      |                       ^
+geiger.c:685:51: error: request for member ‘shmseg’ in something not a structure or union
+  685 |         xcb_shm_detach(xstate.conn, xstate.shminfo.shmseg);
+      |                                                   ^
+geiger.c:687:23: error: request for member ‘shmid’ in something not a structure or union
+  687 |         xstate.shminfo.shmid = -1;
+      |                       ^
+geiger.c: In function ‘v4l2_thread’:
+geiger.c:837:39: warning: variable ‘chosen_fourcc’ set but not used [-Wunused-but-set-variable]
+  837 |             bool ok = false; uint32_t chosen_fourcc = 0; unsigned int chosen_fps = 30;
+      |                                       ^~~~~~~~~~~~~
+geiger.c:909:71: error: ‘fmt’ undeclared (first use in this function); did you mean ‘fma’?
+  909 |             if (cpy) queue_push_frame(cpy, copy_len, fourcc_to_pixfmt(fmt.fmt.pix.pixelformat), ts_ms);
+      |                                                                       ^~~
+      |                                                                       fma
+geiger.c:909:71: note: each undeclared identifier is reported only once for each function it appears in
+geiger.c:894:16: warning: unused variable ‘t0’ [-Wunused-variable]
+  894 |         double t0 = now_seconds();
+      |                ^~
+geiger.c: In function ‘xcb_redraw’:
+geiger.c:1100:82: error: request for member ‘shmid’ in something not a structure or union
+ 1100 |     if (video_rgb24 && video_stride_rgb24 == vid_w * 3 && tmp32 && xstate.shminfo.shmid >= 0) { // check SHM availability
+      |                                                                                  ^
+geiger.c:1132:25: warning: unused variable ‘max_val’ [-Wunused-variable]
+ 1132 |             const float max_val = 1.00f;
+      |                         ^~~~~~~
+geiger.c:1131:25: warning: unused variable ‘min_val’ [-Wunused-variable]
+ 1131 |             const float min_val = 0.85f;
+      |                         ^~~~~~~
+geiger.c:1130:25: warning: unused variable ‘base_sat’ [-Wunused-variable]
+ 1130 |             const float base_sat = 0.95f;
+      |                         ^~~~~~~~
+geiger.c:1191:27: error: request for member ‘shmseg’ in something not a structure or union
+ 1191 |             xstate.shminfo.shmseg,                // 12: shmseg
+      |                           ^
+geiger.c:1183:9: error: too few arguments to function ‘xcb_shm_put_image’
+ 1183 |         xcb_shm_put_image(
+      |         ^~~~~~~~~~~~~~~~~
+In file included from geiger.c:41:
+/usr/include/xcb/shm.h:504:1: note: declared here
+  504 | xcb_shm_put_image (xcb_connection_t *c,
+      | ^~~~~~~~~~~~~~~~~
+geiger.c:1240:12: error: redefinition of ‘current_ld50_ratio’
+ 1240 |     double current_ld50_ratio = (gstate.ld50_threshold > 0.0) ? (gstate.accumulated_dosage / gstate.ld50_threshold) : 0.0;
+      |            ^~~~~~~~~~~~~~~~~~
+geiger.c:1063:12: note: previous definition of ‘current_ld50_ratio’ with type ‘double’
+ 1063 |     double current_ld50_ratio = (gstate.ld50_threshold > 0.0) ? (gstate.accumulated_dosage / gstate.ld50_threshold) : 0.0;
+      |            ^~~~~~~~~~~~~~~~~~
+geiger.c: In function ‘xcb_handle_events’:
+geiger.c:1329:59: error: ‘XCB_KEY_CODE_ESCAPE’ undeclared (first use in this function); did you mean ‘XCB_KEY_RELEASE’?
+ 1329 |                 if (keysym == 0x71 /* 'q' */ || keysym == XCB_KEY_CODE_ESCAPE /* Escape */) {
+      |                                                           ^~~~~~~~~~~~~~~~~~~
+      |                                                           XCB_KEY_RELEASE
+make: *** [Makefile:28: geiger] Error 1

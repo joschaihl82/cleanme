@@ -1,0 +1,29 @@
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:54,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtCore/qabstractanimation.h:43,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtCore/QtCore:6,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtOpenGL/QtOpenGLDepends:3,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtOpenGL/QtOpenGL:3,
+                 from earth.cpp:21:
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qmetatype.h:2060:12: error: redefinition of ‘struct QMetaTypeId<QNetworkReply::NetworkError>’
+ 2060 |     struct QMetaTypeId< TYPE >                                          \
+      |            ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qmetatype.h:2056:34: note: in expansion of macro ‘Q_DECLARE_METATYPE_IMPL’
+ 2056 | #define Q_DECLARE_METATYPE(TYPE) Q_DECLARE_METATYPE_IMPL(TYPE)
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~
+earth.cpp:357:1: note: in expansion of macro ‘Q_DECLARE_METATYPE’
+  357 | Q_DECLARE_METATYPE(QNetworkReply::NetworkError) // Stellt sicher, dass QNetworkReply::NetworkError in QVariants verwendet werden kann
+      | ^~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qmetatype.h:2060:12: note: previous definition of ‘struct QMetaTypeId<QNetworkReply::NetworkError>’
+ 2060 |     struct QMetaTypeId< TYPE >                                          \
+      |            ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qmetatype.h:2056:34: note: in expansion of macro ‘Q_DECLARE_METATYPE_IMPL’
+ 2056 | #define Q_DECLARE_METATYPE(TYPE) Q_DECLARE_METATYPE_IMPL(TYPE)
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtNetwork/qnetworkreply.h:201:1: note: in expansion of macro ‘Q_DECLARE_METATYPE’
+  201 | Q_DECLARE_METATYPE(QNetworkReply::NetworkError)
+      | ^~~~~~~~~~~~~~~~~~
+earth.cpp: In member function ‘void Earth::createSphereGeometry(int)’:
+earth.cpp:716:38: warning: unused parameter ‘numberOfSlices’ [-Wunused-parameter]
+  716 | void Earth::createSphereGeometry(int numberOfSlices) {
+      |                                  ~~~~^~~~~~~~~~~~~~
+make: *** [Makefile:426: earth.o] Fehler 1

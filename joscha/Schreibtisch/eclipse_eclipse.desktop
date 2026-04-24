@@ -1,0 +1,12 @@
+[Desktop Entry]
+X-SnapInstanceName=eclipse
+Version=1.0
+Type=Application
+Name=Eclipse
+Icon=/snap/eclipse/current/usr/lib/eclipse/icon.xpm
+X-SnapAppName=eclipse
+Exec=/snap/bin/eclipse %f
+Comment=Eclipse IDE
+Categories=Development;IDE;
+Terminal=false
+StartupWMClass=eclipse

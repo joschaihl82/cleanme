@@ -1,0 +1,48 @@
+/usr/bin/ld: main.o: in function `CodeEditor* qobject_cast<CodeEditor*>(QObject*)':
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: main.o: in function `CompletionPopup::CompletionPopup(QWidget*)::{lambda(QListWidgetItem*)#2}::operator()(QListWidgetItem*) const':
+/home/josh/jide1/main.cpp:246: undefined reference to `CompletionPopup::chosen(QString const&)'
+/usr/bin/ld: main.o: in function `CompletionPopup::CompletionPopup(QWidget*)::{lambda(QListWidgetItem*)#1}::operator()(QListWidgetItem*) const':
+/home/josh/jide1/main.cpp:245: undefined reference to `CompletionPopup::chosen(QString const&)'
+/usr/bin/ld: main.o: in function `CodeEditor* qobject_cast<CodeEditor*>(QObject*)':
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: main.o: in function `CompletionPopup::CompletionPopup(QWidget*)':
+/home/josh/jide1/main.cpp:234: undefined reference to `vtable for CompletionPopup'
+/usr/bin/ld: main.o: in function `CodeEditor* qobject_cast<CodeEditor*>(QObject*)':
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: main.o:/usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: more undefined references to `CodeEditor::staticMetaObject' follow
+/usr/bin/ld: main.o: in function `CodeEditor::onCursorMoved()':
+/home/josh/jide1/main.cpp:431: undefined reference to `CodeEditor::cursorLineColumnChanged(int, int)'
+/usr/bin/ld: main.o: in function `CodeEditor::onEdited()':
+/home/josh/jide1/main.cpp:421: undefined reference to `CodeEditor::modificationStateChanged(bool)'
+/usr/bin/ld: main.o: in function `CppHighlighter::CppHighlighter(QTextDocument*)':
+/home/josh/jide1/main.cpp:111: undefined reference to `vtable for CppHighlighter'
+/usr/bin/ld: main.o: in function `CodeEditor::CodeEditor(QWidget*)':
+/home/josh/jide1/main.cpp:309: undefined reference to `vtable for CodeEditor'
+/usr/bin/ld: /home/josh/jide1/main.cpp:363: undefined reference to `CompletionPopup::chosen(QString const&)'
+/usr/bin/ld: main.o: in function `QMetaObject::Connection QObject::connect<void (CompletionPopup::*)(QString const&), void (CodeEditor::*)(QString const&)>(QtPrivate::FunctionPointer<void (CompletionPopup::*)(QString const&)>::Object const*, void (CompletionPopup::*)(QString const&), QtPrivate::FunctionPointer<void (CodeEditor::*)(QString const&)>::Object const*, void (CodeEditor::*)(QString const&), Qt::ConnectionType)':
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:268: undefined reference to `CompletionPopup::staticMetaObject'
+/usr/bin/ld: main.o: in function `IdeMainWindow::hookEditor(CodeEditor*)':
+/home/josh/jide1/main.cpp:1025: undefined reference to `CodeEditor::modificationStateChanged(bool)'
+/usr/bin/ld: main.o: in function `std::enable_if<QtPrivate::FunctionPointer<IdeMainWindow::hookEditor(CodeEditor*)::{lambda(bool)#1}>::ArgumentCount==(-1), QMetaObject::Connection>::type QObject::connect<void (CodeEditor::*)(bool), IdeMainWindow::hookEditor(CodeEditor*)::{lambda(bool)#1}>(QtPrivate::FunctionPointer<void (CodeEditor::*)(bool)>::Object const*, void (CodeEditor::*)(bool), QObject const*, IdeMainWindow::hookEditor(CodeEditor*)::{lambda(bool)#1}, Qt::ConnectionType)':
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:347: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: main.o: in function `IdeMainWindow::hookEditor(CodeEditor*)':
+/home/josh/jide1/main.cpp:1033: undefined reference to `CodeEditor::cursorLineColumnChanged(int, int)'
+/usr/bin/ld: /home/josh/jide1/main.cpp:1025: undefined reference to `CodeEditor::modificationStateChanged(bool)'
+/usr/bin/ld: main.o: in function `std::enable_if<QtPrivate::FunctionPointer<IdeMainWindow::hookEditor(CodeEditor*)::{lambda(bool)#1}>::ArgumentCount==(-1), QMetaObject::Connection>::type QObject::connect<void (CodeEditor::*)(bool), IdeMainWindow::hookEditor(CodeEditor*)::{lambda(bool)#1}>(QtPrivate::FunctionPointer<void (CodeEditor::*)(bool)>::Object const*, void (CodeEditor::*)(bool), QObject const*, IdeMainWindow::hookEditor(CodeEditor*)::{lambda(bool)#1}, Qt::ConnectionType)':
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:347: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: main.o: in function `IdeMainWindow::hookEditor(CodeEditor*)':
+/home/josh/jide1/main.cpp:1033: undefined reference to `CodeEditor::cursorLineColumnChanged(int, int)'
+/usr/bin/ld: main.o: in function `CodeEditor* qobject_cast<CodeEditor*>(QObject*)':
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: undefined reference to `CodeEditor::staticMetaObject'
+/usr/bin/ld: main.o:/usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:524: more undefined references to `CodeEditor::staticMetaObject' follow
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:167: jide] Fehler 1

@@ -1,0 +1,21 @@
+libmarblewidget-qt6-28 - Marble globe widget library
+libqt5location5-plugin-mapboxgl - Qt Location module - Mapbox GL plugin
+libqt5location5-plugins - Qt Location module - geolocation plugins
+marble-qt - globe and map widget (no KDE dependencies)
+marble-qt-data - Qt-only data files for Marble
+r-cran-qtl - GNU R-Paket für Linkage Analyse mit genetischen Markern
+fastqtl - Quantitative Trait Loci (QTL) mapper in cis for molecular phenotypes
+fastqtl-doc - QTL mapper in cis for molecular phenotypes - documentation
+fcitx-frontend-qt5 - Free Chinese Input Toy of X - Qt5 IM Module frontend
+fcitx-frontend-qt6 - Free Chinese Input Toy of X - Qt6 IM Module frontend
+libfcitx-qt5-1 - Free Chinese Input Toy of X - D-Bus client libraries for Qt5
+libfcitx-qt5-data - Free Chinese Input Toy of X - data files for Qt5 integration
+libfcitx-qt5-dev - Free Chinese Input Toy of X - Devel files for libfcitx-qt5
+libmgl-qt5-8t64 - library for scientific graphs (Qt interface for windows)
+libodb-qt-2.4t64 - Qt ODB runtime library
+libodb-qt-dev - Qt ODB runtime library (development)
+meteo-qt - Application to display weather information
+nextpnr-ecp5-qt - FPGA place and route tool for Lattice ECP5 - with GUI
+nextpnr-gowin-qt - FPGA place and route tool for Gowin GW1N - with GUI
+nextpnr-ice40-qt - FPGA place and route tool for Lattice iCE40 - with GUI
+python3-pyqtlet2 - Python Leaflet map wrapper for Qt bindings

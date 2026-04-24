@@ -1,0 +1,5 @@
+FloatSlider_autogen/timestamp: \
+	/home/joscha/DSPatcher/UiComponents/FloatSlider/CMakeLists.txt \
+	/home/joscha/DSPatcher/UiComponents/FloatSlider/FloatSlider.cpp \
+	/home/joscha/DSPatcher/UiComponents/FloatSlider/FloatSlider.h \
+	/usr/bin/cmake

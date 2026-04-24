@@ -1,0 +1,60 @@
+           gaia - opensource 3D interface to the planet
+          ==============================================
+
+Building & Installation
+~~~~~~~~~~~~~~~~~~~~~~~
+To build gaia, you need:
+    - cmake (http://www.cmake.org)
+    - Qt3 (http://www.trolltech.com)
+    - libcurl (http://curl.haxx.se/libcurl)
+    - libjpeg (http://www.ijg.org)
+    - libpng (http://libpng.sourceforge.net)
+    - libgps (http://gpsd.berlios.de) - optional
+
+* If you just want to try gaia without installing it systemwide, just run:
+
+% cmake .
+% make
+
+You'll probably need to set correct QMAKESPEC environment variable.
+
+You can also add -DWITH_GPSD=1 to compile in gpsd support via libgps.
+
+* If you want to install gaia systemwide, run:
+
+% cmake -DWITH_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/usr/local
+% make
+% make install
+
+You may omit -DCMAKE_INSTALL_PREFIX, which is /usr/local by default
+
+* Notes:
+
+Those values (CMAKE_INSTALL_PREFIX, WITH_INSTALL, WITH_GPSD) are cached,
+so if you have once built source tree for installation and want to rebuild
+it again for local use, you'll have to specify -DWITH_INSTALL=0
+To see actual values for all variables affecting build, run
+
+% cmake -LH
+
+
+Keyboard controls
+~~~~~~~~~~~~~~~~~
+Arrow keys    Pan view
+=/-           Zoom in/out
+Q, Esc        Quit
+
+
+Mouse controls
+~~~~~~~~~~~~~~
+Drag with left button    Pan view
+Drag with right button   Zoom in/out
+Wheel                    Zoom in/out
+
+Authors
+~~~~~~~
+Gaia author:
+Dmitry Marakasov <amdmi3@amdmi3.ru>
+
+Contributors (in chronological order):
+Andreas Grau     <neo237 at users.sourceforge.net>
